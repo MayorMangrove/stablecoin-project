@@ -1,0 +1,34 @@
+{
+  "name": "xgboost",
+  "version": "3.4.2",
+  "build": "cpu_pyhb39878e_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "xgboost-3.4.2-cpu_pyhb39878e_0.conda",
+  "md5": "47fd06b1468d3ad95419fa9d5e952ac4",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/xgboost-3.4.2-cpu_pyhb39878e_0.conda",
+  "sha256": "2370a40b9ed2cd815c9ea00db3fd373116a88427a8dc2abf0b039c9719190a4f",
+  "depends": [
+    "py-xgboost 3.4.2 cpu_pyh718b53a_0",
+    "python >=3.11"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "Apache-2.0",
+  "package_type": "noarch_python",
+  "timestamp": 1789511432000,
+  "size": 14958,
+  "requested_spec": "xgboost",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/xgboost-3.4.2-cpu_pyhb39878e_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/xgboost-3.4.2-cpu_pyhb39878e_0",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/xgboost-3.4.2-cpu_pyhb39878e_0",
+    "type": 1
+  }
+}

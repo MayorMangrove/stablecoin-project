@@ -1,0 +1,10 @@
+prefix=/Users/aaravkumar/Desktop/finance/stablecoin project/env
+exec_prefix=/Users/aaravkumar/Desktop/finance/stablecoin project/env
+libdir=/Users/aaravkumar/Desktop/finance/stablecoin project/env/lib
+includedir=/Users/aaravkumar/Desktop/finance/stablecoin project/env/include
+
+Name: libjpeg
+Description: A SIMD-accelerated JPEG codec that provides the libjpeg API
+Version: 3.2.1
+Libs: -L${libdir} -ljpeg
+Cflags: -I${includedir}

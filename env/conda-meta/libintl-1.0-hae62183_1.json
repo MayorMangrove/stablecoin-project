@@ -1,0 +1,44 @@
+{
+  "name": "libintl",
+  "version": "1.0",
+  "build": "hae62183_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libintl-1.0-hae62183_1.conda",
+  "md5": "9a47c77d3ba87d7983c09804759c0258",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libintl-1.0-hae62183_1.conda",
+  "sha256": "50cd23514846dd057c5d3d4f38e29a7948909e51b3b53b99fe4b8a541971edb0",
+  "depends": [
+    "__osx >=11.0",
+    "libiconv >=1.18,<2.0a0"
+  ],
+  "constrains": [],
+  "license": "LGPL-2.1-or-later",
+  "timestamp": 1794316011000,
+  "size": 75869,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/libintl-1.0-hae62183_1.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/libintl-1.0-hae62183_1",
+  "files": [
+    "lib/libintl.8.dylib"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libintl.8.dylib",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/gettext-split_1794315620509/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "e447a07eb8923b03784d20d3ef5f6ec5fa4013ad3bcdca1e9f1441ab12b2c59f",
+        "size_in_bytes": 229296,
+        "sha256_in_prefix": "6f3bdfa8eedd49ef0de8275de1c3b03455c76243c7e62f0d2dd3d4a2ce67995a"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/libintl-1.0-hae62183_1",
+    "type": 1
+  }
+}

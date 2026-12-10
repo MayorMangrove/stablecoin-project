@@ -1,0 +1,854 @@
+{
+  "name": "py-xgboost",
+  "version": "3.4.2",
+  "build": "cpu_pyh718b53a_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "py-xgboost-3.4.2-cpu_pyh718b53a_0.conda",
+  "md5": "633a51f1bbc0ee8cb41e4349e72ebb47",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/py-xgboost-3.4.2-cpu_pyh718b53a_0.conda",
+  "sha256": "5e48984ee5a9ad1bd0f33410e817d7378b3b3397ef6c84e250a4e4d732f0ddc3",
+  "depends": [
+    "libxgboost * cpu_h*_0",
+    "libxgboost >=3.4.2,<3.4.3.0a0",
+    "numpy",
+    "python >=3.11",
+    "scikit-learn",
+    "scipy"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "Apache-2.0",
+  "package_type": "noarch_python",
+  "timestamp": 1789510676000,
+  "size": 184353,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/py-xgboost-3.4.2-cpu_pyh718b53a_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/py-xgboost-3.4.2-cpu_pyh718b53a_0",
+  "files": [
+    "lib/python3.15/site-packages/xgboost-3.4.2.dist-info/INSTALLER",
+    "lib/python3.15/site-packages/xgboost-3.4.2.dist-info/METADATA",
+    "lib/python3.15/site-packages/xgboost-3.4.2.dist-info/RECORD",
+    "lib/python3.15/site-packages/xgboost-3.4.2.dist-info/REQUESTED",
+    "lib/python3.15/site-packages/xgboost-3.4.2.dist-info/WHEEL",
+    "lib/python3.15/site-packages/xgboost-3.4.2.dist-info/direct_url.json",
+    "lib/python3.15/site-packages/xgboost-3.4.2.dist-info/licenses/LICENSE",
+    "lib/python3.15/site-packages/xgboost/VERSION",
+    "lib/python3.15/site-packages/xgboost/__init__.py",
+    "lib/python3.15/site-packages/xgboost/_c_api.py",
+    "lib/python3.15/site-packages/xgboost/_data_utils.py",
+    "lib/python3.15/site-packages/xgboost/_typing.py",
+    "lib/python3.15/site-packages/xgboost/callback.py",
+    "lib/python3.15/site-packages/xgboost/collective.py",
+    "lib/python3.15/site-packages/xgboost/compat.py",
+    "lib/python3.15/site-packages/xgboost/config.py",
+    "lib/python3.15/site-packages/xgboost/core.py",
+    "lib/python3.15/site-packages/xgboost/dask/__init__.py",
+    "lib/python3.15/site-packages/xgboost/dask/data.py",
+    "lib/python3.15/site-packages/xgboost/dask/utils.py",
+    "lib/python3.15/site-packages/xgboost/data.py",
+    "lib/python3.15/site-packages/xgboost/federated.py",
+    "lib/python3.15/site-packages/xgboost/interpret.py",
+    "lib/python3.15/site-packages/xgboost/libpath.py",
+    "lib/python3.15/site-packages/xgboost/objective.py",
+    "lib/python3.15/site-packages/xgboost/plotting.py",
+    "lib/python3.15/site-packages/xgboost/py.typed",
+    "lib/python3.15/site-packages/xgboost/sklearn.py",
+    "lib/python3.15/site-packages/xgboost/spark/__init__.py",
+    "lib/python3.15/site-packages/xgboost/spark/core.py",
+    "lib/python3.15/site-packages/xgboost/spark/data.py",
+    "lib/python3.15/site-packages/xgboost/spark/estimator.py",
+    "lib/python3.15/site-packages/xgboost/spark/params.py",
+    "lib/python3.15/site-packages/xgboost/spark/summary.py",
+    "lib/python3.15/site-packages/xgboost/spark/utils.py",
+    "lib/python3.15/site-packages/xgboost/testing/__init__.py",
+    "lib/python3.15/site-packages/xgboost/testing/basic_models.py",
+    "lib/python3.15/site-packages/xgboost/testing/callbacks.py",
+    "lib/python3.15/site-packages/xgboost/testing/collective.py",
+    "lib/python3.15/site-packages/xgboost/testing/continuation.py",
+    "lib/python3.15/site-packages/xgboost/testing/dask.py",
+    "lib/python3.15/site-packages/xgboost/testing/data.py",
+    "lib/python3.15/site-packages/xgboost/testing/data_iter.py",
+    "lib/python3.15/site-packages/xgboost/testing/federated.py",
+    "lib/python3.15/site-packages/xgboost/testing/interaction_constraints.py",
+    "lib/python3.15/site-packages/xgboost/testing/intercept.py",
+    "lib/python3.15/site-packages/xgboost/testing/metrics.py",
+    "lib/python3.15/site-packages/xgboost/testing/monotone_constraints.py",
+    "lib/python3.15/site-packages/xgboost/testing/multi_target.py",
+    "lib/python3.15/site-packages/xgboost/testing/ordinal.py",
+    "lib/python3.15/site-packages/xgboost/testing/params.py",
+    "lib/python3.15/site-packages/xgboost/testing/parse_tree.py",
+    "lib/python3.15/site-packages/xgboost/testing/plotting.py",
+    "lib/python3.15/site-packages/xgboost/testing/predict.py",
+    "lib/python3.15/site-packages/xgboost/testing/quantile_dmatrix.py",
+    "lib/python3.15/site-packages/xgboost/testing/ranking.py",
+    "lib/python3.15/site-packages/xgboost/testing/shared.py",
+    "lib/python3.15/site-packages/xgboost/testing/updater.py",
+    "lib/python3.15/site-packages/xgboost/testing/utils.py",
+    "lib/python3.15/site-packages/xgboost/testing/with_skl.py",
+    "lib/python3.15/site-packages/xgboost/tracker.py",
+    "lib/python3.15/site-packages/xgboost/training.py",
+    "lib/python3.15/site-packages/xgboost/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/_c_api.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/_data_utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/_typing.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/callback.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/collective.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/compat.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/config.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/core.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/dask/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/dask/__pycache__/data.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/dask/__pycache__/utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/data.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/federated.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/interpret.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/libpath.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/objective.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/plotting.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/sklearn.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/spark/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/spark/__pycache__/core.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/spark/__pycache__/data.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/spark/__pycache__/estimator.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/spark/__pycache__/params.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/spark/__pycache__/summary.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/spark/__pycache__/utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/basic_models.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/callbacks.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/collective.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/continuation.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/dask.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/data.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/data_iter.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/federated.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/interaction_constraints.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/intercept.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/metrics.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/monotone_constraints.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/multi_target.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/ordinal.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/params.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/parse_tree.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/plotting.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/predict.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/quantile_dmatrix.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/ranking.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/shared.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/updater.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/testing/__pycache__/with_skl.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/tracker.cpython-315.pyc",
+    "lib/python3.15/site-packages/xgboost/__pycache__/training.cpython-315.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/xgboost-3.4.2.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "site-packages/xgboost-3.4.2.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "de92e0e71a25b52cbd322490d39aad8d475fdfeae43b27894c78e64839dc4863",
+        "size_in_bytes": 1951,
+        "sha256_in_prefix": "de92e0e71a25b52cbd322490d39aad8d475fdfeae43b27894c78e64839dc4863"
+      },
+      {
+        "_path": "site-packages/xgboost-3.4.2.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "d035cc7da0d631f8504c49789c3e4e13bcc03460a20494afbd973ca68b686f73",
+        "size_in_bytes": 7888,
+        "sha256_in_prefix": "d035cc7da0d631f8504c49789c3e4e13bcc03460a20494afbd973ca68b686f73"
+      },
+      {
+        "_path": "site-packages/xgboost-3.4.2.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/xgboost-3.4.2.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "0c905b07e20c5b2edec8fbd2766e4bdadf816eb50bb7078959fd180be6e5925d",
+        "size_in_bytes": 95,
+        "sha256_in_prefix": "0c905b07e20c5b2edec8fbd2766e4bdadf816eb50bb7078959fd180be6e5925d"
+      },
+      {
+        "_path": "site-packages/xgboost-3.4.2.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "4b80d68bf3c0023602f7a61518278e5d9458ec5b0c6930b995035f7c026c026c",
+        "size_in_bytes": 124,
+        "sha256_in_prefix": "4b80d68bf3c0023602f7a61518278e5d9458ec5b0c6930b995035f7c026c026c"
+      },
+      {
+        "_path": "site-packages/xgboost-3.4.2.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "b96f9cead5f4ea4c0a217bd9d879427443a353598fb72694f2d8c4428b53a6af",
+        "size_in_bytes": 11349,
+        "sha256_in_prefix": "b96f9cead5f4ea4c0a217bd9d879427443a353598fb72694f2d8c4428b53a6af"
+      },
+      {
+        "_path": "site-packages/xgboost/VERSION",
+        "path_type": "hardlink",
+        "sha256": "68ec10d7aa58f8cc2cc4636c9ea52e6fc13299fc121387bc5ce30665c576b3e6",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "68ec10d7aa58f8cc2cc4636c9ea52e6fc13299fc121387bc5ce30665c576b3e6"
+      },
+      {
+        "_path": "site-packages/xgboost/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "0d4c5d73d45da08ec871a6219ba2ae95a0673d09ac4dda20800500a65d4659c0",
+        "size_in_bytes": 1314,
+        "sha256_in_prefix": "0d4c5d73d45da08ec871a6219ba2ae95a0673d09ac4dda20800500a65d4659c0"
+      },
+      {
+        "_path": "site-packages/xgboost/_c_api.py",
+        "path_type": "hardlink",
+        "sha256": "8d96486fa3d9de4d1ee77d1edb9884dfc88b526c9190bed24f7fe60a10211611",
+        "size_in_bytes": 6239,
+        "sha256_in_prefix": "8d96486fa3d9de4d1ee77d1edb9884dfc88b526c9190bed24f7fe60a10211611"
+      },
+      {
+        "_path": "site-packages/xgboost/_data_utils.py",
+        "path_type": "hardlink",
+        "sha256": "2b09089716794db84398646275623c672a7ee683cb7d8064f2428f7714ab9b0a",
+        "size_in_bytes": 24766,
+        "sha256_in_prefix": "2b09089716794db84398646275623c672a7ee683cb7d8064f2428f7714ab9b0a"
+      },
+      {
+        "_path": "site-packages/xgboost/_typing.py",
+        "path_type": "hardlink",
+        "sha256": "36547edb957e64f383688cbbe2623419fbe6ca487bc7e7d10a0990b5fb9b3028",
+        "size_in_bytes": 2979,
+        "sha256_in_prefix": "36547edb957e64f383688cbbe2623419fbe6ca487bc7e7d10a0990b5fb9b3028"
+      },
+      {
+        "_path": "site-packages/xgboost/callback.py",
+        "path_type": "hardlink",
+        "sha256": "38b8398569f803ab706f6e199e8571acb1ec324a3119f399802631ac4284f900",
+        "size_in_bytes": 21233,
+        "sha256_in_prefix": "38b8398569f803ab706f6e199e8571acb1ec324a3119f399802631ac4284f900"
+      },
+      {
+        "_path": "site-packages/xgboost/collective.py",
+        "path_type": "hardlink",
+        "sha256": "02e7984c7fb2a8312abc26815e56abcd28763d8e4d822608ed514c908b01e9a7",
+        "size_in_bytes": 11394,
+        "sha256_in_prefix": "02e7984c7fb2a8312abc26815e56abcd28763d8e4d822608ed514c908b01e9a7"
+      },
+      {
+        "_path": "site-packages/xgboost/compat.py",
+        "path_type": "hardlink",
+        "sha256": "ef625d9c7c25f96f4955f429bb65d5e81fd04650c655633cdfe683b16b7487b8",
+        "size_in_bytes": 7645,
+        "sha256_in_prefix": "ef625d9c7c25f96f4955f429bb65d5e81fd04650c655633cdfe683b16b7487b8"
+      },
+      {
+        "_path": "site-packages/xgboost/config.py",
+        "path_type": "hardlink",
+        "sha256": "8b5d8f1d6ad6fbc2d2d90483e06d0cce7d0f86e9e1bfd53faa8179981f99048a",
+        "size_in_bytes": 5046,
+        "sha256_in_prefix": "8b5d8f1d6ad6fbc2d2d90483e06d0cce7d0f86e9e1bfd53faa8179981f99048a"
+      },
+      {
+        "_path": "site-packages/xgboost/core.py",
+        "path_type": "hardlink",
+        "sha256": "9e338b34dcd91017bff4b40f1fd332abbd9e06fc6f9861286b448a6bbf0f0226",
+        "size_in_bytes": 117685,
+        "sha256_in_prefix": "9e338b34dcd91017bff4b40f1fd332abbd9e06fc6f9861286b448a6bbf0f0226"
+      },
+      {
+        "_path": "site-packages/xgboost/dask/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "4bd6d313fb1fb576f51fd0f01f537a5507acb13c09f5ddf72bf04d68fab9db08",
+        "size_in_bytes": 80375,
+        "sha256_in_prefix": "4bd6d313fb1fb576f51fd0f01f537a5507acb13c09f5ddf72bf04d68fab9db08"
+      },
+      {
+        "_path": "site-packages/xgboost/dask/data.py",
+        "path_type": "hardlink",
+        "sha256": "b4ad43e171b6d2abcb2ab6c8448f3912bd54463b8721e26803b9d2c85176e773",
+        "size_in_bytes": 13789,
+        "sha256_in_prefix": "b4ad43e171b6d2abcb2ab6c8448f3912bd54463b8721e26803b9d2c85176e773"
+      },
+      {
+        "_path": "site-packages/xgboost/dask/utils.py",
+        "path_type": "hardlink",
+        "sha256": "a0600d416e353b1c1bf0f01956f63b1e29eb25249bd49b51d0849e763f5f7194",
+        "size_in_bytes": 3454,
+        "sha256_in_prefix": "a0600d416e353b1c1bf0f01956f63b1e29eb25249bd49b51d0849e763f5f7194"
+      },
+      {
+        "_path": "site-packages/xgboost/data.py",
+        "path_type": "hardlink",
+        "sha256": "2afbde83491fc5a64002fb23f00a57de46e1bfc2561b25eb0cba2b50df973ee3",
+        "size_in_bytes": 52568,
+        "sha256_in_prefix": "2afbde83491fc5a64002fb23f00a57de46e1bfc2561b25eb0cba2b50df973ee3"
+      },
+      {
+        "_path": "site-packages/xgboost/federated.py",
+        "path_type": "hardlink",
+        "sha256": "6aa42a336430612f7ea2db05caeef774e245bc30fd9bcb14a5e0b591dd4c6ff3",
+        "size_in_bytes": 3054,
+        "sha256_in_prefix": "6aa42a336430612f7ea2db05caeef774e245bc30fd9bcb14a5e0b591dd4c6ff3"
+      },
+      {
+        "_path": "site-packages/xgboost/interpret.py",
+        "path_type": "hardlink",
+        "sha256": "96b41a6c7d0e51953cf444ba7288ac26638fd0985b58156803620f878b86c4ba",
+        "size_in_bytes": 4325,
+        "sha256_in_prefix": "96b41a6c7d0e51953cf444ba7288ac26638fd0985b58156803620f878b86c4ba"
+      },
+      {
+        "_path": "site-packages/xgboost/libpath.py",
+        "path_type": "hardlink",
+        "sha256": "8aa593af825003cfaa5a6c7a2d7b999c20f56d4477d50fcdcbfd3f1909a0ae1d",
+        "size_in_bytes": 2921,
+        "sha256_in_prefix": "8aa593af825003cfaa5a6c7a2d7b999c20f56d4477d50fcdcbfd3f1909a0ae1d"
+      },
+      {
+        "_path": "site-packages/xgboost/objective.py",
+        "path_type": "hardlink",
+        "sha256": "ec9c3ca1844b4c580429aa13183dbecf96641de24b30f2ccb52b44f78410d33e",
+        "size_in_bytes": 2398,
+        "sha256_in_prefix": "ec9c3ca1844b4c580429aa13183dbecf96641de24b30f2ccb52b44f78410d33e"
+      },
+      {
+        "_path": "site-packages/xgboost/plotting.py",
+        "path_type": "hardlink",
+        "sha256": "72d78170c838b85bf6526fdb850918af194106df656444372f9abee7488bc86d",
+        "size_in_bytes": 10053,
+        "sha256_in_prefix": "72d78170c838b85bf6526fdb850918af194106df656444372f9abee7488bc86d"
+      },
+      {
+        "_path": "site-packages/xgboost/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/xgboost/sklearn.py",
+        "path_type": "hardlink",
+        "sha256": "2a3b9f343272afd9f297d8b41e4fdb864446dfbd117c8bcc847c1b6fd0d06a27",
+        "size_in_bytes": 90614,
+        "sha256_in_prefix": "2a3b9f343272afd9f297d8b41e4fdb864446dfbd117c8bcc847c1b6fd0d06a27"
+      },
+      {
+        "_path": "site-packages/xgboost/spark/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "d6651ca8ef8825f6eaf2ef6464fa4250b65df9ab056689a740c105e5e5aa3713",
+        "size_in_bytes": 536,
+        "sha256_in_prefix": "d6651ca8ef8825f6eaf2ef6464fa4250b65df9ab056689a740c105e5e5aa3713"
+      },
+      {
+        "_path": "site-packages/xgboost/spark/core.py",
+        "path_type": "hardlink",
+        "sha256": "b1fc5728c32a43b6c6cd226061bb77ee8ee5fff0926c195fba62a487e31afe55",
+        "size_in_bytes": 70030,
+        "sha256_in_prefix": "b1fc5728c32a43b6c6cd226061bb77ee8ee5fff0926c195fba62a487e31afe55"
+      },
+      {
+        "_path": "site-packages/xgboost/spark/data.py",
+        "path_type": "hardlink",
+        "sha256": "7ce0d5cb4e933e2a27ad6e7a8ed986199eb61ecf2c17639db48eb47184aba7c2",
+        "size_in_bytes": 12470,
+        "sha256_in_prefix": "7ce0d5cb4e933e2a27ad6e7a8ed986199eb61ecf2c17639db48eb47184aba7c2"
+      },
+      {
+        "_path": "site-packages/xgboost/spark/estimator.py",
+        "path_type": "hardlink",
+        "sha256": "ac6ff787e3efa5365737c95cb8269f8e014cf4b167a816480fc7aeeee02160b0",
+        "size_in_bytes": 24159,
+        "sha256_in_prefix": "ac6ff787e3efa5365737c95cb8269f8e014cf4b167a816480fc7aeeee02160b0"
+      },
+      {
+        "_path": "site-packages/xgboost/spark/params.py",
+        "path_type": "hardlink",
+        "sha256": "7bd97304eee60ee8a818a1e735c6126a2a75ed6ba576dc03e06e9ccd3a621568",
+        "size_in_bytes": 3172,
+        "sha256_in_prefix": "7bd97304eee60ee8a818a1e735c6126a2a75ed6ba576dc03e06e9ccd3a621568"
+      },
+      {
+        "_path": "site-packages/xgboost/spark/summary.py",
+        "path_type": "hardlink",
+        "sha256": "5e4b5b7dddf63a53081edc1fca29a068a2557aedcc2c3cad2f4ee9769ebbb24f",
+        "size_in_bytes": 1397,
+        "sha256_in_prefix": "5e4b5b7dddf63a53081edc1fca29a068a2557aedcc2c3cad2f4ee9769ebbb24f"
+      },
+      {
+        "_path": "site-packages/xgboost/spark/utils.py",
+        "path_type": "hardlink",
+        "sha256": "30ee87134946a8b051b4358bc03490fa904a9a340b0d21b8e4eef4d32097b4d1",
+        "size_in_bytes": 6339,
+        "sha256_in_prefix": "30ee87134946a8b051b4358bc03490fa904a9a340b0d21b8e4eef4d32097b4d1"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "83938f9195c67cf4e04460997e6f6fb41e86c6c60c45ca583be4eb3b7608f4c3",
+        "size_in_bytes": 21805,
+        "sha256_in_prefix": "83938f9195c67cf4e04460997e6f6fb41e86c6c60c45ca583be4eb3b7608f4c3"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/basic_models.py",
+        "path_type": "hardlink",
+        "sha256": "1fc490301311af5d9f87a03fc2ea01dc472040c4e311b5f0fd71dcce62eef9a9",
+        "size_in_bytes": 2079,
+        "sha256_in_prefix": "1fc490301311af5d9f87a03fc2ea01dc472040c4e311b5f0fd71dcce62eef9a9"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/callbacks.py",
+        "path_type": "hardlink",
+        "sha256": "ea6fa26bfb1eb0a70ea6b9d822c5057b4407c8d27e1bad6f063c480b36581c28",
+        "size_in_bytes": 5436,
+        "sha256_in_prefix": "ea6fa26bfb1eb0a70ea6b9d822c5057b4407c8d27e1bad6f063c480b36581c28"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/collective.py",
+        "path_type": "hardlink",
+        "sha256": "6a6828b4b1b26ae65a5060b07bee63e667a30b2b0b8ee7ae0fcb3aaf7bd9de9b",
+        "size_in_bytes": 481,
+        "sha256_in_prefix": "6a6828b4b1b26ae65a5060b07bee63e667a30b2b0b8ee7ae0fcb3aaf7bd9de9b"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/continuation.py",
+        "path_type": "hardlink",
+        "sha256": "03ca3973cd948b1272798baf8922bf6e736f080079421230a1353f7fb2164de7",
+        "size_in_bytes": 5891,
+        "sha256_in_prefix": "03ca3973cd948b1272798baf8922bf6e736f080079421230a1353f7fb2164de7"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/dask.py",
+        "path_type": "hardlink",
+        "sha256": "80224957665acf3b589d5d7803a6fffc666b706e19883d69e73238bd66f97aa4",
+        "size_in_bytes": 20028,
+        "sha256_in_prefix": "80224957665acf3b589d5d7803a6fffc666b706e19883d69e73238bd66f97aa4"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/data.py",
+        "path_type": "hardlink",
+        "sha256": "ccb1830c2226d6056d8bb958a8842e669b4a15c8df0941dd0633c914b188888d",
+        "size_in_bytes": 36036,
+        "sha256_in_prefix": "ccb1830c2226d6056d8bb958a8842e669b4a15c8df0941dd0633c914b188888d"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/data_iter.py",
+        "path_type": "hardlink",
+        "sha256": "7276621bbbafa463bf256b2d4e5ca3d1fe74ead101cb38946cc08fd14a84fd7b",
+        "size_in_bytes": 4997,
+        "sha256_in_prefix": "7276621bbbafa463bf256b2d4e5ca3d1fe74ead101cb38946cc08fd14a84fd7b"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/federated.py",
+        "path_type": "hardlink",
+        "sha256": "385d558b54687759449075681ffd233309dd1ef49efc4dcb3ab1c29ea2402d07",
+        "size_in_bytes": 5304,
+        "sha256_in_prefix": "385d558b54687759449075681ffd233309dd1ef49efc4dcb3ab1c29ea2402d07"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/interaction_constraints.py",
+        "path_type": "hardlink",
+        "sha256": "05589fccb5d75bf29d47844612eb4bcb66357c078b71e0da811f31e9b8ab4739",
+        "size_in_bytes": 3700,
+        "sha256_in_prefix": "05589fccb5d75bf29d47844612eb4bcb66357c078b71e0da811f31e9b8ab4739"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/intercept.py",
+        "path_type": "hardlink",
+        "sha256": "ae464bffc22df1283afa45fb63e31757608a9b992e59d73e21d7b5f4a7dae51c",
+        "size_in_bytes": 8770,
+        "sha256_in_prefix": "ae464bffc22df1283afa45fb63e31757608a9b992e59d73e21d7b5f4a7dae51c"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/metrics.py",
+        "path_type": "hardlink",
+        "sha256": "feeda1dc23ff422c653c628a5b39248b1199eaeafc1bf255d25f4743f3f5b5bc",
+        "size_in_bytes": 12758,
+        "sha256_in_prefix": "feeda1dc23ff422c653c628a5b39248b1199eaeafc1bf255d25f4743f3f5b5bc"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/monotone_constraints.py",
+        "path_type": "hardlink",
+        "sha256": "e567e8b555b5de5c95ff3a1b3d7a679c8457feeb972bc1c811e3c74daeb1b8c4",
+        "size_in_bytes": 7331,
+        "sha256_in_prefix": "e567e8b555b5de5c95ff3a1b3d7a679c8457feeb972bc1c811e3c74daeb1b8c4"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/multi_target.py",
+        "path_type": "hardlink",
+        "sha256": "c0c9b4e842163c7cfb8fa0d90e15aecf578e63876e37186be5c6a9c68a82c512",
+        "size_in_bytes": 31786,
+        "sha256_in_prefix": "c0c9b4e842163c7cfb8fa0d90e15aecf578e63876e37186be5c6a9c68a82c512"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/ordinal.py",
+        "path_type": "hardlink",
+        "sha256": "c1e461c5041ac4b82cd6a47c8c53dddc256dbc38cbad5b9b5502b3bd1151464a",
+        "size_in_bytes": 28782,
+        "sha256_in_prefix": "c1e461c5041ac4b82cd6a47c8c53dddc256dbc38cbad5b9b5502b3bd1151464a"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/params.py",
+        "path_type": "hardlink",
+        "sha256": "afe8a7c4446a41f89379e2b376211536cddb168d13ea9c6e5335c31748954553",
+        "size_in_bytes": 3358,
+        "sha256_in_prefix": "afe8a7c4446a41f89379e2b376211536cddb168d13ea9c6e5335c31748954553"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/parse_tree.py",
+        "path_type": "hardlink",
+        "sha256": "54788f207dd3ff3f984bae770118496333a0a88a3babae1e5d6dd6f93c37f0ed",
+        "size_in_bytes": 5286,
+        "sha256_in_prefix": "54788f207dd3ff3f984bae770118496333a0a88a3babae1e5d6dd6f93c37f0ed"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/plotting.py",
+        "path_type": "hardlink",
+        "sha256": "865c36fc067f9a8b62f69e50130458b04e06a4d83000dcfaeda2f7d873af92d7",
+        "size_in_bytes": 957,
+        "sha256_in_prefix": "865c36fc067f9a8b62f69e50130458b04e06a4d83000dcfaeda2f7d873af92d7"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/predict.py",
+        "path_type": "hardlink",
+        "sha256": "f4bc242ed8d7bc8c76ab9a198d83f64b218222488ef762c7ee22aa97662105e1",
+        "size_in_bytes": 6144,
+        "sha256_in_prefix": "f4bc242ed8d7bc8c76ab9a198d83f64b218222488ef762c7ee22aa97662105e1"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/quantile_dmatrix.py",
+        "path_type": "hardlink",
+        "sha256": "e07489ed917da7ff8c94d78c0c21c468f167089c91bdb88778af19f5fcf74b1d",
+        "size_in_bytes": 1953,
+        "sha256_in_prefix": "e07489ed917da7ff8c94d78c0c21c468f167089c91bdb88778af19f5fcf74b1d"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/ranking.py",
+        "path_type": "hardlink",
+        "sha256": "1bd1c716e05843dd02ee6174870ddee85d5bf98ed3e06c0710613d54e50ceb88",
+        "size_in_bytes": 6465,
+        "sha256_in_prefix": "1bd1c716e05843dd02ee6174870ddee85d5bf98ed3e06c0710613d54e50ceb88"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/shared.py",
+        "path_type": "hardlink",
+        "sha256": "f6a329e47a420acb3208c57548735315e779c3ba225be7735c0498f9f563312b",
+        "size_in_bytes": 3137,
+        "sha256_in_prefix": "f6a329e47a420acb3208c57548735315e779c3ba225be7735c0498f9f563312b"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/updater.py",
+        "path_type": "hardlink",
+        "sha256": "f9111d9597e0dca007733a4832b403bbd38f6769e15e7941a24d9f389095f885",
+        "size_in_bytes": 22810,
+        "sha256_in_prefix": "f9111d9597e0dca007733a4832b403bbd38f6769e15e7941a24d9f389095f885"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/utils.py",
+        "path_type": "hardlink",
+        "sha256": "d13976e2bb7ccf5bed0a896035bc19741d51c9939621882c3450ca6408a23c3f",
+        "size_in_bytes": 1387,
+        "sha256_in_prefix": "d13976e2bb7ccf5bed0a896035bc19741d51c9939621882c3450ca6408a23c3f"
+      },
+      {
+        "_path": "site-packages/xgboost/testing/with_skl.py",
+        "path_type": "hardlink",
+        "sha256": "261b6f6f3f18817f64be7b23fb6cec580da4ca41e4d37756282b5f5893d27fe5",
+        "size_in_bytes": 7150,
+        "sha256_in_prefix": "261b6f6f3f18817f64be7b23fb6cec580da4ca41e4d37756282b5f5893d27fe5"
+      },
+      {
+        "_path": "site-packages/xgboost/tracker.py",
+        "path_type": "hardlink",
+        "sha256": "5320439a198dedef5529e97fdde731b1f0c67c162ef8ada0058dd34f5343335b",
+        "size_in_bytes": 4539,
+        "sha256_in_prefix": "5320439a198dedef5529e97fdde731b1f0c67c162ef8ada0058dd34f5343335b"
+      },
+      {
+        "_path": "site-packages/xgboost/training.py",
+        "path_type": "hardlink",
+        "sha256": "158615f6a60c19ba794537dac94a09fd859e54ff19154ce0ffcd16a461ac967d",
+        "size_in_bytes": 21547,
+        "sha256_in_prefix": "158615f6a60c19ba794537dac94a09fd859e54ff19154ce0ffcd16a461ac967d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1271
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/_c_api.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13325
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/_data_utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 42291
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/_typing.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4252
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/callback.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 35528
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/collective.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19321
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/compat.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15711
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/config.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8149
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/core.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 157897
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/dask/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 106330
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/dask/__pycache__/data.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 24772
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/dask/__pycache__/utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5297
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/data.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 83414
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/federated.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4598
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/interpret.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5741
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/libpath.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5374
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/objective.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4175
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/plotting.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12989
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/sklearn.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 118899
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/spark/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 673
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/spark/__pycache__/core.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 90691
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/spark/__pycache__/data.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19242
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/spark/__pycache__/estimator.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 30646
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/spark/__pycache__/params.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5650
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/spark/__pycache__/summary.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2401
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/spark/__pycache__/utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12646
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 47384
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/basic_models.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4334
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/callbacks.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7271
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/collective.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1166
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/continuation.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9001
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/dask.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 33788
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/data.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 63164
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/data_iter.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10771
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/federated.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7789
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/interaction_constraints.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5725
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/intercept.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13231
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/metrics.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17304
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/monotone_constraints.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11978
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/multi_target.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 48649
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/ordinal.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 43252
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/params.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4353
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/parse_tree.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8356
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/plotting.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1943
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/predict.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9716
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/quantile_dmatrix.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3832
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/ranking.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9562
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/shared.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6158
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/updater.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 31406
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4299
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/testing/__pycache__/with_skl.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10825
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/tracker.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7758
+      },
+      {
+        "_path": "lib/python3.15/site-packages/xgboost/__pycache__/training.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 32450
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/py-xgboost-3.4.2-cpu_pyh718b53a_0",
+    "type": 1
+  }
+}

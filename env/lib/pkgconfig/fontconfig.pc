@@ -1,0 +1,16 @@
+prefix=/Users/aaravkumar/Desktop/finance/stablecoin project/env
+includedir=${prefix}/include
+libdir=${prefix}/lib
+
+sysconfdir=/Users/aaravkumar/Desktop/finance/stablecoin project/env/etc
+localstatedir=/Users/aaravkumar/Desktop/finance/stablecoin project/env/var
+confdir=/Users/aaravkumar/Desktop/finance/stablecoin project/env/etc/fonts
+cachedir=/Users/aaravkumar/Desktop/finance/stablecoin project/env/var/cache/fontconfig
+
+Name: Fontconfig
+Description: Font configuration and customization library
+Version: 2.18.4
+Requires.private: freetype2 >=  21.0.15, expat
+Libs: -L${libdir} -lfontconfig
+Libs.private: -lintl -lm
+Cflags: -I${includedir}

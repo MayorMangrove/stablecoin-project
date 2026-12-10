@@ -1,0 +1,66 @@
+{
+  "name": "xorg-libxau",
+  "version": "1.0.12",
+  "build": "hb001647_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "xorg-libxau-1.0.12-hb001647_2.conda",
+  "md5": "610f557e75d6a0d3f676914da5822227",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/xorg-libxau-1.0.12-hb001647_2.conda",
+  "sha256": "cde7cecabb662b435e6537591e5845e870a0648887542d3e538c9f6c20dd6be5",
+  "depends": [
+    "__osx >=11.0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1788960997000,
+  "size": 17325,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/xorg-libxau-1.0.12-hb001647_2.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/xorg-libxau-1.0.12-hb001647_2",
+  "files": [
+    "include/X11/Xauth.h",
+    "lib/libXau.6.dylib",
+    "lib/libXau.dylib",
+    "lib/pkgconfig/xau.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/X11/Xauth.h",
+        "path_type": "hardlink",
+        "sha256": "d0bc0612c0d2eb38bf7519190ebb60ea0d538c86589a6fbc06e0d761ec22f9c4",
+        "size_in_bytes": 4973,
+        "sha256_in_prefix": "d0bc0612c0d2eb38bf7519190ebb60ea0d538c86589a6fbc06e0d761ec22f9c4"
+      },
+      {
+        "_path": "lib/libXau.6.dylib",
+        "path_type": "hardlink",
+        "sha256": "fe2acfb3a68e1bec7b8f05ce53bd090760a375e892014cbb9cc78f1106b5f000",
+        "size_in_bytes": 52800,
+        "sha256_in_prefix": "fe2acfb3a68e1bec7b8f05ce53bd090760a375e892014cbb9cc78f1106b5f000"
+      },
+      {
+        "_path": "lib/libXau.dylib",
+        "path_type": "softlink",
+        "sha256": "fe2acfb3a68e1bec7b8f05ce53bd090760a375e892014cbb9cc78f1106b5f000",
+        "size_in_bytes": 52800
+      },
+      {
+        "_path": "lib/pkgconfig/xau.pc",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/xorg-libxau_1788960610815/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "5c940895e8e9d41327033edbe4dd8d313f9243091ef8577d7f4aba644e6a0060",
+        "size_in_bytes": 485,
+        "sha256_in_prefix": "569796f949a563f9e50fde7a0300479f25886c94f6a76f1b8d65076b423aa96c"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/xorg-libxau-1.0.12-hb001647_2",
+    "type": 1
+  }
+}

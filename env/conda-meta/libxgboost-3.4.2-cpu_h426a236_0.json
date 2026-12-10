@@ -1,0 +1,372 @@
+{
+  "name": "libxgboost",
+  "version": "3.4.2",
+  "build": "cpu_h426a236_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libxgboost-3.4.2-cpu_h426a236_0.conda",
+  "md5": "fe589fdb86201f60a052a66b5e1166d6",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libxgboost-3.4.2-cpu_h426a236_0.conda",
+  "sha256": "dffbdac352a3c60eeed6cf760023812b8afa85575678d4cfbfa29ea0b85d0062",
+  "depends": [
+    "__osx >=11.0",
+    "libcxx >=21",
+    "llvm-openmp >=21.1.8"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1789511625000,
+  "size": 1611128,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/libxgboost-3.4.2-cpu_h426a236_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/libxgboost-3.4.2-cpu_h426a236_0",
+  "files": [
+    "include/xgboost/base.h",
+    "include/xgboost/byteswap.h",
+    "include/xgboost/c_api.h",
+    "include/xgboost/cache.h",
+    "include/xgboost/collective/poll_utils.h",
+    "include/xgboost/collective/result.h",
+    "include/xgboost/collective/socket.h",
+    "include/xgboost/context.h",
+    "include/xgboost/data.h",
+    "include/xgboost/feature_map.h",
+    "include/xgboost/gbm.h",
+    "include/xgboost/global_config.h",
+    "include/xgboost/gradient.h",
+    "include/xgboost/host_device_vector.h",
+    "include/xgboost/intrusive_ptr.h",
+    "include/xgboost/json.h",
+    "include/xgboost/json_io.h",
+    "include/xgboost/learner.h",
+    "include/xgboost/linalg.h",
+    "include/xgboost/linear_updater.h",
+    "include/xgboost/logging.h",
+    "include/xgboost/metric.h",
+    "include/xgboost/model.h",
+    "include/xgboost/multi_target_tree_model.h",
+    "include/xgboost/objective.h",
+    "include/xgboost/parameter.h",
+    "include/xgboost/predictor.h",
+    "include/xgboost/span.h",
+    "include/xgboost/string_view.h",
+    "include/xgboost/task.h",
+    "include/xgboost/tree_model.h",
+    "include/xgboost/tree_updater.h",
+    "include/xgboost/version_config.h",
+    "include/xgboost/windefs.h",
+    "lib/cmake/xgboost/XGBoostTargets-release.cmake",
+    "lib/cmake/xgboost/XGBoostTargets.cmake",
+    "lib/cmake/xgboost/xgboost-config-version.cmake",
+    "lib/cmake/xgboost/xgboost-config.cmake",
+    "lib/libxgboost.3.4.2.dylib",
+    "lib/libxgboost.3.dylib",
+    "lib/libxgboost.dylib",
+    "lib/pkgconfig/xgboost.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/xgboost/base.h",
+        "path_type": "hardlink",
+        "sha256": "9986f51c7c67b5c877ab9c66a5a99e125f979fa0cbe17e240187e3cf22e963d0",
+        "size_in_bytes": 9865,
+        "sha256_in_prefix": "9986f51c7c67b5c877ab9c66a5a99e125f979fa0cbe17e240187e3cf22e963d0"
+      },
+      {
+        "_path": "include/xgboost/byteswap.h",
+        "path_type": "hardlink",
+        "sha256": "550e1023a677c035bdb40ff973ba46e4b1e9d13bbf9bc45d530f7cc7d9291c4e",
+        "size_in_bytes": 1878,
+        "sha256_in_prefix": "550e1023a677c035bdb40ff973ba46e4b1e9d13bbf9bc45d530f7cc7d9291c4e"
+      },
+      {
+        "_path": "include/xgboost/c_api.h",
+        "path_type": "hardlink",
+        "sha256": "de8aa1a13341d87906e83c57adbf585c419976e513ddab7a8af7ebf61e18cab1",
+        "size_in_bytes": 75291,
+        "sha256_in_prefix": "de8aa1a13341d87906e83c57adbf585c419976e513ddab7a8af7ebf61e18cab1"
+      },
+      {
+        "_path": "include/xgboost/cache.h",
+        "path_type": "hardlink",
+        "sha256": "7a228ab3c1315ffcce2042a02c41d41bba368fa6bc45efe74d1f71f16f90c0b9",
+        "size_in_bytes": 6210,
+        "sha256_in_prefix": "7a228ab3c1315ffcce2042a02c41d41bba368fa6bc45efe74d1f71f16f90c0b9"
+      },
+      {
+        "_path": "include/xgboost/collective/poll_utils.h",
+        "path_type": "hardlink",
+        "sha256": "35848a221937e3f59755962b8b8eaae68c363540d75c1fcc96ba66569d4312b5",
+        "size_in_bytes": 7032,
+        "sha256_in_prefix": "35848a221937e3f59755962b8b8eaae68c363540d75c1fcc96ba66569d4312b5"
+      },
+      {
+        "_path": "include/xgboost/collective/result.h",
+        "path_type": "hardlink",
+        "sha256": "f412d756424ed3936807d4543210301f4d22b10172ac18b9f5ff5605881c4952",
+        "size_in_bytes": 5846,
+        "sha256_in_prefix": "f412d756424ed3936807d4543210301f4d22b10172ac18b9f5ff5605881c4952"
+      },
+      {
+        "_path": "include/xgboost/collective/socket.h",
+        "path_type": "hardlink",
+        "sha256": "6f3df84179b473d77ad5f3c7ccaede2ac7d8486800143830c0d58d65ffc3173b",
+        "size_in_bytes": 26310,
+        "sha256_in_prefix": "6f3df84179b473d77ad5f3c7ccaede2ac7d8486800143830c0d58d65ffc3173b"
+      },
+      {
+        "_path": "include/xgboost/context.h",
+        "path_type": "hardlink",
+        "sha256": "295fc38477ab7679c292fffd3174229f797ba1cfc0a5a46a79d38ec89aa07918",
+        "size_in_bytes": 10804,
+        "sha256_in_prefix": "295fc38477ab7679c292fffd3174229f797ba1cfc0a5a46a79d38ec89aa07918"
+      },
+      {
+        "_path": "include/xgboost/data.h",
+        "path_type": "hardlink",
+        "sha256": "91822f14da91cfd24dc6f59b694592dcd9064cb2a95e084382aa34fc8a8ea1f0",
+        "size_in_bytes": 25694,
+        "sha256_in_prefix": "91822f14da91cfd24dc6f59b694592dcd9064cb2a95e084382aa34fc8a8ea1f0"
+      },
+      {
+        "_path": "include/xgboost/feature_map.h",
+        "path_type": "hardlink",
+        "sha256": "a0af64ac55fbee1ee0fcae4cc7c59605fc36dbc51128af665ce59e1c09792fff",
+        "size_in_bytes": 2661,
+        "sha256_in_prefix": "a0af64ac55fbee1ee0fcae4cc7c59605fc36dbc51128af665ce59e1c09792fff"
+      },
+      {
+        "_path": "include/xgboost/gbm.h",
+        "path_type": "hardlink",
+        "sha256": "987a457fd62d6f0cc378028ba5983622f58587eb6e4da9622b34a399906d4311",
+        "size_in_bytes": 7985,
+        "sha256_in_prefix": "987a457fd62d6f0cc378028ba5983622f58587eb6e4da9622b34a399906d4311"
+      },
+      {
+        "_path": "include/xgboost/global_config.h",
+        "path_type": "hardlink",
+        "sha256": "00d0d3563d4b1c4de43c1f88f901184f942f44a4b4c82f4c915d2bc5201d7719",
+        "size_in_bytes": 1436,
+        "sha256_in_prefix": "00d0d3563d4b1c4de43c1f88f901184f942f44a4b4c82f4c915d2bc5201d7719"
+      },
+      {
+        "_path": "include/xgboost/gradient.h",
+        "path_type": "hardlink",
+        "sha256": "bc73365482b49f57653e53fb1b7bdcf890dc6426ed7f9bd335ce2c0ee5af7913",
+        "size_in_bytes": 1651,
+        "sha256_in_prefix": "bc73365482b49f57653e53fb1b7bdcf890dc6426ed7f9bd335ce2c0ee5af7913"
+      },
+      {
+        "_path": "include/xgboost/host_device_vector.h",
+        "path_type": "hardlink",
+        "sha256": "0736025659b2fe046beee4ad6a780c54c6d86bdc0c6152262f8a3ce1391aeeb2",
+        "size_in_bytes": 5861,
+        "sha256_in_prefix": "0736025659b2fe046beee4ad6a780c54c6d86bdc0c6152262f8a3ce1391aeeb2"
+      },
+      {
+        "_path": "include/xgboost/intrusive_ptr.h",
+        "path_type": "hardlink",
+        "sha256": "a444900dae063268101bc761da39911484ab878c9d6d2a444faaff10a7618d81",
+        "size_in_bytes": 6073,
+        "sha256_in_prefix": "a444900dae063268101bc761da39911484ab878c9d6d2a444faaff10a7618d81"
+      },
+      {
+        "_path": "include/xgboost/json.h",
+        "path_type": "hardlink",
+        "sha256": "0708ffcf4e1f44ed5371ac2b609f09b141e9e429bbec0a194f7ad9c023b381e0",
+        "size_in_bytes": 20316,
+        "sha256_in_prefix": "0708ffcf4e1f44ed5371ac2b609f09b141e9e429bbec0a194f7ad9c023b381e0"
+      },
+      {
+        "_path": "include/xgboost/json_io.h",
+        "path_type": "hardlink",
+        "sha256": "96d0d3af2cd068b68f0054b991e22fbe5575efa193b14aba660597dd6721c6fa",
+        "size_in_bytes": 6692,
+        "sha256_in_prefix": "96d0d3af2cd068b68f0054b991e22fbe5575efa193b14aba660597dd6721c6fa"
+      },
+      {
+        "_path": "include/xgboost/learner.h",
+        "path_type": "hardlink",
+        "sha256": "02f4e7bebf290e0343f69902e9e8877ca46170c907c1f53c93fe833180a09035",
+        "size_in_bytes": 13007,
+        "sha256_in_prefix": "02f4e7bebf290e0343f69902e9e8877ca46170c907c1f53c93fe833180a09035"
+      },
+      {
+        "_path": "include/xgboost/linalg.h",
+        "path_type": "hardlink",
+        "sha256": "2d96c9fb5514eb090a3ab60d9bbc2b31c6481721d3a25fb64e3c895be4afa358",
+        "size_in_bytes": 33244,
+        "sha256_in_prefix": "2d96c9fb5514eb090a3ab60d9bbc2b31c6481721d3a25fb64e3c895be4afa358"
+      },
+      {
+        "_path": "include/xgboost/linear_updater.h",
+        "path_type": "hardlink",
+        "sha256": "281014d85e1328ba99a5d6336da0e24db3fcdb4159ae1ec199d8eee1ff1ab424",
+        "size_in_bytes": 2134,
+        "sha256_in_prefix": "281014d85e1328ba99a5d6336da0e24db3fcdb4159ae1ec199d8eee1ff1ab424"
+      },
+      {
+        "_path": "include/xgboost/logging.h",
+        "path_type": "hardlink",
+        "sha256": "763c554de1c43a34b5fd2d861a3e9b155e981b101fa64a8bbda16b5282bdd248",
+        "size_in_bytes": 4635,
+        "sha256_in_prefix": "763c554de1c43a34b5fd2d861a3e9b155e981b101fa64a8bbda16b5282bdd248"
+      },
+      {
+        "_path": "include/xgboost/metric.h",
+        "path_type": "hardlink",
+        "sha256": "54fd02a3625f5dda8faaa22d18b657e5944cf56d85a5b38038d30f0a340e3b86",
+        "size_in_bytes": 3343,
+        "sha256_in_prefix": "54fd02a3625f5dda8faaa22d18b657e5944cf56d85a5b38038d30f0a340e3b86"
+      },
+      {
+        "_path": "include/xgboost/model.h",
+        "path_type": "hardlink",
+        "sha256": "c679138a6014b1f24f144a746f2f387b53e4a1c132a5884f92778ce59e509aa0",
+        "size_in_bytes": 1044,
+        "sha256_in_prefix": "c679138a6014b1f24f144a746f2f387b53e4a1c132a5884f92778ce59e509aa0"
+      },
+      {
+        "_path": "include/xgboost/multi_target_tree_model.h",
+        "path_type": "hardlink",
+        "sha256": "39bb4dd1aba07ad2de7f58a784c193e97d22f2777bc18cc945b002821a6002e2",
+        "size_in_bytes": 7411,
+        "sha256_in_prefix": "39bb4dd1aba07ad2de7f58a784c193e97d22f2777bc18cc945b002821a6002e2"
+      },
+      {
+        "_path": "include/xgboost/objective.h",
+        "path_type": "hardlink",
+        "sha256": "cf895ec511988be6c8ea7ab8c79261ed5a257c7e3517c00f2e70cbd9f168d04d",
+        "size_in_bytes": 5066,
+        "sha256_in_prefix": "cf895ec511988be6c8ea7ab8c79261ed5a257c7e3517c00f2e70cbd9f168d04d"
+      },
+      {
+        "_path": "include/xgboost/parameter.h",
+        "path_type": "hardlink",
+        "sha256": "cfd1db5851cc8ec68b524f43c96219bab330e27ce4e464e152d46158c20ebc6a",
+        "size_in_bytes": 2910,
+        "sha256_in_prefix": "cfd1db5851cc8ec68b524f43c96219bab330e27ce4e464e152d46158c20ebc6a"
+      },
+      {
+        "_path": "include/xgboost/predictor.h",
+        "path_type": "hardlink",
+        "sha256": "06123789f1c7cd3282d6a9050a47f129b6ad4d123c981b19b95bfe1a10c5724b",
+        "size_in_bytes": 8019,
+        "sha256_in_prefix": "06123789f1c7cd3282d6a9050a47f129b6ad4d123c981b19b95bfe1a10c5724b"
+      },
+      {
+        "_path": "include/xgboost/span.h",
+        "path_type": "hardlink",
+        "sha256": "5f135a6c3559f047df8b1f28f7418fab9dd8d790bb61a279b3a9ec63382a3b22",
+        "size_in_bytes": 24015,
+        "sha256_in_prefix": "5f135a6c3559f047df8b1f28f7418fab9dd8d790bb61a279b3a9ec63382a3b22"
+      },
+      {
+        "_path": "include/xgboost/string_view.h",
+        "path_type": "hardlink",
+        "sha256": "0aae2e8c5aa442fc6a1fa07536a7ba3c0771ada63ec0a6b4e521507c33e24ae7",
+        "size_in_bytes": 3787,
+        "sha256_in_prefix": "0aae2e8c5aa442fc6a1fa07536a7ba3c0771ada63ec0a6b4e521507c33e24ae7"
+      },
+      {
+        "_path": "include/xgboost/task.h",
+        "path_type": "hardlink",
+        "sha256": "c9842de25eeabd1fe66f73acbd71f9599bb913441c656ba3b379f54ab7649260",
+        "size_in_bytes": 1153,
+        "sha256_in_prefix": "c9842de25eeabd1fe66f73acbd71f9599bb913441c656ba3b379f54ab7649260"
+      },
+      {
+        "_path": "include/xgboost/tree_model.h",
+        "path_type": "hardlink",
+        "sha256": "e70f6bc52675748342d4c3e9051500ca969fe8cb42604204cb5b1ce9be1b14be",
+        "size_in_bytes": 22907,
+        "sha256_in_prefix": "e70f6bc52675748342d4c3e9051500ca969fe8cb42604204cb5b1ce9be1b14be"
+      },
+      {
+        "_path": "include/xgboost/tree_updater.h",
+        "path_type": "hardlink",
+        "sha256": "3bd7fccb3c02a69cb1e8f0d9a67cd7f5aaf3195d0fa88d9c6b9d320cf75b36bc",
+        "size_in_bytes": 3952,
+        "sha256_in_prefix": "3bd7fccb3c02a69cb1e8f0d9a67cd7f5aaf3195d0fa88d9c6b9d320cf75b36bc"
+      },
+      {
+        "_path": "include/xgboost/version_config.h",
+        "path_type": "hardlink",
+        "sha256": "825b51a186d35bb3ca6d7ce8597878f9aae3ff68e37defc71a48f9cc59684c01",
+        "size_in_bytes": 283,
+        "sha256_in_prefix": "825b51a186d35bb3ca6d7ce8597878f9aae3ff68e37defc71a48f9cc59684c01"
+      },
+      {
+        "_path": "include/xgboost/windefs.h",
+        "path_type": "hardlink",
+        "sha256": "a2fb152b7cf4b690e652a4ec1ce4609ec8e7f182fe41e9679c2558eb7fc9b58f",
+        "size_in_bytes": 982,
+        "sha256_in_prefix": "a2fb152b7cf4b690e652a4ec1ce4609ec8e7f182fe41e9679c2558eb7fc9b58f"
+      },
+      {
+        "_path": "lib/cmake/xgboost/XGBoostTargets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "a9d68c274fd5bff17733260210951895166fee42bb3874b5e2b4f94dd7011177",
+        "size_in_bytes": 879,
+        "sha256_in_prefix": "a9d68c274fd5bff17733260210951895166fee42bb3874b5e2b4f94dd7011177"
+      },
+      {
+        "_path": "lib/cmake/xgboost/XGBoostTargets.cmake",
+        "path_type": "hardlink",
+        "sha256": "6a628804818b6db3e0f170c942894e48473aaf246f4978d6c54dfe711d1f716b",
+        "size_in_bytes": 4124,
+        "sha256_in_prefix": "6a628804818b6db3e0f170c942894e48473aaf246f4978d6c54dfe711d1f716b"
+      },
+      {
+        "_path": "lib/cmake/xgboost/xgboost-config-version.cmake",
+        "path_type": "hardlink",
+        "sha256": "891676a72dd048fbe590ffcc90c941ffe70424fe9afbc09c4d774d5c12730999",
+        "size_in_bytes": 1861,
+        "sha256_in_prefix": "891676a72dd048fbe590ffcc90c941ffe70424fe9afbc09c4d774d5c12730999"
+      },
+      {
+        "_path": "lib/cmake/xgboost/xgboost-config.cmake",
+        "path_type": "hardlink",
+        "sha256": "34ac167d4c54201b41457361c522a11d68ad73e741541efe3a88a96f5423d38b",
+        "size_in_bytes": 1578,
+        "sha256_in_prefix": "34ac167d4c54201b41457361c522a11d68ad73e741541efe3a88a96f5423d38b"
+      },
+      {
+        "_path": "lib/libxgboost.3.4.2.dylib",
+        "path_type": "hardlink",
+        "sha256": "f06740e08273df55d7c8b83fa9eda893085e7efc5f1593150c2efdb2833712fb",
+        "size_in_bytes": 7980576,
+        "sha256_in_prefix": "f06740e08273df55d7c8b83fa9eda893085e7efc5f1593150c2efdb2833712fb"
+      },
+      {
+        "_path": "lib/libxgboost.3.dylib",
+        "path_type": "softlink",
+        "sha256": "f06740e08273df55d7c8b83fa9eda893085e7efc5f1593150c2efdb2833712fb",
+        "size_in_bytes": 7980576
+      },
+      {
+        "_path": "lib/libxgboost.dylib",
+        "path_type": "hardlink",
+        "sha256": "9fea735b326b5b7f53b583d44619d90b63afc54d5036ca4dcd7d4fc14756fa79",
+        "size_in_bytes": 7980576,
+        "sha256_in_prefix": "9fea735b326b5b7f53b583d44619d90b63afc54d5036ca4dcd7d4fc14756fa79"
+      },
+      {
+        "_path": "lib/pkgconfig/xgboost.pc",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/xgboost-split_1789510470680/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "33ba5964741911b78175f5df73e43370b4857ff971dcc33f1ed8081b3b945d7f",
+        "size_in_bytes": 505,
+        "sha256_in_prefix": "6b02f64db7fba9310eefb42f2aabf31c409fd87ae2bc626bcd91b514ffa081d0"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/libxgboost-3.4.2-cpu_h426a236_0",
+    "type": 1
+  }
+}

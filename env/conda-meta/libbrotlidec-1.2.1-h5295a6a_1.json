@@ -1,0 +1,66 @@
+{
+  "name": "libbrotlidec",
+  "version": "1.2.1",
+  "build": "h5295a6a_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libbrotlidec-1.2.1-h5295a6a_1.conda",
+  "md5": "2dd7c01a81eb132b3619827a56b21539",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libbrotlidec-1.2.1-h5295a6a_1.conda",
+  "sha256": "52c76b52f9dabe3ef66f146f2abf5c9a42fc119b74885eae7fde269d5194baa6",
+  "depends": [
+    "__osx >=11.0",
+    "libbrotlicommon 1.2.1 h1dcdb26_1"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1794879864000,
+  "size": 29996,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/libbrotlidec-1.2.1-h5295a6a_1.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/libbrotlidec-1.2.1-h5295a6a_1",
+  "files": [
+    "lib/libbrotlidec.1.2.1.dylib",
+    "lib/libbrotlidec.1.dylib",
+    "lib/libbrotlidec.dylib",
+    "lib/pkgconfig/libbrotlidec.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libbrotlidec.1.2.1.dylib",
+        "path_type": "hardlink",
+        "sha256": "16691771c339b69808ec27efccc92365e23d9d8bab2f138f6b17187fdb265adc",
+        "size_in_bytes": 87568,
+        "sha256_in_prefix": "16691771c339b69808ec27efccc92365e23d9d8bab2f138f6b17187fdb265adc"
+      },
+      {
+        "_path": "lib/libbrotlidec.1.dylib",
+        "path_type": "softlink",
+        "sha256": "16691771c339b69808ec27efccc92365e23d9d8bab2f138f6b17187fdb265adc",
+        "size_in_bytes": 87568
+      },
+      {
+        "_path": "lib/libbrotlidec.dylib",
+        "path_type": "softlink",
+        "sha256": "16691771c339b69808ec27efccc92365e23d9d8bab2f138f6b17187fdb265adc",
+        "size_in_bytes": 87568
+      },
+      {
+        "_path": "lib/pkgconfig/libbrotlidec.pc",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/brotli-split_1794879774259/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeh",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "316f6d5ada567456265fd3f938791406640dcaceb9b4839c6b2cc68148afd3e5",
+        "size_in_bytes": 787,
+        "sha256_in_prefix": "87b7174ecdaa85664695c0842d7ba1df8389fc928e32c01dde49bbae71b22469"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/libbrotlidec-1.2.1-h5295a6a_1",
+    "type": 1
+  }
+}

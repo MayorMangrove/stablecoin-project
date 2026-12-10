@@ -1,0 +1,34 @@
+{
+  "name": "python-gil",
+  "version": "3.15.2",
+  "build": "h4df99d1_102",
+  "build_number": 102,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "python-gil-3.15.2-h4df99d1_102.conda",
+  "md5": "96fb419c9652d862bab20d91ab31fb2c",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/python-gil-3.15.2-h4df99d1_102.conda",
+  "sha256": "321db21873fdfbd97da07b566168100c086ababd7473b6d2b2a8387e7d28b312",
+  "depends": [
+    "cpython 3.15.2.*",
+    "python_abi * *_cp315"
+  ],
+  "constrains": [],
+  "noarch": "generic",
+  "license": "Python-2.0",
+  "package_type": "noarch_generic",
+  "timestamp": 1795565245000,
+  "size": 54112,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/python-gil-3.15.2-h4df99d1_102.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/python-gil-3.15.2-h4df99d1_102",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/python-gil-3.15.2-h4df99d1_102",
+    "type": 1
+  }
+}

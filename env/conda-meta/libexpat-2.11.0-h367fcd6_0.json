@@ -1,0 +1,50 @@
+{
+  "name": "libexpat",
+  "version": "2.11.0",
+  "build": "h367fcd6_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libexpat-2.11.0-h367fcd6_0.conda",
+  "md5": "1652250d9ee91ee93a0e6377e8a2178c",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libexpat-2.11.0-h367fcd6_0.conda",
+  "sha256": "d65a925b2a1c9356d37ee9417ff6e03bf31b91dfb0c3dc519ca5948488b17305",
+  "depends": [
+    "__osx >=11.0"
+  ],
+  "constrains": [
+    "expat 2.11.0.*"
+  ],
+  "license": "MIT",
+  "timestamp": 1795645992000,
+  "size": 73087,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/libexpat-2.11.0-h367fcd6_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/libexpat-2.11.0-h367fcd6_0",
+  "files": [
+    "lib/libexpat.1.14.0.dylib",
+    "lib/libexpat.1.dylib"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libexpat.1.14.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "51f3dcdbb721c0854d53c3907b36c43f260ffe2e7747d51b16d3bee0ccb7fefc",
+        "size_in_bytes": 201376,
+        "sha256_in_prefix": "51f3dcdbb721c0854d53c3907b36c43f260ffe2e7747d51b16d3bee0ccb7fefc"
+      },
+      {
+        "_path": "lib/libexpat.1.dylib",
+        "path_type": "softlink",
+        "sha256": "51f3dcdbb721c0854d53c3907b36c43f260ffe2e7747d51b16d3bee0ccb7fefc",
+        "size_in_bytes": 201376
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/libexpat-2.11.0-h367fcd6_0",
+    "type": 1
+  }
+}

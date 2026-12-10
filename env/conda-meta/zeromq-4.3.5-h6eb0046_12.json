@@ -1,0 +1,119 @@
+{
+  "name": "zeromq",
+  "version": "4.3.5",
+  "build": "h6eb0046_12",
+  "build_number": 12,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "zeromq-4.3.5-h6eb0046_12.conda",
+  "md5": "89102eac6e230f7636c40a1411223484",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/zeromq-4.3.5-h6eb0046_12.conda",
+  "sha256": "4fe0cd73a686cc4466ca005166a5aa351dc665aa26166b68752d90930f214382",
+  "depends": [
+    "libcxx >=21",
+    "__osx >=11.0",
+    "libsodium >=1.0.22,<1.0.23.0a0",
+    "krb5 >=1.22.2,<1.23.0a0"
+  ],
+  "constrains": [],
+  "license": "MPL-2.0",
+  "timestamp": 1789076600000,
+  "size": 244219,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/zeromq-4.3.5-h6eb0046_12.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/zeromq-4.3.5-h6eb0046_12",
+  "files": [
+    "bin/curve_keygen",
+    "etc/conda/test-files/zeromq/0/tests/CMakeLists.txt",
+    "etc/conda/test-files/zeromq/0/tests/test_has.c",
+    "include/zmq.h",
+    "include/zmq_utils.h",
+    "lib/cmake/ZeroMQ/ZeroMQConfig.cmake",
+    "lib/cmake/ZeroMQ/ZeroMQConfigVersion.cmake",
+    "lib/libzmq.5.dylib",
+    "lib/libzmq.dylib",
+    "lib/pkgconfig/libzmq.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/curve_keygen",
+        "path_type": "hardlink",
+        "sha256": "b0da4e88effbb8758b59121996e48ff903d7af4e2e5e4e24d77a304b8746276c",
+        "size_in_bytes": 68336,
+        "sha256_in_prefix": "b0da4e88effbb8758b59121996e48ff903d7af4e2e5e4e24d77a304b8746276c"
+      },
+      {
+        "_path": "etc/conda/test-files/zeromq/0/tests/CMakeLists.txt",
+        "path_type": "hardlink",
+        "sha256": "d8497522b5c89d94b7c326b15c4c57eeac8b12136eb4d0c53c959bfa17342e8d",
+        "size_in_bytes": 764,
+        "sha256_in_prefix": "d8497522b5c89d94b7c326b15c4c57eeac8b12136eb4d0c53c959bfa17342e8d"
+      },
+      {
+        "_path": "etc/conda/test-files/zeromq/0/tests/test_has.c",
+        "path_type": "hardlink",
+        "sha256": "525fc4e17c207bbc8beea84e6a98a9441216513a296d7bcf6618e9f1dd64c2ff",
+        "size_in_bytes": 457,
+        "sha256_in_prefix": "525fc4e17c207bbc8beea84e6a98a9441216513a296d7bcf6618e9f1dd64c2ff"
+      },
+      {
+        "_path": "include/zmq.h",
+        "path_type": "hardlink",
+        "sha256": "af28f65648ab8fbf3c000bdf6395776249fc5d98d28c720f4350c61fb2d91b1a",
+        "size_in_bytes": 29850,
+        "sha256_in_prefix": "af28f65648ab8fbf3c000bdf6395776249fc5d98d28c720f4350c61fb2d91b1a"
+      },
+      {
+        "_path": "include/zmq_utils.h",
+        "path_type": "hardlink",
+        "sha256": "7aad0d8b0c40b28cce8c3ce75077ecd6bd8fd1a79a91aaed6a434e8b24a02713",
+        "size_in_bytes": 1021,
+        "sha256_in_prefix": "7aad0d8b0c40b28cce8c3ce75077ecd6bd8fd1a79a91aaed6a434e8b24a02713"
+      },
+      {
+        "_path": "lib/cmake/ZeroMQ/ZeroMQConfig.cmake",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_zeromq_1789076600/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "14aad0a05f932c260ffbe47991de1f404eefa57cbf73754682e9cd3c25a66b63",
+        "size_in_bytes": 1094,
+        "sha256_in_prefix": "1a04f80b77ecf40b4903dfc857f4dd6d9e74b2ae380b6ff46bb1f13af33262d1"
+      },
+      {
+        "_path": "lib/cmake/ZeroMQ/ZeroMQConfigVersion.cmake",
+        "path_type": "hardlink",
+        "sha256": "2a1246dfd3a98f6e4e0250bd41f9e960035d37974279cc7a57e9d69bf2a76252",
+        "size_in_bytes": 367,
+        "sha256_in_prefix": "2a1246dfd3a98f6e4e0250bd41f9e960035d37974279cc7a57e9d69bf2a76252"
+      },
+      {
+        "_path": "lib/libzmq.5.dylib",
+        "path_type": "hardlink",
+        "sha256": "48576b23214d5070bc539d27cb8244c4021164970f929104f2c28123ce59fc82",
+        "size_in_bytes": 661984,
+        "sha256_in_prefix": "48576b23214d5070bc539d27cb8244c4021164970f929104f2c28123ce59fc82"
+      },
+      {
+        "_path": "lib/libzmq.dylib",
+        "path_type": "softlink",
+        "sha256": "48576b23214d5070bc539d27cb8244c4021164970f929104f2c28123ce59fc82",
+        "size_in_bytes": 14
+      },
+      {
+        "_path": "lib/pkgconfig/libzmq.pc",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_zeromq_1789076600/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "c87023ac5a14523c62eeefd5fb2c045c05aa2aabf6897411e3bd9213f8bf12da",
+        "size_in_bytes": 522,
+        "sha256_in_prefix": "0c5a7754a11f972fdbd90c2861e06fab95d17d3753d527cd0d91aa0c290dd758"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/zeromq-4.3.5-h6eb0046_12",
+    "type": 1
+  }
+}

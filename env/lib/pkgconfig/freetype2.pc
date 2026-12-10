@@ -1,0 +1,13 @@
+prefix=/Users/aaravkumar/Desktop/finance/stablecoin project/env
+exec_prefix=/Users/aaravkumar/Desktop/finance/stablecoin project/env
+libdir=/Users/aaravkumar/Desktop/finance/stablecoin project/env/lib
+includedir=/Users/aaravkumar/Desktop/finance/stablecoin project/env/include
+
+Name: FreeType 2
+URL: https://freetype.org
+Description: A free, high-quality, and portable font engine.
+Version: 26.6.20
+Requires: 
+Libs: -L/Users/aaravkumar/Desktop/finance/stablecoin project/env/lib -lfreetype
+Libs.private: 
+Cflags: -I${includedir}/freetype2

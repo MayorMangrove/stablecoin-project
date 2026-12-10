@@ -1,0 +1,43 @@
+{
+  "name": "pthread-stubs",
+  "version": "0.4",
+  "build": "hb001647_1004",
+  "build_number": 1004,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "pthread-stubs-0.4-hb001647_1004.conda",
+  "md5": "f0833c4a0b68798f50935dd83384c705",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/pthread-stubs-0.4-hb001647_1004.conda",
+  "sha256": "3f79452dbda3febaf7053486e4844fa945accf4d74eac4169e2c4d5dc5e4dd0b",
+  "depends": [
+    "__osx >=11.0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1788382422000,
+  "size": 9662,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/pthread-stubs-0.4-hb001647_1004.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/pthread-stubs-0.4-hb001647_1004",
+  "files": [
+    "lib/pkgconfig/pthread-stubs.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/pkgconfig/pthread-stubs.pc",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/pthread-stubs_1788382026086/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_place",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "a6dfb706465835bb052f5de27c84efde066be4300108ee62d3cada25263a9c94",
+        "size_in_bytes": 490,
+        "sha256_in_prefix": "6dc9fd095db942f566a43c459e2b2f3c052fc4c7efc0b97a7878e46ad228d7e1"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/pthread-stubs-0.4-hb001647_1004",
+    "type": 1
+  }
+}

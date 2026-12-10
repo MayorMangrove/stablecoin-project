@@ -1,0 +1,71 @@
+{
+  "name": "libcxx",
+  "version": "23.1.6",
+  "build": "hc645fd0_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libcxx-23.1.6-hc645fd0_0.conda",
+  "md5": "fcd64d8eae3a3e5a5883da0f7602832e",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libcxx-23.1.6-hc645fd0_0.conda",
+  "sha256": "822b2a88313977594230b7be745324e4c50293a35cf9244bb19ecc9c2c385288",
+  "depends": [
+    "__osx >=11.0"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0 WITH LLVM-exception",
+  "timestamp": 1794983965000,
+  "size": 566632,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/libcxx-23.1.6-hc645fd0_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/libcxx-23.1.6-hc645fd0_0",
+  "files": [
+    "lib/libc++.1.0.dylib",
+    "lib/libc++.1.dylib",
+    "lib/libc++.a",
+    "lib/libc++.dylib",
+    "lib/libc++experimental.a"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libc++.1.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "04c6cf586bc838c10d8dd1c85157b4424cbcf65147798a063cc198d9083b01db",
+        "size_in_bytes": 1152256,
+        "sha256_in_prefix": "04c6cf586bc838c10d8dd1c85157b4424cbcf65147798a063cc198d9083b01db"
+      },
+      {
+        "_path": "lib/libc++.1.dylib",
+        "path_type": "softlink",
+        "sha256": "04c6cf586bc838c10d8dd1c85157b4424cbcf65147798a063cc198d9083b01db",
+        "size_in_bytes": 1152256
+      },
+      {
+        "_path": "lib/libc++.a",
+        "path_type": "hardlink",
+        "sha256": "3e243d5f3a020e3ce27deb3e7d3870c22c766c3a8b74aa8433a9e3802ea2b7c5",
+        "size_in_bytes": 1673296,
+        "sha256_in_prefix": "3e243d5f3a020e3ce27deb3e7d3870c22c766c3a8b74aa8433a9e3802ea2b7c5"
+      },
+      {
+        "_path": "lib/libc++.dylib",
+        "path_type": "softlink",
+        "sha256": "04c6cf586bc838c10d8dd1c85157b4424cbcf65147798a063cc198d9083b01db",
+        "size_in_bytes": 1152256
+      },
+      {
+        "_path": "lib/libc++experimental.a",
+        "path_type": "hardlink",
+        "sha256": "36d7907efec15d385b093f45eda7b22e4b9e225a5e04cab36fba5434f40b656e",
+        "size_in_bytes": 315880,
+        "sha256_in_prefix": "36d7907efec15d385b093f45eda7b22e4b9e225a5e04cab36fba5434f40b656e"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/libcxx-23.1.6-hc645fd0_0",
+    "type": 1
+  }
+}

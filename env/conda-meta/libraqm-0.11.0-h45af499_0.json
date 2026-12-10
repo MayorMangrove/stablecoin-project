@@ -1,0 +1,78 @@
+{
+  "name": "libraqm",
+  "version": "0.11.0",
+  "build": "h45af499_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libraqm-0.11.0-h45af499_0.conda",
+  "md5": "46ea0eb4e71bffa35ab7070678bcb053",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libraqm-0.11.0-h45af499_0.conda",
+  "sha256": "b110f7f9b2cec61ea793c521950414e00cd64826e18aeb4ab40369acf05c0039",
+  "depends": [
+    "__osx >=11.0",
+    "libfreetype >=2.14.3",
+    "libfreetype6 >=2.14.3",
+    "libharfbuzz >=14.2.1",
+    "fribidi >=1.0.16,<2.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1784850348000,
+  "size": 31333,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/libraqm-0.11.0-h45af499_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/libraqm-0.11.0-h45af499_0",
+  "files": [
+    "include/raqm-version.h",
+    "include/raqm.h",
+    "lib/libraqm.0.dylib",
+    "lib/libraqm.dylib",
+    "lib/pkgconfig/raqm.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/raqm-version.h",
+        "path_type": "hardlink",
+        "sha256": "3099dd9bc1bf372914704717844737d16ffb89666f98d1ecb327c3072d360903",
+        "size_in_bytes": 1556,
+        "sha256_in_prefix": "3099dd9bc1bf372914704717844737d16ffb89666f98d1ecb327c3072d360903"
+      },
+      {
+        "_path": "include/raqm.h",
+        "path_type": "hardlink",
+        "sha256": "4f0d3fe6c98175f350072270ef1d33c1715067a30ca28ecd410f58eee3b767d4",
+        "size_in_bytes": 6170,
+        "sha256_in_prefix": "4f0d3fe6c98175f350072270ef1d33c1715067a30ca28ecd410f58eee3b767d4"
+      },
+      {
+        "_path": "lib/libraqm.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "543f9b7ccbd3319d21691bd83bdd8899fbb88e4d68404fd975131510451d8770",
+        "size_in_bytes": 89280,
+        "sha256_in_prefix": "543f9b7ccbd3319d21691bd83bdd8899fbb88e4d68404fd975131510451d8770"
+      },
+      {
+        "_path": "lib/libraqm.dylib",
+        "path_type": "softlink",
+        "sha256": "543f9b7ccbd3319d21691bd83bdd8899fbb88e4d68404fd975131510451d8770",
+        "size_in_bytes": 15
+      },
+      {
+        "_path": "lib/pkgconfig/raqm.pc",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_libraqm_1784850348/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "14f3c9cc605958003d63c7cd8feef2f9288f0de9e50a3d8758b6df006430d969",
+        "size_in_bytes": 558,
+        "sha256_in_prefix": "4ff3e3c6f46c646ed8156468e23b944d742cb5c51c5e993b1c05e167c5742547"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/libraqm-0.11.0-h45af499_0",
+    "type": 1
+  }
+}

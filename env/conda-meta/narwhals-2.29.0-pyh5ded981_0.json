@@ -1,0 +1,2480 @@
+{
+  "name": "narwhals",
+  "version": "2.29.0",
+  "build": "pyh5ded981_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "narwhals-2.29.0-pyh5ded981_0.conda",
+  "md5": "bdf2c992c91671e7348955256746c097",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/narwhals-2.29.0-pyh5ded981_0.conda",
+  "sha256": "1907be631fed500e35ae4db937079bfb269be6b4a4fbd770e09d5b76a0593e0e",
+  "depends": [
+    "python >=3.11",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "MIT",
+  "package_type": "noarch_python",
+  "timestamp": 1794958208000,
+  "size": 315673,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/narwhals-2.29.0-pyh5ded981_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/narwhals-2.29.0-pyh5ded981_0",
+  "files": [
+    "lib/python3.15/site-packages/narwhals/__init__.py",
+    "lib/python3.15/site-packages/narwhals/_arrow/__init__.py",
+    "lib/python3.15/site-packages/narwhals/_arrow/dataframe.py",
+    "lib/python3.15/site-packages/narwhals/_arrow/expr.py",
+    "lib/python3.15/site-packages/narwhals/_arrow/group_by.py",
+    "lib/python3.15/site-packages/narwhals/_arrow/namespace.py",
+    "lib/python3.15/site-packages/narwhals/_arrow/selectors.py",
+    "lib/python3.15/site-packages/narwhals/_arrow/series.py",
+    "lib/python3.15/site-packages/narwhals/_arrow/series_cat.py",
+    "lib/python3.15/site-packages/narwhals/_arrow/series_dt.py",
+    "lib/python3.15/site-packages/narwhals/_arrow/series_list.py",
+    "lib/python3.15/site-packages/narwhals/_arrow/series_map.py",
+    "lib/python3.15/site-packages/narwhals/_arrow/series_str.py",
+    "lib/python3.15/site-packages/narwhals/_arrow/series_struct.py",
+    "lib/python3.15/site-packages/narwhals/_arrow/typing.py",
+    "lib/python3.15/site-packages/narwhals/_arrow/utils.py",
+    "lib/python3.15/site-packages/narwhals/_compliant/__init__.py",
+    "lib/python3.15/site-packages/narwhals/_compliant/any_namespace.py",
+    "lib/python3.15/site-packages/narwhals/_compliant/column.py",
+    "lib/python3.15/site-packages/narwhals/_compliant/dataframe.py",
+    "lib/python3.15/site-packages/narwhals/_compliant/expr.py",
+    "lib/python3.15/site-packages/narwhals/_compliant/group_by.py",
+    "lib/python3.15/site-packages/narwhals/_compliant/namespace.py",
+    "lib/python3.15/site-packages/narwhals/_compliant/selectors.py",
+    "lib/python3.15/site-packages/narwhals/_compliant/series.py",
+    "lib/python3.15/site-packages/narwhals/_compliant/typing.py",
+    "lib/python3.15/site-packages/narwhals/_compliant/window.py",
+    "lib/python3.15/site-packages/narwhals/_constants.py",
+    "lib/python3.15/site-packages/narwhals/_dask/__init__.py",
+    "lib/python3.15/site-packages/narwhals/_dask/dataframe.py",
+    "lib/python3.15/site-packages/narwhals/_dask/expr.py",
+    "lib/python3.15/site-packages/narwhals/_dask/expr_dt.py",
+    "lib/python3.15/site-packages/narwhals/_dask/expr_list.py",
+    "lib/python3.15/site-packages/narwhals/_dask/expr_str.py",
+    "lib/python3.15/site-packages/narwhals/_dask/group_by.py",
+    "lib/python3.15/site-packages/narwhals/_dask/namespace.py",
+    "lib/python3.15/site-packages/narwhals/_dask/selectors.py",
+    "lib/python3.15/site-packages/narwhals/_dask/utils.py",
+    "lib/python3.15/site-packages/narwhals/_duckdb/__init__.py",
+    "lib/python3.15/site-packages/narwhals/_duckdb/dataframe.py",
+    "lib/python3.15/site-packages/narwhals/_duckdb/expr.py",
+    "lib/python3.15/site-packages/narwhals/_duckdb/expr_dt.py",
+    "lib/python3.15/site-packages/narwhals/_duckdb/expr_list.py",
+    "lib/python3.15/site-packages/narwhals/_duckdb/expr_map.py",
+    "lib/python3.15/site-packages/narwhals/_duckdb/expr_str.py",
+    "lib/python3.15/site-packages/narwhals/_duckdb/expr_struct.py",
+    "lib/python3.15/site-packages/narwhals/_duckdb/group_by.py",
+    "lib/python3.15/site-packages/narwhals/_duckdb/namespace.py",
+    "lib/python3.15/site-packages/narwhals/_duckdb/selectors.py",
+    "lib/python3.15/site-packages/narwhals/_duckdb/series.py",
+    "lib/python3.15/site-packages/narwhals/_duckdb/typing.py",
+    "lib/python3.15/site-packages/narwhals/_duckdb/utils.py",
+    "lib/python3.15/site-packages/narwhals/_duration.py",
+    "lib/python3.15/site-packages/narwhals/_enum.py",
+    "lib/python3.15/site-packages/narwhals/_exceptions.py",
+    "lib/python3.15/site-packages/narwhals/_expression_parsing.py",
+    "lib/python3.15/site-packages/narwhals/_ibis/__init__.py",
+    "lib/python3.15/site-packages/narwhals/_ibis/dataframe.py",
+    "lib/python3.15/site-packages/narwhals/_ibis/expr.py",
+    "lib/python3.15/site-packages/narwhals/_ibis/expr_dt.py",
+    "lib/python3.15/site-packages/narwhals/_ibis/expr_list.py",
+    "lib/python3.15/site-packages/narwhals/_ibis/expr_map.py",
+    "lib/python3.15/site-packages/narwhals/_ibis/expr_str.py",
+    "lib/python3.15/site-packages/narwhals/_ibis/expr_struct.py",
+    "lib/python3.15/site-packages/narwhals/_ibis/group_by.py",
+    "lib/python3.15/site-packages/narwhals/_ibis/namespace.py",
+    "lib/python3.15/site-packages/narwhals/_ibis/selectors.py",
+    "lib/python3.15/site-packages/narwhals/_ibis/series.py",
+    "lib/python3.15/site-packages/narwhals/_ibis/utils.py",
+    "lib/python3.15/site-packages/narwhals/_interchange/__init__.py",
+    "lib/python3.15/site-packages/narwhals/_interchange/dataframe.py",
+    "lib/python3.15/site-packages/narwhals/_interchange/series.py",
+    "lib/python3.15/site-packages/narwhals/_namespace.py",
+    "lib/python3.15/site-packages/narwhals/_native.py",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/__init__.py",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/dataframe.py",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/expr.py",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/group_by.py",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/namespace.py",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/selectors.py",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/series.py",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/series_cat.py",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/series_dt.py",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/series_list.py",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/series_map.py",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/series_str.py",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/series_struct.py",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/typing.py",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/utils.py",
+    "lib/python3.15/site-packages/narwhals/_polars/__init__.py",
+    "lib/python3.15/site-packages/narwhals/_polars/dataframe.py",
+    "lib/python3.15/site-packages/narwhals/_polars/expr.py",
+    "lib/python3.15/site-packages/narwhals/_polars/group_by.py",
+    "lib/python3.15/site-packages/narwhals/_polars/namespace.py",
+    "lib/python3.15/site-packages/narwhals/_polars/series.py",
+    "lib/python3.15/site-packages/narwhals/_polars/typing.py",
+    "lib/python3.15/site-packages/narwhals/_polars/utils.py",
+    "lib/python3.15/site-packages/narwhals/_spark_like/__init__.py",
+    "lib/python3.15/site-packages/narwhals/_spark_like/dataframe.py",
+    "lib/python3.15/site-packages/narwhals/_spark_like/expr.py",
+    "lib/python3.15/site-packages/narwhals/_spark_like/expr_dt.py",
+    "lib/python3.15/site-packages/narwhals/_spark_like/expr_list.py",
+    "lib/python3.15/site-packages/narwhals/_spark_like/expr_map.py",
+    "lib/python3.15/site-packages/narwhals/_spark_like/expr_str.py",
+    "lib/python3.15/site-packages/narwhals/_spark_like/expr_struct.py",
+    "lib/python3.15/site-packages/narwhals/_spark_like/group_by.py",
+    "lib/python3.15/site-packages/narwhals/_spark_like/namespace.py",
+    "lib/python3.15/site-packages/narwhals/_spark_like/selectors.py",
+    "lib/python3.15/site-packages/narwhals/_spark_like/utils.py",
+    "lib/python3.15/site-packages/narwhals/_sql/__init__.py",
+    "lib/python3.15/site-packages/narwhals/_sql/dataframe.py",
+    "lib/python3.15/site-packages/narwhals/_sql/expr.py",
+    "lib/python3.15/site-packages/narwhals/_sql/expr_dt.py",
+    "lib/python3.15/site-packages/narwhals/_sql/expr_str.py",
+    "lib/python3.15/site-packages/narwhals/_sql/group_by.py",
+    "lib/python3.15/site-packages/narwhals/_sql/namespace.py",
+    "lib/python3.15/site-packages/narwhals/_sql/typing.py",
+    "lib/python3.15/site-packages/narwhals/_translate.py",
+    "lib/python3.15/site-packages/narwhals/_typing.py",
+    "lib/python3.15/site-packages/narwhals/_typing_compat.py",
+    "lib/python3.15/site-packages/narwhals/_utils.py",
+    "lib/python3.15/site-packages/narwhals/compliant.py",
+    "lib/python3.15/site-packages/narwhals/dataframe.py",
+    "lib/python3.15/site-packages/narwhals/dependencies.py",
+    "lib/python3.15/site-packages/narwhals/dtypes.py",
+    "lib/python3.15/site-packages/narwhals/exceptions.py",
+    "lib/python3.15/site-packages/narwhals/expr.py",
+    "lib/python3.15/site-packages/narwhals/expr_cat.py",
+    "lib/python3.15/site-packages/narwhals/expr_dt.py",
+    "lib/python3.15/site-packages/narwhals/expr_list.py",
+    "lib/python3.15/site-packages/narwhals/expr_map.py",
+    "lib/python3.15/site-packages/narwhals/expr_name.py",
+    "lib/python3.15/site-packages/narwhals/expr_str.py",
+    "lib/python3.15/site-packages/narwhals/expr_struct.py",
+    "lib/python3.15/site-packages/narwhals/functions.py",
+    "lib/python3.15/site-packages/narwhals/group_by.py",
+    "lib/python3.15/site-packages/narwhals/plugins.py",
+    "lib/python3.15/site-packages/narwhals/py.typed",
+    "lib/python3.15/site-packages/narwhals/schema.py",
+    "lib/python3.15/site-packages/narwhals/selectors.py",
+    "lib/python3.15/site-packages/narwhals/series.py",
+    "lib/python3.15/site-packages/narwhals/series_cat.py",
+    "lib/python3.15/site-packages/narwhals/series_dt.py",
+    "lib/python3.15/site-packages/narwhals/series_list.py",
+    "lib/python3.15/site-packages/narwhals/series_map.py",
+    "lib/python3.15/site-packages/narwhals/series_str.py",
+    "lib/python3.15/site-packages/narwhals/series_struct.py",
+    "lib/python3.15/site-packages/narwhals/sql.py",
+    "lib/python3.15/site-packages/narwhals/stable/__init__.py",
+    "lib/python3.15/site-packages/narwhals/stable/v1/__init__.py",
+    "lib/python3.15/site-packages/narwhals/stable/v1/_dtypes.py",
+    "lib/python3.15/site-packages/narwhals/stable/v1/_namespace.py",
+    "lib/python3.15/site-packages/narwhals/stable/v1/dependencies.py",
+    "lib/python3.15/site-packages/narwhals/stable/v1/dtypes.py",
+    "lib/python3.15/site-packages/narwhals/stable/v1/selectors.py",
+    "lib/python3.15/site-packages/narwhals/stable/v1/typing.py",
+    "lib/python3.15/site-packages/narwhals/stable/v2/__init__.py",
+    "lib/python3.15/site-packages/narwhals/stable/v2/_namespace.py",
+    "lib/python3.15/site-packages/narwhals/stable/v2/dependencies.py",
+    "lib/python3.15/site-packages/narwhals/stable/v2/dtypes.py",
+    "lib/python3.15/site-packages/narwhals/stable/v2/selectors.py",
+    "lib/python3.15/site-packages/narwhals/stable/v2/typing.py",
+    "lib/python3.15/site-packages/narwhals/testing/__init__.py",
+    "lib/python3.15/site-packages/narwhals/testing/asserts/__init__.py",
+    "lib/python3.15/site-packages/narwhals/testing/asserts/frame.py",
+    "lib/python3.15/site-packages/narwhals/testing/asserts/series.py",
+    "lib/python3.15/site-packages/narwhals/testing/asserts/utils.py",
+    "lib/python3.15/site-packages/narwhals/this.py",
+    "lib/python3.15/site-packages/narwhals/translate.py",
+    "lib/python3.15/site-packages/narwhals/typing.py",
+    "lib/python3.15/site-packages/narwhals/utils.py",
+    "lib/python3.15/site-packages/narwhals-2.29.0.dist-info/INSTALLER",
+    "lib/python3.15/site-packages/narwhals-2.29.0.dist-info/METADATA",
+    "lib/python3.15/site-packages/narwhals-2.29.0.dist-info/RECORD",
+    "lib/python3.15/site-packages/narwhals-2.29.0.dist-info/REQUESTED",
+    "lib/python3.15/site-packages/narwhals-2.29.0.dist-info/WHEEL",
+    "lib/python3.15/site-packages/narwhals-2.29.0.dist-info/direct_url.json",
+    "lib/python3.15/site-packages/narwhals-2.29.0.dist-info/licenses/LICENSE.md",
+    "lib/python3.15/site-packages/narwhals/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/dataframe.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/expr.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/group_by.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/namespace.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/selectors.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/series.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/series_cat.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/series_dt.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/series_list.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/series_map.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/series_str.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/series_struct.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/typing.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/any_namespace.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/column.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/dataframe.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/expr.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/group_by.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/namespace.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/selectors.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/series.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/typing.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/window.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/_constants.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_dask/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_dask/__pycache__/dataframe.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_dask/__pycache__/expr.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_dask/__pycache__/expr_dt.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_dask/__pycache__/expr_list.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_dask/__pycache__/expr_str.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_dask/__pycache__/group_by.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_dask/__pycache__/namespace.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_dask/__pycache__/selectors.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_dask/__pycache__/utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/dataframe.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/expr.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/expr_dt.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/expr_list.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/expr_map.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/expr_str.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/expr_struct.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/group_by.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/namespace.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/selectors.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/series.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/typing.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/_duration.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/_enum.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/_exceptions.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/_expression_parsing.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/dataframe.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/expr.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/expr_dt.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/expr_list.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/expr_map.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/expr_str.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/expr_struct.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/group_by.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/namespace.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/selectors.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/series.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_interchange/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_interchange/__pycache__/dataframe.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_interchange/__pycache__/series.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/_namespace.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/_native.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/dataframe.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/expr.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/group_by.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/namespace.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/selectors.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/series.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/series_cat.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/series_dt.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/series_list.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/series_map.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/series_str.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/series_struct.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/typing.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_polars/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_polars/__pycache__/dataframe.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_polars/__pycache__/expr.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_polars/__pycache__/group_by.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_polars/__pycache__/namespace.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_polars/__pycache__/series.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_polars/__pycache__/typing.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_polars/__pycache__/utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/dataframe.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/expr.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/expr_dt.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/expr_list.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/expr_map.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/expr_str.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/expr_struct.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/group_by.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/namespace.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/selectors.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_sql/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_sql/__pycache__/dataframe.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_sql/__pycache__/expr.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_sql/__pycache__/expr_dt.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_sql/__pycache__/expr_str.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_sql/__pycache__/group_by.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_sql/__pycache__/namespace.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/_sql/__pycache__/typing.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/_translate.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/_typing.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/_typing_compat.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/_utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/compliant.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/dataframe.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/dependencies.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/dtypes.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/exceptions.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/expr.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/expr_cat.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/expr_dt.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/expr_list.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/expr_map.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/expr_name.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/expr_str.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/expr_struct.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/functions.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/group_by.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/plugins.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/schema.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/selectors.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/series.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/series_cat.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/series_dt.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/series_list.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/series_map.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/series_str.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/series_struct.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/sql.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/stable/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/stable/v1/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/stable/v1/__pycache__/_dtypes.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/stable/v1/__pycache__/_namespace.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/stable/v1/__pycache__/dependencies.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/stable/v1/__pycache__/dtypes.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/stable/v1/__pycache__/selectors.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/stable/v1/__pycache__/typing.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/stable/v2/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/stable/v2/__pycache__/_namespace.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/stable/v2/__pycache__/dependencies.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/stable/v2/__pycache__/dtypes.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/stable/v2/__pycache__/selectors.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/stable/v2/__pycache__/typing.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/testing/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/testing/asserts/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/testing/asserts/__pycache__/frame.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/testing/asserts/__pycache__/series.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/testing/asserts/__pycache__/utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/this.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/translate.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/typing.cpython-315.pyc",
+    "lib/python3.15/site-packages/narwhals/__pycache__/utils.cpython-315.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/narwhals/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "a2deedf0ab528f89dc9296d971f736cb5eec4ccf97e366012fda2ccc6e6f6f4f",
+        "size_in_bytes": 3464,
+        "sha256_in_prefix": "a2deedf0ab528f89dc9296d971f736cb5eec4ccf97e366012fda2ccc6e6f6f4f"
+      },
+      {
+        "_path": "site-packages/narwhals/_arrow/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/narwhals/_arrow/dataframe.py",
+        "path_type": "hardlink",
+        "sha256": "e4c83b788b53e1a04309590331ad24e13b3638fd3e97c5251c4c7a506a532508",
+        "size_in_bytes": 32729,
+        "sha256_in_prefix": "e4c83b788b53e1a04309590331ad24e13b3638fd3e97c5251c4c7a506a532508"
+      },
+      {
+        "_path": "site-packages/narwhals/_arrow/expr.py",
+        "path_type": "hardlink",
+        "sha256": "fbc4ddd8ab4a77608ccd6e07ec59841ef881182cb67a87886dd5fd81c433cff9",
+        "size_in_bytes": 9450,
+        "sha256_in_prefix": "fbc4ddd8ab4a77608ccd6e07ec59841ef881182cb67a87886dd5fd81c433cff9"
+      },
+      {
+        "_path": "site-packages/narwhals/_arrow/group_by.py",
+        "path_type": "hardlink",
+        "sha256": "174503350029f08db459d8c4470c5bcc84c0c15e1dc46fa68cdee6342adaa778",
+        "size_in_bytes": 9155,
+        "sha256_in_prefix": "174503350029f08db459d8c4470c5bcc84c0c15e1dc46fa68cdee6342adaa778"
+      },
+      {
+        "_path": "site-packages/narwhals/_arrow/namespace.py",
+        "path_type": "hardlink",
+        "sha256": "f0fa506edd909b6c8ffd35926fef82530138dac54d2f241bce2bb04c89393a07",
+        "size_in_bytes": 16153,
+        "sha256_in_prefix": "f0fa506edd909b6c8ffd35926fef82530138dac54d2f241bce2bb04c89393a07"
+      },
+      {
+        "_path": "site-packages/narwhals/_arrow/selectors.py",
+        "path_type": "hardlink",
+        "sha256": "91285be16582f542903bf313ad8a0b34aca8d8a2dda1f8c5461d4a051b5708a4",
+        "size_in_bytes": 882,
+        "sha256_in_prefix": "91285be16582f542903bf313ad8a0b34aca8d8a2dda1f8c5461d4a051b5708a4"
+      },
+      {
+        "_path": "site-packages/narwhals/_arrow/series.py",
+        "path_type": "hardlink",
+        "sha256": "871e6f54f987de646e9d7feea1a8d00e6a9471ed324528e2f4d0708c10231344",
+        "size_in_bytes": 51805,
+        "sha256_in_prefix": "871e6f54f987de646e9d7feea1a8d00e6a9471ed324528e2f4d0708c10231344"
+      },
+      {
+        "_path": "site-packages/narwhals/_arrow/series_cat.py",
+        "path_type": "hardlink",
+        "sha256": "8f60c56c5128696daf4a72e70b272ca5836d6cd61e5af55278b10b61bff7cc5d",
+        "size_in_bytes": 686,
+        "sha256_in_prefix": "8f60c56c5128696daf4a72e70b272ca5836d6cd61e5af55278b10b61bff7cc5d"
+      },
+      {
+        "_path": "site-packages/narwhals/_arrow/series_dt.py",
+        "path_type": "hardlink",
+        "sha256": "78a1068deb262fd4746d8413940dc3cabc36a0cf008b77ed34e86e563929cbd9",
+        "size_in_bytes": 8986,
+        "sha256_in_prefix": "78a1068deb262fd4746d8413940dc3cabc36a0cf008b77ed34e86e563929cbd9"
+      },
+      {
+        "_path": "site-packages/narwhals/_arrow/series_list.py",
+        "path_type": "hardlink",
+        "sha256": "5aeb5b7f3e3ac982ef2c3a7fb86663513b595914283bd4e930be0455b5e13910",
+        "size_in_bytes": 1622,
+        "sha256_in_prefix": "5aeb5b7f3e3ac982ef2c3a7fb86663513b595914283bd4e930be0455b5e13910"
+      },
+      {
+        "_path": "site-packages/narwhals/_arrow/series_map.py",
+        "path_type": "hardlink",
+        "sha256": "58f40921dd39fb242b07b26814169bddf0ed77ffb9cc3d973d44685fbd0acf72",
+        "size_in_bytes": 512,
+        "sha256_in_prefix": "58f40921dd39fb242b07b26814169bddf0ed77ffb9cc3d973d44685fbd0acf72"
+      },
+      {
+        "_path": "site-packages/narwhals/_arrow/series_str.py",
+        "path_type": "hardlink",
+        "sha256": "046ae550ba573e4d762f76a14fb82c0d29a64d013cf7044f01f2c58e6c04ba5f",
+        "size_in_bytes": 6377,
+        "sha256_in_prefix": "046ae550ba573e4d762f76a14fb82c0d29a64d013cf7044f01f2c58e6c04ba5f"
+      },
+      {
+        "_path": "site-packages/narwhals/_arrow/series_struct.py",
+        "path_type": "hardlink",
+        "sha256": "328ad6eaf4cb2b1aa947de8d841e51c6490158ec6b093caf27be88967c1becb6",
+        "size_in_bytes": 504,
+        "sha256_in_prefix": "328ad6eaf4cb2b1aa947de8d841e51c6490158ec6b093caf27be88967c1becb6"
+      },
+      {
+        "_path": "site-packages/narwhals/_arrow/typing.py",
+        "path_type": "hardlink",
+        "sha256": "996b7136f1f805cfd99f2256a32bef1cc1d45832948c551c4cdabd685042c21b",
+        "size_in_bytes": 2559,
+        "sha256_in_prefix": "996b7136f1f805cfd99f2256a32bef1cc1d45832948c551c4cdabd685042c21b"
+      },
+      {
+        "_path": "site-packages/narwhals/_arrow/utils.py",
+        "path_type": "hardlink",
+        "sha256": "0afa73d6a44b66192fd2974ca0c05e83cd9604ae2e3c2d8d7fa4229fb87bd872",
+        "size_in_bytes": 29575,
+        "sha256_in_prefix": "0afa73d6a44b66192fd2974ca0c05e83cd9604ae2e3c2d8d7fa4229fb87bd872"
+      },
+      {
+        "_path": "site-packages/narwhals/_compliant/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "d943718f31bee51c1e57a06c960a6a30762b54ab21c9a7f3df03481fc5d65191",
+        "size_in_bytes": 2379,
+        "sha256_in_prefix": "d943718f31bee51c1e57a06c960a6a30762b54ab21c9a7f3df03481fc5d65191"
+      },
+      {
+        "_path": "site-packages/narwhals/_compliant/any_namespace.py",
+        "path_type": "hardlink",
+        "sha256": "8f9ce41fab0d9f83411444af7618afb89997cabc171d3a6b5b5d1b7dda2f19fe",
+        "size_in_bytes": 4815,
+        "sha256_in_prefix": "8f9ce41fab0d9f83411444af7618afb89997cabc171d3a6b5b5d1b7dda2f19fe"
+      },
+      {
+        "_path": "site-packages/narwhals/_compliant/column.py",
+        "path_type": "hardlink",
+        "sha256": "9703fa42dbd15201739a61ff553b44e1fdd5428b1cd4a795fb0d6f91589ea585",
+        "size_in_bytes": 5437,
+        "sha256_in_prefix": "9703fa42dbd15201739a61ff553b44e1fdd5428b1cd4a795fb0d6f91589ea585"
+      },
+      {
+        "_path": "site-packages/narwhals/_compliant/dataframe.py",
+        "path_type": "hardlink",
+        "sha256": "4d4314aa3189200cd20e4d84544da9b7c887a4f1e98fddbccce623ba894241e6",
+        "size_in_bytes": 17745,
+        "sha256_in_prefix": "4d4314aa3189200cd20e4d84544da9b7c887a4f1e98fddbccce623ba894241e6"
+      },
+      {
+        "_path": "site-packages/narwhals/_compliant/expr.py",
+        "path_type": "hardlink",
+        "sha256": "1bdcca929b5ae9e5a93cb720ea1b3ca8c28e8c7a40ca36e7b10f383cda1abbe2",
+        "size_in_bytes": 44550,
+        "sha256_in_prefix": "1bdcca929b5ae9e5a93cb720ea1b3ca8c28e8c7a40ca36e7b10f383cda1abbe2"
+      },
+      {
+        "_path": "site-packages/narwhals/_compliant/group_by.py",
+        "path_type": "hardlink",
+        "sha256": "3d033c72b51e502e9ecdf1b46aeacdfbb4e0dcecaa5476ec661d2b5157777678",
+        "size_in_bytes": 7091,
+        "sha256_in_prefix": "3d033c72b51e502e9ecdf1b46aeacdfbb4e0dcecaa5476ec661d2b5157777678"
+      },
+      {
+        "_path": "site-packages/narwhals/_compliant/namespace.py",
+        "path_type": "hardlink",
+        "sha256": "e5a59bc2da12d075ac0a531c0e0f3988a4e1bfde3fa4cd6d35ec96ea6611bf53",
+        "size_in_bytes": 12388,
+        "sha256_in_prefix": "e5a59bc2da12d075ac0a531c0e0f3988a4e1bfde3fa4cd6d35ec96ea6611bf53"
+      },
+      {
+        "_path": "site-packages/narwhals/_compliant/selectors.py",
+        "path_type": "hardlink",
+        "sha256": "4ea6094aa64cfac868ebb7ab3526bafb0b99e5fa849c3748603aff0937575401",
+        "size_in_bytes": 14060,
+        "sha256_in_prefix": "4ea6094aa64cfac868ebb7ab3526bafb0b99e5fa849c3748603aff0937575401"
+      },
+      {
+        "_path": "site-packages/narwhals/_compliant/series.py",
+        "path_type": "hardlink",
+        "sha256": "34a759c3989f58cf67e13fb9d31c22c8148672e79085e04517645c64d1e92efa",
+        "size_in_bytes": 14402,
+        "sha256_in_prefix": "34a759c3989f58cf67e13fb9d31c22c8148672e79085e04517645c64d1e92efa"
+      },
+      {
+        "_path": "site-packages/narwhals/_compliant/typing.py",
+        "path_type": "hardlink",
+        "sha256": "bbd2c5e65bda2d44fa58d5b689b36de9f6f36df05507e03be5dd5e57d673d07b",
+        "size_in_bytes": 7494,
+        "sha256_in_prefix": "bbd2c5e65bda2d44fa58d5b689b36de9f6f36df05507e03be5dd5e57d673d07b"
+      },
+      {
+        "_path": "site-packages/narwhals/_compliant/window.py",
+        "path_type": "hardlink",
+        "sha256": "fe38b882854a913e183d3c996bf234376c869b005f075fcb0c6d1649719b9a5a",
+        "size_in_bytes": 505,
+        "sha256_in_prefix": "fe38b882854a913e183d3c996bf234376c869b005f075fcb0c6d1649719b9a5a"
+      },
+      {
+        "_path": "site-packages/narwhals/_constants.py",
+        "path_type": "hardlink",
+        "sha256": "298c90fed0e5c7c6e4603c69fcd83257bc7a9428482949c7307a266c29bca712",
+        "size_in_bytes": 1674,
+        "sha256_in_prefix": "298c90fed0e5c7c6e4603c69fcd83257bc7a9428482949c7307a266c29bca712"
+      },
+      {
+        "_path": "site-packages/narwhals/_dask/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/narwhals/_dask/dataframe.py",
+        "path_type": "hardlink",
+        "sha256": "355e5fc7fc173e4a156cebf71bb306e75d7468ff22a062d5ca8666c3c4684caa",
+        "size_in_bytes": 20187,
+        "sha256_in_prefix": "355e5fc7fc173e4a156cebf71bb306e75d7468ff22a062d5ca8666c3c4684caa"
+      },
+      {
+        "_path": "site-packages/narwhals/_dask/expr.py",
+        "path_type": "hardlink",
+        "sha256": "f4bb367a39e0baac7f77a9fb5493c828d8c26dd0cf7ad01479c61a06fdfb6fa7",
+        "size_in_bytes": 28415,
+        "sha256_in_prefix": "f4bb367a39e0baac7f77a9fb5493c828d8c26dd0cf7ad01479c61a06fdfb6fa7"
+      },
+      {
+        "_path": "site-packages/narwhals/_dask/expr_dt.py",
+        "path_type": "hardlink",
+        "sha256": "82d2edf94803d0ac3f55ebf7dab39951d98ffd741fbd4f57aca8ed826910629b",
+        "size_in_bytes": 6276,
+        "sha256_in_prefix": "82d2edf94803d0ac3f55ebf7dab39951d98ffd741fbd4f57aca8ed826910629b"
+      },
+      {
+        "_path": "site-packages/narwhals/_dask/expr_list.py",
+        "path_type": "hardlink",
+        "sha256": "6e2c650655d83cc4fa1432753ae4f4471400172fe966c9fb58f85b2e9dc0e80f",
+        "size_in_bytes": 2917,
+        "sha256_in_prefix": "6e2c650655d83cc4fa1432753ae4f4471400172fe966c9fb58f85b2e9dc0e80f"
+      },
+      {
+        "_path": "site-packages/narwhals/_dask/expr_str.py",
+        "path_type": "hardlink",
+        "sha256": "4c98a1e923fc1c2e0c4577eac1d9e7579d4f87428d8b072c44e2a16eada268de",
+        "size_in_bytes": 5425,
+        "sha256_in_prefix": "4c98a1e923fc1c2e0c4577eac1d9e7579d4f87428d8b072c44e2a16eada268de"
+      },
+      {
+        "_path": "site-packages/narwhals/_dask/group_by.py",
+        "path_type": "hardlink",
+        "sha256": "c93b998127ae8007da6787889fb20b5688490bda12b9a9f3c8deda88d9018742",
+        "size_in_bytes": 5793,
+        "sha256_in_prefix": "c93b998127ae8007da6787889fb20b5688490bda12b9a9f3c8deda88d9018742"
+      },
+      {
+        "_path": "site-packages/narwhals/_dask/namespace.py",
+        "path_type": "hardlink",
+        "sha256": "9123c25b56aadb46ddc4f1eb657182370d8f577c6d717dc477e1d31320997b67",
+        "size_in_bytes": 16250,
+        "sha256_in_prefix": "9123c25b56aadb46ddc4f1eb657182370d8f577c6d717dc477e1d31320997b67"
+      },
+      {
+        "_path": "site-packages/narwhals/_dask/selectors.py",
+        "path_type": "hardlink",
+        "sha256": "5bcb4b15551b69f51be442a2e6b834f7e70ff490384f73308888ca098935607d",
+        "size_in_bytes": 927,
+        "sha256_in_prefix": "5bcb4b15551b69f51be442a2e6b834f7e70ff490384f73308888ca098935607d"
+      },
+      {
+        "_path": "site-packages/narwhals/_dask/utils.py",
+        "path_type": "hardlink",
+        "sha256": "cb3bc4e1077865e60594f7810d0696e5505869a9a508f296a2dc77b3920d9238",
+        "size_in_bytes": 5663,
+        "sha256_in_prefix": "cb3bc4e1077865e60594f7810d0696e5505869a9a508f296a2dc77b3920d9238"
+      },
+      {
+        "_path": "site-packages/narwhals/_duckdb/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/narwhals/_duckdb/dataframe.py",
+        "path_type": "hardlink",
+        "sha256": "c3a3ca343b8fc00e8fbaa75ea1fa7ddb98f0a3b4b0dfaa65e207ad02e818afa0",
+        "size_in_bytes": 21683,
+        "sha256_in_prefix": "c3a3ca343b8fc00e8fbaa75ea1fa7ddb98f0a3b4b0dfaa65e207ad02e818afa0"
+      },
+      {
+        "_path": "site-packages/narwhals/_duckdb/expr.py",
+        "path_type": "hardlink",
+        "sha256": "3706bba1dbc94612cbecfc8496f2cc3afb3f8ef71bb557722f0b0acea91b971c",
+        "size_in_bytes": 13353,
+        "sha256_in_prefix": "3706bba1dbc94612cbecfc8496f2cc3afb3f8ef71bb557722f0b0acea91b971c"
+      },
+      {
+        "_path": "site-packages/narwhals/_duckdb/expr_dt.py",
+        "path_type": "hardlink",
+        "sha256": "b6064dcec1bdac936aa4f866d3e176ec67604912bcee8cab4cd7b52259444bc6",
+        "size_in_bytes": 4700,
+        "sha256_in_prefix": "b6064dcec1bdac936aa4f866d3e176ec67604912bcee8cab4cd7b52259444bc6"
+      },
+      {
+        "_path": "site-packages/narwhals/_duckdb/expr_list.py",
+        "path_type": "hardlink",
+        "sha256": "185c32641a531f85eba00b284cd9d4d886f3cb8a126199f5a12a336f4a0d1ecb",
+        "size_in_bytes": 3215,
+        "sha256_in_prefix": "185c32641a531f85eba00b284cd9d4d886f3cb8a126199f5a12a336f4a0d1ecb"
+      },
+      {
+        "_path": "site-packages/narwhals/_duckdb/expr_map.py",
+        "path_type": "hardlink",
+        "sha256": "7b7004a2a72c71dbdf77e280e43c7e9c3eaa33516f6fd27e797acb2c0dbb4ebc",
+        "size_in_bytes": 931,
+        "sha256_in_prefix": "7b7004a2a72c71dbdf77e280e43c7e9c3eaa33516f6fd27e797acb2c0dbb4ebc"
+      },
+      {
+        "_path": "site-packages/narwhals/_duckdb/expr_str.py",
+        "path_type": "hardlink",
+        "sha256": "0512779239d42aad976c20eabe3a03d33afc4c4996a4b6d42a7b4c416e05660f",
+        "size_in_bytes": 2533,
+        "sha256_in_prefix": "0512779239d42aad976c20eabe3a03d33afc4c4996a4b6d42a7b4c416e05660f"
+      },
+      {
+        "_path": "site-packages/narwhals/_duckdb/expr_struct.py",
+        "path_type": "hardlink",
+        "sha256": "78dd3a400d494bac2302deff019cd6df1a33b4733f86869d945525fe1c2c1221",
+        "size_in_bytes": 576,
+        "sha256_in_prefix": "78dd3a400d494bac2302deff019cd6df1a33b4733f86869d945525fe1c2c1221"
+      },
+      {
+        "_path": "site-packages/narwhals/_duckdb/group_by.py",
+        "path_type": "hardlink",
+        "sha256": "6b66f0bcdf0513790a2535cff04e5ae8bb5d38a2e651d60ff69ca202eded1815",
+        "size_in_bytes": 1251,
+        "sha256_in_prefix": "6b66f0bcdf0513790a2535cff04e5ae8bb5d38a2e651d60ff69ca202eded1815"
+      },
+      {
+        "_path": "site-packages/narwhals/_duckdb/namespace.py",
+        "path_type": "hardlink",
+        "sha256": "f5fd90a17af7326ae8c2a3a5280f18dab34fc7813f3e98e7a8055450c568beb6",
+        "size_in_bytes": 10637,
+        "sha256_in_prefix": "f5fd90a17af7326ae8c2a3a5280f18dab34fc7813f3e98e7a8055450c568beb6"
+      },
+      {
+        "_path": "site-packages/narwhals/_duckdb/selectors.py",
+        "path_type": "hardlink",
+        "sha256": "c80d7a67e3252542418cebb45c8f6a54ee19c7b2ff4f914dd8342a340621bbea",
+        "size_in_bytes": 1033,
+        "sha256_in_prefix": "c80d7a67e3252542418cebb45c8f6a54ee19c7b2ff4f914dd8342a340621bbea"
+      },
+      {
+        "_path": "site-packages/narwhals/_duckdb/series.py",
+        "path_type": "hardlink",
+        "sha256": "c41a6e3d49d2488435bd810a8c740564dee2c7567233049c8658833e991fdd69",
+        "size_in_bytes": 1397,
+        "sha256_in_prefix": "c41a6e3d49d2488435bd810a8c740564dee2c7567233049c8658833e991fdd69"
+      },
+      {
+        "_path": "site-packages/narwhals/_duckdb/typing.py",
+        "path_type": "hardlink",
+        "sha256": "80efce7728a7927e10658fd3538baecdd6ba99b7a8dfc82538e514ae2a5c5a08",
+        "size_in_bytes": 454,
+        "sha256_in_prefix": "80efce7728a7927e10658fd3538baecdd6ba99b7a8dfc82538e514ae2a5c5a08"
+      },
+      {
+        "_path": "site-packages/narwhals/_duckdb/utils.py",
+        "path_type": "hardlink",
+        "sha256": "4de83a7641e4378224de768043b16d2ef7c0cbe763102f8769dcea38b52c221e",
+        "size_in_bytes": 17794,
+        "sha256_in_prefix": "4de83a7641e4378224de768043b16d2ef7c0cbe763102f8769dcea38b52c221e"
+      },
+      {
+        "_path": "site-packages/narwhals/_duration.py",
+        "path_type": "hardlink",
+        "sha256": "ec293df474be16d0a69c10df092c68c1a34568406b4795f9b9342a0b3c0f0b5d",
+        "size_in_bytes": 3052,
+        "sha256_in_prefix": "ec293df474be16d0a69c10df092c68c1a34568406b4795f9b9342a0b3c0f0b5d"
+      },
+      {
+        "_path": "site-packages/narwhals/_enum.py",
+        "path_type": "hardlink",
+        "sha256": "ea658b1afa873fc2612d18418c6a1fe149e0c7e4836acaaef86d0cda95f439ec",
+        "size_in_bytes": 1142,
+        "sha256_in_prefix": "ea658b1afa873fc2612d18418c6a1fe149e0c7e4836acaaef86d0cda95f439ec"
+      },
+      {
+        "_path": "site-packages/narwhals/_exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "b958052a0c7feae6fd30727fa89ef10b9ce27beb9156d6c9a348f7143a1702a9",
+        "size_in_bytes": 1894,
+        "sha256_in_prefix": "b958052a0c7feae6fd30727fa89ef10b9ce27beb9156d6c9a348f7143a1702a9"
+      },
+      {
+        "_path": "site-packages/narwhals/_expression_parsing.py",
+        "path_type": "hardlink",
+        "sha256": "4e5d6facadd1ec1ce081f415e6c7eadb20634342e93b6c8689a27eb077946b7f",
+        "size_in_bytes": 34047,
+        "sha256_in_prefix": "4e5d6facadd1ec1ce081f415e6c7eadb20634342e93b6c8689a27eb077946b7f"
+      },
+      {
+        "_path": "site-packages/narwhals/_ibis/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/narwhals/_ibis/dataframe.py",
+        "path_type": "hardlink",
+        "sha256": "6c4eefc22463aa818c5ae762e48ec6aa0e15bd108ecc359682e8d89785b485ee",
+        "size_in_bytes": 16960,
+        "sha256_in_prefix": "6c4eefc22463aa818c5ae762e48ec6aa0e15bd108ecc359682e8d89785b485ee"
+      },
+      {
+        "_path": "site-packages/narwhals/_ibis/expr.py",
+        "path_type": "hardlink",
+        "sha256": "0f330bb67349b604bf18895746473ecc49d47657861c213aebc6168059a97c0f",
+        "size_in_bytes": 15676,
+        "sha256_in_prefix": "0f330bb67349b604bf18895746473ecc49d47657861c213aebc6168059a97c0f"
+      },
+      {
+        "_path": "site-packages/narwhals/_ibis/expr_dt.py",
+        "path_type": "hardlink",
+        "sha256": "0e57dc9efcfc5af1ebd3ed751815499bd7db5bcce5f4e9503cb22e604c0d686a",
+        "size_in_bytes": 4561,
+        "sha256_in_prefix": "0e57dc9efcfc5af1ebd3ed751815499bd7db5bcce5f4e9503cb22e604c0d686a"
+      },
+      {
+        "_path": "site-packages/narwhals/_ibis/expr_list.py",
+        "path_type": "hardlink",
+        "sha256": "e00667dae2d576ddf178f41a3e7f9fbece535b84fdb297ef948b1556d1f7498e",
+        "size_in_bytes": 3264,
+        "sha256_in_prefix": "e00667dae2d576ddf178f41a3e7f9fbece535b84fdb297ef948b1556d1f7498e"
+      },
+      {
+        "_path": "site-packages/narwhals/_ibis/expr_map.py",
+        "path_type": "hardlink",
+        "sha256": "c4aba10f57c9e5f06145011079ba82e1cb35c63817266c902f74827fe509e8a8",
+        "size_in_bytes": 644,
+        "sha256_in_prefix": "c4aba10f57c9e5f06145011079ba82e1cb35c63817266c902f74827fe509e8a8"
+      },
+      {
+        "_path": "site-packages/narwhals/_ibis/expr_str.py",
+        "path_type": "hardlink",
+        "sha256": "6cf2b7cd7d7810d7a7b2d89eff2af24988a082ba21d7cc962da25aff9cbbafbc",
+        "size_in_bytes": 4205,
+        "sha256_in_prefix": "6cf2b7cd7d7810d7a7b2d89eff2af24988a082ba21d7cc962da25aff9cbbafbc"
+      },
+      {
+        "_path": "site-packages/narwhals/_ibis/expr_struct.py",
+        "path_type": "hardlink",
+        "sha256": "143b1ae4ca9c1e1a8f9a964811f18101276ac4f932226ae51931fb5d44b0ddcb",
+        "size_in_bytes": 565,
+        "sha256_in_prefix": "143b1ae4ca9c1e1a8f9a964811f18101276ac4f932226ae51931fb5d44b0ddcb"
+      },
+      {
+        "_path": "site-packages/narwhals/_ibis/group_by.py",
+        "path_type": "hardlink",
+        "sha256": "6463d9a268acc11f2014ce1f566c496c27df51a25808fa4f0afa4def1c54ff12",
+        "size_in_bytes": 1045,
+        "sha256_in_prefix": "6463d9a268acc11f2014ce1f566c496c27df51a25808fa4f0afa4def1c54ff12"
+      },
+      {
+        "_path": "site-packages/narwhals/_ibis/namespace.py",
+        "path_type": "hardlink",
+        "sha256": "35f48be73b22e77ee94b46b76538ff87de2c535fc13286a8f041159b6b496d6d",
+        "size_in_bytes": 8603,
+        "sha256_in_prefix": "35f48be73b22e77ee94b46b76538ff87de2c535fc13286a8f041159b6b496d6d"
+      },
+      {
+        "_path": "site-packages/narwhals/_ibis/selectors.py",
+        "path_type": "hardlink",
+        "sha256": "4a4171a2e92929cfce8f02a8287466f15c0c6a9842314796049da0fe85b3dc3d",
+        "size_in_bytes": 961,
+        "sha256_in_prefix": "4a4171a2e92929cfce8f02a8287466f15c0c6a9842314796049da0fe85b3dc3d"
+      },
+      {
+        "_path": "site-packages/narwhals/_ibis/series.py",
+        "path_type": "hardlink",
+        "sha256": "0990f00cfb1d10b2ad76bece5a6705c86a9ec6bdf751c7e7bff454f79549c484",
+        "size_in_bytes": 1218,
+        "sha256_in_prefix": "0990f00cfb1d10b2ad76bece5a6705c86a9ec6bdf751c7e7bff454f79549c484"
+      },
+      {
+        "_path": "site-packages/narwhals/_ibis/utils.py",
+        "path_type": "hardlink",
+        "sha256": "e8e7b708db5bb7c424b3604927f8f670305467de93033c43d5d805340e4aa911",
+        "size_in_bytes": 11380,
+        "sha256_in_prefix": "e8e7b708db5bb7c424b3604927f8f670305467de93033c43d5d805340e4aa911"
+      },
+      {
+        "_path": "site-packages/narwhals/_interchange/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/narwhals/_interchange/dataframe.py",
+        "path_type": "hardlink",
+        "sha256": "06f59c12f8dab0108c06df6a5485ba40dbc7c540ed41ad1fb3b0fcfb9d4b6df7",
+        "size_in_bytes": 6134,
+        "sha256_in_prefix": "06f59c12f8dab0108c06df6a5485ba40dbc7c540ed41ad1fb3b0fcfb9d4b6df7"
+      },
+      {
+        "_path": "site-packages/narwhals/_interchange/series.py",
+        "path_type": "hardlink",
+        "sha256": "9d2c5d94e66bc37c2d6af4b8d93311fdbfc41a03c1bf6db88a8641328e5ea02f",
+        "size_in_bytes": 1651,
+        "sha256_in_prefix": "9d2c5d94e66bc37c2d6af4b8d93311fdbfc41a03c1bf6db88a8641328e5ea02f"
+      },
+      {
+        "_path": "site-packages/narwhals/_namespace.py",
+        "path_type": "hardlink",
+        "sha256": "1ec8a7dbb8f97a15c951bc3c2388fa79cc8caa9f55465d1c0c3a7d36b3a1ba2e",
+        "size_in_bytes": 10568,
+        "sha256_in_prefix": "1ec8a7dbb8f97a15c951bc3c2388fa79cc8caa9f55465d1c0c3a7d36b3a1ba2e"
+      },
+      {
+        "_path": "site-packages/narwhals/_native.py",
+        "path_type": "hardlink",
+        "sha256": "dd25696ab9eddacc55499bd3500a8d35e9c29ebb0d789aeb42064ab6d19707e6",
+        "size_in_bytes": 16018,
+        "sha256_in_prefix": "dd25696ab9eddacc55499bd3500a8d35e9c29ebb0d789aeb42064ab6d19707e6"
+      },
+      {
+        "_path": "site-packages/narwhals/_pandas_like/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/narwhals/_pandas_like/dataframe.py",
+        "path_type": "hardlink",
+        "sha256": "ab9ef758380f805b32659aed4efb4dd2dd80f224e5fe03fd6a11cb99712bfb33",
+        "size_in_bytes": 48367,
+        "sha256_in_prefix": "ab9ef758380f805b32659aed4efb4dd2dd80f224e5fe03fd6a11cb99712bfb33"
+      },
+      {
+        "_path": "site-packages/narwhals/_pandas_like/expr.py",
+        "path_type": "hardlink",
+        "sha256": "efb0f9a5484c797f3364ae014a4e5604a8ab173e6ab6218da56390b945fabf05",
+        "size_in_bytes": 16927,
+        "sha256_in_prefix": "efb0f9a5484c797f3364ae014a4e5604a8ab173e6ab6218da56390b945fabf05"
+      },
+      {
+        "_path": "site-packages/narwhals/_pandas_like/group_by.py",
+        "path_type": "hardlink",
+        "sha256": "9ef16fd0844c7813bced464be5669163c60801271602443111cd39f1e12d0a9b",
+        "size_in_bytes": 16342,
+        "sha256_in_prefix": "9ef16fd0844c7813bced464be5669163c60801271602443111cd39f1e12d0a9b"
+      },
+      {
+        "_path": "site-packages/narwhals/_pandas_like/namespace.py",
+        "path_type": "hardlink",
+        "sha256": "cc0fd867fde64cb3d07bb6c82280d96f3efd81c68350a2b164193b70adeadc84",
+        "size_in_bytes": 24847,
+        "sha256_in_prefix": "cc0fd867fde64cb3d07bb6c82280d96f3efd81c68350a2b164193b70adeadc84"
+      },
+      {
+        "_path": "site-packages/narwhals/_pandas_like/selectors.py",
+        "path_type": "hardlink",
+        "sha256": "92cc766b43dfd60d8e26ed9db161a7b941f7d3de6fe343a78734fbce4a257e10",
+        "size_in_bytes": 1015,
+        "sha256_in_prefix": "92cc766b43dfd60d8e26ed9db161a7b941f7d3de6fe343a78734fbce4a257e10"
+      },
+      {
+        "_path": "site-packages/narwhals/_pandas_like/series.py",
+        "path_type": "hardlink",
+        "sha256": "f497b010013e287309c4c85a08e0a6b1e2817c8a9711b507d1368946ea9df971",
+        "size_in_bytes": 56169,
+        "sha256_in_prefix": "f497b010013e287309c4c85a08e0a6b1e2817c8a9711b507d1368946ea9df971"
+      },
+      {
+        "_path": "site-packages/narwhals/_pandas_like/series_cat.py",
+        "path_type": "hardlink",
+        "sha256": "309c029c9e3d85f9ce0e1e8980c1ce090d8a0654db9b2494ebf5f85d66aa8b3e",
+        "size_in_bytes": 527,
+        "sha256_in_prefix": "309c029c9e3d85f9ce0e1e8980c1ce090d8a0654db9b2494ebf5f85d66aa8b3e"
+      },
+      {
+        "_path": "site-packages/narwhals/_pandas_like/series_dt.py",
+        "path_type": "hardlink",
+        "sha256": "fb45343272f22727e53527125dade314022218b507b5bfef41e634115ed65e99",
+        "size_in_bytes": 11526,
+        "sha256_in_prefix": "fb45343272f22727e53527125dade314022218b507b5bfef41e634115ed65e99"
+      },
+      {
+        "_path": "site-packages/narwhals/_pandas_like/series_list.py",
+        "path_type": "hardlink",
+        "sha256": "8e8025f6182ad8d77569bf3c592d3353271b219459c5290915aa26e633357190",
+        "size_in_bytes": 3621,
+        "sha256_in_prefix": "8e8025f6182ad8d77569bf3c592d3353271b219459c5290915aa26e633357190"
+      },
+      {
+        "_path": "site-packages/narwhals/_pandas_like/series_map.py",
+        "path_type": "hardlink",
+        "sha256": "2e03326fb5485f7af9b8ea76b22fec15391cb3e4e0d68a531c0bc4eb3a49e86a",
+        "size_in_bytes": 917,
+        "sha256_in_prefix": "2e03326fb5485f7af9b8ea76b22fec15391cb3e4e0d68a531c0bc4eb3a49e86a"
+      },
+      {
+        "_path": "site-packages/narwhals/_pandas_like/series_str.py",
+        "path_type": "hardlink",
+        "sha256": "9b62149e65ae88c6dd4da6bc3fd68cac9355d5be78045d9faf3270495fdc5451",
+        "size_in_bytes": 7093,
+        "sha256_in_prefix": "9b62149e65ae88c6dd4da6bc3fd68cac9355d5be78045d9faf3270495fdc5451"
+      },
+      {
+        "_path": "site-packages/narwhals/_pandas_like/series_struct.py",
+        "path_type": "hardlink",
+        "sha256": "bd7f47a0ee36bc769c92f568cd47e9f2874cf6e278a3072de3dc9d2839e885d9",
+        "size_in_bytes": 518,
+        "sha256_in_prefix": "bd7f47a0ee36bc769c92f568cd47e9f2874cf6e278a3072de3dc9d2839e885d9"
+      },
+      {
+        "_path": "site-packages/narwhals/_pandas_like/typing.py",
+        "path_type": "hardlink",
+        "sha256": "3e3600195f335ea4d6a18341c5225250d03b24acac6ebab38375b331695bb520",
+        "size_in_bytes": 1026,
+        "sha256_in_prefix": "3e3600195f335ea4d6a18341c5225250d03b24acac6ebab38375b331695bb520"
+      },
+      {
+        "_path": "site-packages/narwhals/_pandas_like/utils.py",
+        "path_type": "hardlink",
+        "sha256": "0075e1ec046af8d071c683cbef6fa9e8eb5bec3ec2d9c40bba55d2cfd53d052f",
+        "size_in_bytes": 29489,
+        "sha256_in_prefix": "0075e1ec046af8d071c683cbef6fa9e8eb5bec3ec2d9c40bba55d2cfd53d052f"
+      },
+      {
+        "_path": "site-packages/narwhals/_polars/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/narwhals/_polars/dataframe.py",
+        "path_type": "hardlink",
+        "sha256": "3f3f5a051fde3de78949b4a79c4a1101a18318ab6ab9a2cffce8850168e06e08",
+        "size_in_bytes": 29720,
+        "sha256_in_prefix": "3f3f5a051fde3de78949b4a79c4a1101a18318ab6ab9a2cffce8850168e06e08"
+      },
+      {
+        "_path": "site-packages/narwhals/_polars/expr.py",
+        "path_type": "hardlink",
+        "sha256": "d159dcb224d83111e07c51e9b2e884915f6095f5ed7c0741e17a1dd8c2ed1bb1",
+        "size_in_bytes": 21502,
+        "sha256_in_prefix": "d159dcb224d83111e07c51e9b2e884915f6095f5ed7c0741e17a1dd8c2ed1bb1"
+      },
+      {
+        "_path": "site-packages/narwhals/_polars/group_by.py",
+        "path_type": "hardlink",
+        "sha256": "3ecc503d65fb416cb68975162447a50b93ba991d532abf4c07f8ba3b9455c66b",
+        "size_in_bytes": 2373,
+        "sha256_in_prefix": "3ecc503d65fb416cb68975162447a50b93ba991d532abf4c07f8ba3b9455c66b"
+      },
+      {
+        "_path": "site-packages/narwhals/_polars/namespace.py",
+        "path_type": "hardlink",
+        "sha256": "9be253dc4c741aa5d213a964e34f16e35b99b2c061560bbb1c319dabd60e9390",
+        "size_in_bytes": 14985,
+        "sha256_in_prefix": "9be253dc4c741aa5d213a964e34f16e35b99b2c061560bbb1c319dabd60e9390"
+      },
+      {
+        "_path": "site-packages/narwhals/_polars/series.py",
+        "path_type": "hardlink",
+        "sha256": "331fecb8f7002a84438799b825b7f045685e10a46a167add149ec33d5395412d",
+        "size_in_bytes": 31257,
+        "sha256_in_prefix": "331fecb8f7002a84438799b825b7f045685e10a46a167add149ec33d5395412d"
+      },
+      {
+        "_path": "site-packages/narwhals/_polars/typing.py",
+        "path_type": "hardlink",
+        "sha256": "775d67558aafd5da82fc7d80f8f5f3d681d860200e9e42bfb3cef2b66e2dc0c0",
+        "size_in_bytes": 302,
+        "sha256_in_prefix": "775d67558aafd5da82fc7d80f8f5f3d681d860200e9e42bfb3cef2b66e2dc0c0"
+      },
+      {
+        "_path": "site-packages/narwhals/_polars/utils.py",
+        "path_type": "hardlink",
+        "sha256": "9dc27d80882749e5ee0a91e5c480579e137f479d8a7bcca1dc4fa1ab977970ff",
+        "size_in_bytes": 15582,
+        "sha256_in_prefix": "9dc27d80882749e5ee0a91e5c480579e137f479d8a7bcca1dc4fa1ab977970ff"
+      },
+      {
+        "_path": "site-packages/narwhals/_spark_like/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "4fbfd409e3ebad8b3565e31ab6f094614bd0717beb0e34386f4f3fba05881c0a",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "4fbfd409e3ebad8b3565e31ab6f094614bd0717beb0e34386f4f3fba05881c0a"
+      },
+      {
+        "_path": "site-packages/narwhals/_spark_like/dataframe.py",
+        "path_type": "hardlink",
+        "sha256": "9d183df97c9e1a97342ace98d6e9c27373f6d8aee6ea0eadc7a467adf7b38c94",
+        "size_in_bytes": 22657,
+        "sha256_in_prefix": "9d183df97c9e1a97342ace98d6e9c27373f6d8aee6ea0eadc7a467adf7b38c94"
+      },
+      {
+        "_path": "site-packages/narwhals/_spark_like/expr.py",
+        "path_type": "hardlink",
+        "sha256": "0aa91b6951f7473a686e9203efdffa7e8b5613cbc5e9030c4d9a972ebfcc312b",
+        "size_in_bytes": 16750,
+        "sha256_in_prefix": "0aa91b6951f7473a686e9203efdffa7e8b5613cbc5e9030c4d9a972ebfcc312b"
+      },
+      {
+        "_path": "site-packages/narwhals/_spark_like/expr_dt.py",
+        "path_type": "hardlink",
+        "sha256": "12ebe07ac4a2f8de03377177cd1cbd912d92a3a831fb0edbc6519bcab2627815",
+        "size_in_bytes": 7874,
+        "sha256_in_prefix": "12ebe07ac4a2f8de03377177cd1cbd912d92a3a831fb0edbc6519bcab2627815"
+      },
+      {
+        "_path": "site-packages/narwhals/_spark_like/expr_list.py",
+        "path_type": "hardlink",
+        "sha256": "bfd33f6833aea267573448cd6019b2157c46c7f6bb0fad465a0e9568ec9bcf2a",
+        "size_in_bytes": 4940,
+        "sha256_in_prefix": "bfd33f6833aea267573448cd6019b2157c46c7f6bb0fad465a0e9568ec9bcf2a"
+      },
+      {
+        "_path": "site-packages/narwhals/_spark_like/expr_map.py",
+        "path_type": "hardlink",
+        "sha256": "6485f8dedb5a8c52ceb02aa0a063bf56e3afcc755171aa22b573397e7c15c172",
+        "size_in_bytes": 696,
+        "sha256_in_prefix": "6485f8dedb5a8c52ceb02aa0a063bf56e3afcc755171aa22b573397e7c15c172"
+      },
+      {
+        "_path": "site-packages/narwhals/_spark_like/expr_str.py",
+        "path_type": "hardlink",
+        "sha256": "3bdc7a004200f0977e11d1f95e1f678d02b9eb263689695f5393dd206365e694",
+        "size_in_bytes": 3203,
+        "sha256_in_prefix": "3bdc7a004200f0977e11d1f95e1f678d02b9eb263689695f5393dd206365e694"
+      },
+      {
+        "_path": "site-packages/narwhals/_spark_like/expr_struct.py",
+        "path_type": "hardlink",
+        "sha256": "85a043a6e4619ff9c60058cc1776ab86146be8d7de7cd7a2f6f12600e6b47d02",
+        "size_in_bytes": 613,
+        "sha256_in_prefix": "85a043a6e4619ff9c60058cc1776ab86146be8d7de7cd7a2f6f12600e6b47d02"
+      },
+      {
+        "_path": "site-packages/narwhals/_spark_like/group_by.py",
+        "path_type": "hardlink",
+        "sha256": "8de6b5d21d07275e21db2910e67a0c5909b66a1440f9fac4af4b6b9cfc60abc3",
+        "size_in_bytes": 1261,
+        "sha256_in_prefix": "8de6b5d21d07275e21db2910e67a0c5909b66a1440f9fac4af4b6b9cfc60abc3"
+      },
+      {
+        "_path": "site-packages/narwhals/_spark_like/namespace.py",
+        "path_type": "hardlink",
+        "sha256": "6df8af006c35d579ea8c48db25ab856c99fe8278391fd3051bc1577e79ee0f2c",
+        "size_in_bytes": 14885,
+        "sha256_in_prefix": "6df8af006c35d579ea8c48db25ab856c99fe8278391fd3051bc1577e79ee0f2c"
+      },
+      {
+        "_path": "site-packages/narwhals/_spark_like/selectors.py",
+        "path_type": "hardlink",
+        "sha256": "4b324fa058f2204be2492bcf46f2fcd68d638d025c33e55ea9be76bc553ae894",
+        "size_in_bytes": 1086,
+        "sha256_in_prefix": "4b324fa058f2204be2492bcf46f2fcd68d638d025c33e55ea9be76bc553ae894"
+      },
+      {
+        "_path": "site-packages/narwhals/_spark_like/utils.py",
+        "path_type": "hardlink",
+        "sha256": "bde77053bb18eac9fe29819cb639126429730f155a1e65a650e1da80d45c3f4e",
+        "size_in_bytes": 12663,
+        "sha256_in_prefix": "bde77053bb18eac9fe29819cb639126429730f155a1e65a650e1da80d45c3f4e"
+      },
+      {
+        "_path": "site-packages/narwhals/_sql/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "4fbfd409e3ebad8b3565e31ab6f094614bd0717beb0e34386f4f3fba05881c0a",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "4fbfd409e3ebad8b3565e31ab6f094614bd0717beb0e34386f4f3fba05881c0a"
+      },
+      {
+        "_path": "site-packages/narwhals/_sql/dataframe.py",
+        "path_type": "hardlink",
+        "sha256": "be13c22fe8f3c52d23c7c66a3f86703b5faaaae2da1d6d9c2805cba7a8bc6d5e",
+        "size_in_bytes": 3613,
+        "sha256_in_prefix": "be13c22fe8f3c52d23c7c66a3f86703b5faaaae2da1d6d9c2805cba7a8bc6d5e"
+      },
+      {
+        "_path": "site-packages/narwhals/_sql/expr.py",
+        "path_type": "hardlink",
+        "sha256": "706269b08267ce68db4b318f9e49d72a40ad087d3e73727e44000352287dc328",
+        "size_in_bytes": 37774,
+        "sha256_in_prefix": "706269b08267ce68db4b318f9e49d72a40ad087d3e73727e44000352287dc328"
+      },
+      {
+        "_path": "site-packages/narwhals/_sql/expr_dt.py",
+        "path_type": "hardlink",
+        "sha256": "41c0462a4a7dfe05203ce3065dc7ee1aca9e0bb893d40006aeae590d7fa710aa",
+        "size_in_bytes": 1700,
+        "sha256_in_prefix": "41c0462a4a7dfe05203ce3065dc7ee1aca9e0bb893d40006aeae590d7fa710aa"
+      },
+      {
+        "_path": "site-packages/narwhals/_sql/expr_str.py",
+        "path_type": "hardlink",
+        "sha256": "4222045f923c1994dc4e2ca52dd55101045fc2e4ebbf9d0658e4eb215c919477",
+        "size_in_bytes": 8176,
+        "sha256_in_prefix": "4222045f923c1994dc4e2ca52dd55101045fc2e4ebbf9d0658e4eb215c919477"
+      },
+      {
+        "_path": "site-packages/narwhals/_sql/group_by.py",
+        "path_type": "hardlink",
+        "sha256": "d261630f63d0430be5b3ce4fcaca40aa5f7adc122370fa59da386290c55aa56c",
+        "size_in_bytes": 1642,
+        "sha256_in_prefix": "d261630f63d0430be5b3ce4fcaca40aa5f7adc122370fa59da386290c55aa56c"
+      },
+      {
+        "_path": "site-packages/narwhals/_sql/namespace.py",
+        "path_type": "hardlink",
+        "sha256": "c44d126a08137a1d45736b35669ca57f2c56d786892f76e5b59f68f6926a67eb",
+        "size_in_bytes": 3415,
+        "sha256_in_prefix": "c44d126a08137a1d45736b35669ca57f2c56d786892f76e5b59f68f6926a67eb"
+      },
+      {
+        "_path": "site-packages/narwhals/_sql/typing.py",
+        "path_type": "hardlink",
+        "sha256": "7b72e42cf238a1ad88cf2911ec180ef4821f08a470d2fad7e2e1f13d307eb893",
+        "size_in_bytes": 487,
+        "sha256_in_prefix": "7b72e42cf238a1ad88cf2911ec180ef4821f08a470d2fad7e2e1f13d307eb893"
+      },
+      {
+        "_path": "site-packages/narwhals/_translate.py",
+        "path_type": "hardlink",
+        "sha256": "aff509ab2fd21c2e402fe9ac995a7fa8db5926e51c30a45d772ea4f7a2cb8975",
+        "size_in_bytes": 10790,
+        "sha256_in_prefix": "aff509ab2fd21c2e402fe9ac995a7fa8db5926e51c30a45d772ea4f7a2cb8975"
+      },
+      {
+        "_path": "site-packages/narwhals/_typing.py",
+        "path_type": "hardlink",
+        "sha256": "45ee6a6b06803a7c734cf8395328e37cf5d149c2251226618d736db8a971fbb8",
+        "size_in_bytes": 7828,
+        "sha256_in_prefix": "45ee6a6b06803a7c734cf8395328e37cf5d149c2251226618d736db8a971fbb8"
+      },
+      {
+        "_path": "site-packages/narwhals/_typing_compat.py",
+        "path_type": "hardlink",
+        "sha256": "20eb04fa166b05a7cb093ed6391cc5ceb70a9132d549a60fe2eb39cd71bcc58b",
+        "size_in_bytes": 2525,
+        "sha256_in_prefix": "20eb04fa166b05a7cb093ed6391cc5ceb70a9132d549a60fe2eb39cd71bcc58b"
+      },
+      {
+        "_path": "site-packages/narwhals/_utils.py",
+        "path_type": "hardlink",
+        "sha256": "9461110c0c8afd8dfe1fbabdba3ee9e9422d53c322c0a25f6fb51d3be4397062",
+        "size_in_bytes": 85227,
+        "sha256_in_prefix": "9461110c0c8afd8dfe1fbabdba3ee9e9422d53c322c0a25f6fb51d3be4397062"
+      },
+      {
+        "_path": "site-packages/narwhals/compliant.py",
+        "path_type": "hardlink",
+        "sha256": "f0950c6c51ad15deeecf8a87fe6cad0e6ec1b43416ec387e0e67af99b3e238f4",
+        "size_in_bytes": 1110,
+        "sha256_in_prefix": "f0950c6c51ad15deeecf8a87fe6cad0e6ec1b43416ec387e0e67af99b3e238f4"
+      },
+      {
+        "_path": "site-packages/narwhals/dataframe.py",
+        "path_type": "hardlink",
+        "sha256": "931d98abb3d90237321c83ad8cf7b89411b0df01fb0a1568b5bbfc767ac39cc2",
+        "size_in_bytes": 142011,
+        "sha256_in_prefix": "931d98abb3d90237321c83ad8cf7b89411b0df01fb0a1568b5bbfc767ac39cc2"
+      },
+      {
+        "_path": "site-packages/narwhals/dependencies.py",
+        "path_type": "hardlink",
+        "sha256": "4aea66088b3a95c9c46474fac5aae0c7e2ac720cae2ca31a2670d57b951200b8",
+        "size_in_bytes": 26524,
+        "sha256_in_prefix": "4aea66088b3a95c9c46474fac5aae0c7e2ac720cae2ca31a2670d57b951200b8"
+      },
+      {
+        "_path": "site-packages/narwhals/dtypes.py",
+        "path_type": "hardlink",
+        "sha256": "736a61d4e18bc32007b620e07782119f91fe45712119d0c69360b52e9b51ba14",
+        "size_in_bytes": 36267,
+        "sha256_in_prefix": "736a61d4e18bc32007b620e07782119f91fe45712119d0c69360b52e9b51ba14"
+      },
+      {
+        "_path": "site-packages/narwhals/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "befa9ac4548afa27891631906ce4a295fb522b9d638540b6f35678efbad567a1",
+        "size_in_bytes": 4035,
+        "sha256_in_prefix": "befa9ac4548afa27891631906ce4a295fb522b9d638540b6f35678efbad567a1"
+      },
+      {
+        "_path": "site-packages/narwhals/expr.py",
+        "path_type": "hardlink",
+        "sha256": "57a8c335c32df96dc1e4d2426cc72f3ea1dbfffd50f18fd481c7b2fae855f11d",
+        "size_in_bytes": 115248,
+        "sha256_in_prefix": "57a8c335c32df96dc1e4d2426cc72f3ea1dbfffd50f18fd481c7b2fae855f11d"
+      },
+      {
+        "_path": "site-packages/narwhals/expr_cat.py",
+        "path_type": "hardlink",
+        "sha256": "797956d3d4fb6d708a3884c6ef59bd081e95920f35156246161df955c3e018c4",
+        "size_in_bytes": 2190,
+        "sha256_in_prefix": "797956d3d4fb6d708a3884c6ef59bd081e95920f35156246161df955c3e018c4"
+      },
+      {
+        "_path": "site-packages/narwhals/expr_dt.py",
+        "path_type": "hardlink",
+        "sha256": "771005f2d4b2b84d6048937ebfb0f79a0db56ff5b9ef3ee62ccc923411059c14",
+        "size_in_bytes": 32076,
+        "sha256_in_prefix": "771005f2d4b2b84d6048937ebfb0f79a0db56ff5b9ef3ee62ccc923411059c14"
+      },
+      {
+        "_path": "site-packages/narwhals/expr_list.py",
+        "path_type": "hardlink",
+        "sha256": "cefb144be6a6d9675e290d265834520934cd222f09a790341616ed160f403eda",
+        "size_in_bytes": 14914,
+        "sha256_in_prefix": "cefb144be6a6d9675e290d265834520934cd222f09a790341616ed160f403eda"
+      },
+      {
+        "_path": "site-packages/narwhals/expr_map.py",
+        "path_type": "hardlink",
+        "sha256": "3a1de967d695312098416094464b304da1f0356493c5b771d4946e84d985aa7e",
+        "size_in_bytes": 2183,
+        "sha256_in_prefix": "3a1de967d695312098416094464b304da1f0356493c5b771d4946e84d985aa7e"
+      },
+      {
+        "_path": "site-packages/narwhals/expr_name.py",
+        "path_type": "hardlink",
+        "sha256": "e3e5bc39fae61622918990d5cec5b3d493b335fdeceeb2be7e4e3623580914fc",
+        "size_in_bytes": 4846,
+        "sha256_in_prefix": "e3e5bc39fae61622918990d5cec5b3d493b335fdeceeb2be7e4e3623580914fc"
+      },
+      {
+        "_path": "site-packages/narwhals/expr_str.py",
+        "path_type": "hardlink",
+        "sha256": "0ceff4a823553eaeab7e3a35d2ca1a09c2edd02dead1d38dfdf4c216ba69b193",
+        "size_in_bytes": 31997,
+        "sha256_in_prefix": "0ceff4a823553eaeab7e3a35d2ca1a09c2edd02dead1d38dfdf4c216ba69b193"
+      },
+      {
+        "_path": "site-packages/narwhals/expr_struct.py",
+        "path_type": "hardlink",
+        "sha256": "f6c1d8ef8dff503b1dbb08147e2a785ffc6cfbf03e6821d255d94cb0393c58d0",
+        "size_in_bytes": 1790,
+        "sha256_in_prefix": "f6c1d8ef8dff503b1dbb08147e2a785ffc6cfbf03e6821d255d94cb0393c58d0"
+      },
+      {
+        "_path": "site-packages/narwhals/functions.py",
+        "path_type": "hardlink",
+        "sha256": "aa0c9c5cba26d76c76c35a5417437ffd85543ab71d4ce9ab0cbf650b7cd27f18",
+        "size_in_bytes": 72739,
+        "sha256_in_prefix": "aa0c9c5cba26d76c76c35a5417437ffd85543ab71d4ce9ab0cbf650b7cd27f18"
+      },
+      {
+        "_path": "site-packages/narwhals/group_by.py",
+        "path_type": "hardlink",
+        "sha256": "59c075b374c3a90b389216e99c7f5ac49d648297afbc1dae4801d424da1c0679",
+        "size_in_bytes": 6577,
+        "sha256_in_prefix": "59c075b374c3a90b389216e99c7f5ac49d648297afbc1dae4801d424da1c0679"
+      },
+      {
+        "_path": "site-packages/narwhals/plugins.py",
+        "path_type": "hardlink",
+        "sha256": "eecb51f03016aab9edc704eebea806dc59932c3adc3445c4e2a1cf4b966a2ec1",
+        "size_in_bytes": 11758,
+        "sha256_in_prefix": "eecb51f03016aab9edc704eebea806dc59932c3adc3445c4e2a1cf4b966a2ec1"
+      },
+      {
+        "_path": "site-packages/narwhals/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/narwhals/schema.py",
+        "path_type": "hardlink",
+        "sha256": "582c175e8cc4f9abca656229e14d7f8a0a7c16bd644baf29c488267ddeaadfb2",
+        "size_in_bytes": 14023,
+        "sha256_in_prefix": "582c175e8cc4f9abca656229e14d7f8a0a7c16bd644baf29c488267ddeaadfb2"
+      },
+      {
+        "_path": "site-packages/narwhals/selectors.py",
+        "path_type": "hardlink",
+        "sha256": "be9092d6585a0038fde49689d5a75b8f47ce5fa6f76e555d4540cdd269bec038",
+        "size_in_bytes": 10937,
+        "sha256_in_prefix": "be9092d6585a0038fde49689d5a75b8f47ce5fa6f76e555d4540cdd269bec038"
+      },
+      {
+        "_path": "site-packages/narwhals/series.py",
+        "path_type": "hardlink",
+        "sha256": "a334a7fe58e4c9640523b5f67bf054c78fe9558dcaac23bde7033ed3b979d101",
+        "size_in_bytes": 110414,
+        "sha256_in_prefix": "a334a7fe58e4c9640523b5f67bf054c78fe9558dcaac23bde7033ed3b979d101"
+      },
+      {
+        "_path": "site-packages/narwhals/series_cat.py",
+        "path_type": "hardlink",
+        "sha256": "d3a2a27ddf05342affbafc25dabe21034acc5cb9ea8434e506dad2a95cfe2b0b",
+        "size_in_bytes": 2109,
+        "sha256_in_prefix": "d3a2a27ddf05342affbafc25dabe21034acc5cb9ea8434e506dad2a95cfe2b0b"
+      },
+      {
+        "_path": "site-packages/narwhals/series_dt.py",
+        "path_type": "hardlink",
+        "sha256": "3b76515c23dbc2d41b732a9a872341c373cc32124018c77bdf6a5262319a1787",
+        "size_in_bytes": 23051,
+        "sha256_in_prefix": "3b76515c23dbc2d41b732a9a872341c373cc32124018c77bdf6a5262319a1787"
+      },
+      {
+        "_path": "site-packages/narwhals/series_list.py",
+        "path_type": "hardlink",
+        "sha256": "4b22efb38711b9df56e319f611e20b8ec5bf254ef04bc62670c45e2d3d5ce768",
+        "size_in_bytes": 8604,
+        "sha256_in_prefix": "4b22efb38711b9df56e319f611e20b8ec5bf254ef04bc62670c45e2d3d5ce768"
+      },
+      {
+        "_path": "site-packages/narwhals/series_map.py",
+        "path_type": "hardlink",
+        "sha256": "6b637ae191ef90daf98990c5a2fb131252db51c21eef6c60faa203e789d981c0",
+        "size_in_bytes": 1103,
+        "sha256_in_prefix": "6b637ae191ef90daf98990c5a2fb131252db51c21eef6c60faa203e789d981c0"
+      },
+      {
+        "_path": "site-packages/narwhals/series_str.py",
+        "path_type": "hardlink",
+        "sha256": "9d80e75676c61db456928e96fba15fb81e0fccde38e51c3199fb657ac50f4077",
+        "size_in_bytes": 25295,
+        "sha256_in_prefix": "9d80e75676c61db456928e96fba15fb81e0fccde38e51c3199fb657ac50f4077"
+      },
+      {
+        "_path": "site-packages/narwhals/series_struct.py",
+        "path_type": "hardlink",
+        "sha256": "6e2c717404a5c58c8fd69ac38cc99f96d554e76d766b9f7a550644d75caccd48",
+        "size_in_bytes": 930,
+        "sha256_in_prefix": "6e2c717404a5c58c8fd69ac38cc99f96d554e76d766b9f7a550644d75caccd48"
+      },
+      {
+        "_path": "site-packages/narwhals/sql.py",
+        "path_type": "hardlink",
+        "sha256": "a5aece9562de4e886247d9b98337a3ec12446cc5a50c6cfdd66f1ca75478af74",
+        "size_in_bytes": 3811,
+        "sha256_in_prefix": "a5aece9562de4e886247d9b98337a3ec12446cc5a50c6cfdd66f1ca75478af74"
+      },
+      {
+        "_path": "site-packages/narwhals/stable/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "597e7b8a379b1e601932afe780b632399153c6205cf7d767c657625e404371c4",
+        "size_in_bytes": 95,
+        "sha256_in_prefix": "597e7b8a379b1e601932afe780b632399153c6205cf7d767c657625e404371c4"
+      },
+      {
+        "_path": "site-packages/narwhals/stable/v1/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "4028276e8889d0a9a5c22910f3fb33f4932e84e07451df4d8b839244c105a231",
+        "size_in_bytes": 40092,
+        "sha256_in_prefix": "4028276e8889d0a9a5c22910f3fb33f4932e84e07451df4d8b839244c105a231"
+      },
+      {
+        "_path": "site-packages/narwhals/stable/v1/_dtypes.py",
+        "path_type": "hardlink",
+        "sha256": "9cf14aec6c20d5bc88f7a71e406058f61382a7f6afec686c05227610e6b1e452",
+        "size_in_bytes": 2770,
+        "sha256_in_prefix": "9cf14aec6c20d5bc88f7a71e406058f61382a7f6afec686c05227610e6b1e452"
+      },
+      {
+        "_path": "site-packages/narwhals/stable/v1/_namespace.py",
+        "path_type": "hardlink",
+        "sha256": "81fb1b4f847868b9a6740ad8df92d1a441cf8947992841275c6898f72a45b701",
+        "size_in_bytes": 296,
+        "sha256_in_prefix": "81fb1b4f847868b9a6740ad8df92d1a441cf8947992841275c6898f72a45b701"
+      },
+      {
+        "_path": "site-packages/narwhals/stable/v1/dependencies.py",
+        "path_type": "hardlink",
+        "sha256": "4aaa05d6330869f832bdfd8fbf1985c4db68d0842cd4792685c78a6f6f79256d",
+        "size_in_bytes": 4066,
+        "sha256_in_prefix": "4aaa05d6330869f832bdfd8fbf1985c4db68d0842cd4792685c78a6f6f79256d"
+      },
+      {
+        "_path": "site-packages/narwhals/stable/v1/dtypes.py",
+        "path_type": "hardlink",
+        "sha256": "9912e038ea8308b26728e1c90db8feba0e2dc11caf92c40c396347e42da3cbfb",
+        "size_in_bytes": 1130,
+        "sha256_in_prefix": "9912e038ea8308b26728e1c90db8feba0e2dc11caf92c40c396347e42da3cbfb"
+      },
+      {
+        "_path": "site-packages/narwhals/stable/v1/selectors.py",
+        "path_type": "hardlink",
+        "sha256": "6ce14943081466b6ac4acf577eb2d1320b082f76eeb980d2dba3778ec57a1d1d",
+        "size_in_bytes": 2563,
+        "sha256_in_prefix": "6ce14943081466b6ac4acf577eb2d1320b082f76eeb980d2dba3778ec57a1d1d"
+      },
+      {
+        "_path": "site-packages/narwhals/stable/v1/typing.py",
+        "path_type": "hardlink",
+        "sha256": "a39bddb393993c88b87eb86fd5e27a45403f925a5226e188e6a9905422281ef8",
+        "size_in_bytes": 5373,
+        "sha256_in_prefix": "a39bddb393993c88b87eb86fd5e27a45403f925a5226e188e6a9905422281ef8"
+      },
+      {
+        "_path": "site-packages/narwhals/stable/v2/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "5f2cfc5a0874cc3fca285e6696e589cfa8b8b211258726dbb144eaaf12ba561a",
+        "size_in_bytes": 44213,
+        "sha256_in_prefix": "5f2cfc5a0874cc3fca285e6696e589cfa8b8b211258726dbb144eaaf12ba561a"
+      },
+      {
+        "_path": "site-packages/narwhals/stable/v2/_namespace.py",
+        "path_type": "hardlink",
+        "sha256": "a180799eb146c6aa93a27911c7dbd46a7c81c46b3661bd23eff8ee332be7bd60",
+        "size_in_bytes": 296,
+        "sha256_in_prefix": "a180799eb146c6aa93a27911c7dbd46a7c81c46b3661bd23eff8ee332be7bd60"
+      },
+      {
+        "_path": "site-packages/narwhals/stable/v2/dependencies.py",
+        "path_type": "hardlink",
+        "sha256": "dc413f556bc06ba7a94cef7e14801ebab48349aa3e8a355367fc6aab50b80e03",
+        "size_in_bytes": 3265,
+        "sha256_in_prefix": "dc413f556bc06ba7a94cef7e14801ebab48349aa3e8a355367fc6aab50b80e03"
+      },
+      {
+        "_path": "site-packages/narwhals/stable/v2/dtypes.py",
+        "path_type": "hardlink",
+        "sha256": "88ca64d8a73598d8906266e83928268808a39254940474871762d328c2a719ef",
+        "size_in_bytes": 80,
+        "sha256_in_prefix": "88ca64d8a73598d8906266e83928268808a39254940474871762d328c2a719ef"
+      },
+      {
+        "_path": "site-packages/narwhals/stable/v2/selectors.py",
+        "path_type": "hardlink",
+        "sha256": "4ba7ad6d8337a8c65b6c8d79d1ad35ca60f58092eb438be9587623323224133e",
+        "size_in_bytes": 2563,
+        "sha256_in_prefix": "4ba7ad6d8337a8c65b6c8d79d1ad35ca60f58092eb438be9587623323224133e"
+      },
+      {
+        "_path": "site-packages/narwhals/stable/v2/typing.py",
+        "path_type": "hardlink",
+        "sha256": "0ede8b05ba6f275fad4e3ae7a30b7ecffa9687bfea0f162133f3300f1d6dea86",
+        "size_in_bytes": 2483,
+        "sha256_in_prefix": "0ede8b05ba6f275fad4e3ae7a30b7ecffa9687bfea0f162133f3300f1d6dea86"
+      },
+      {
+        "_path": "site-packages/narwhals/testing/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "782cbc9ad45c1f249989a58f576af6d432d9af39e3b51420823f32828426b36f",
+        "size_in_bytes": 219,
+        "sha256_in_prefix": "782cbc9ad45c1f249989a58f576af6d432d9af39e3b51420823f32828426b36f"
+      },
+      {
+        "_path": "site-packages/narwhals/testing/asserts/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/narwhals/testing/asserts/frame.py",
+        "path_type": "hardlink",
+        "sha256": "494368eed1722dc5c4c8428ad521da3e633a3bdf584a919828d7f9918dce6e6f",
+        "size_in_bytes": 10511,
+        "sha256_in_prefix": "494368eed1722dc5c4c8428ad521da3e633a3bdf584a919828d7f9918dce6e6f"
+      },
+      {
+        "_path": "site-packages/narwhals/testing/asserts/series.py",
+        "path_type": "hardlink",
+        "sha256": "334d4038fb58cc2ef87706aace85d8c153a04643cfe8cb1085a2f4efec1245b4",
+        "size_in_bytes": 12859,
+        "sha256_in_prefix": "334d4038fb58cc2ef87706aace85d8c153a04643cfe8cb1085a2f4efec1245b4"
+      },
+      {
+        "_path": "site-packages/narwhals/testing/asserts/utils.py",
+        "path_type": "hardlink",
+        "sha256": "9949e100a84c2cc295eeb4d8311145950bcb2008b91a94166151787e9f7cbf9a",
+        "size_in_bytes": 2211,
+        "sha256_in_prefix": "9949e100a84c2cc295eeb4d8311145950bcb2008b91a94166151787e9f7cbf9a"
+      },
+      {
+        "_path": "site-packages/narwhals/this.py",
+        "path_type": "hardlink",
+        "sha256": "261f476d2475d96fbaa3ff0ea1988d81f60565298f69de9eae3a79ed89df4848",
+        "size_in_bytes": 1573,
+        "sha256_in_prefix": "261f476d2475d96fbaa3ff0ea1988d81f60565298f69de9eae3a79ed89df4848"
+      },
+      {
+        "_path": "site-packages/narwhals/translate.py",
+        "path_type": "hardlink",
+        "sha256": "8997e9fadbb0badc0d6ea9bca640f6cb9268d1aec62ff798625b3361a36d1c40",
+        "size_in_bytes": 24323,
+        "sha256_in_prefix": "8997e9fadbb0badc0d6ea9bca640f6cb9268d1aec62ff798625b3361a36d1c40"
+      },
+      {
+        "_path": "site-packages/narwhals/typing.py",
+        "path_type": "hardlink",
+        "sha256": "a05ff0b14f585f86bff38f7266e6ba1f1feec50ae353d77ae0b9fdce8a310262",
+        "size_in_bytes": 15791,
+        "sha256_in_prefix": "a05ff0b14f585f86bff38f7266e6ba1f1feec50ae353d77ae0b9fdce8a310262"
+      },
+      {
+        "_path": "site-packages/narwhals/utils.py",
+        "path_type": "hardlink",
+        "sha256": "bc2a016bd32946e370ebe7b5104ac7e714c2d7f2ce4ecf76a3946cfd71fdd51f",
+        "size_in_bytes": 249,
+        "sha256_in_prefix": "bc2a016bd32946e370ebe7b5104ac7e714c2d7f2ce4ecf76a3946cfd71fdd51f"
+      },
+      {
+        "_path": "site-packages/narwhals-2.29.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/narwhals-2.29.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "10f6c4c5a017640f6c8406f5833adea64a4929f93fd737e877ca6c08f5f851c2",
+        "size_in_bytes": 15565,
+        "sha256_in_prefix": "10f6c4c5a017640f6c8406f5833adea64a4929f93fd737e877ca6c08f5f851c2"
+      },
+      {
+        "_path": "site-packages/narwhals-2.29.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "b6a28b4a13a1335c3084f775f1228b6d5a0fb098411985702883c4be69ae382c",
+        "size_in_bytes": 24609,
+        "sha256_in_prefix": "b6a28b4a13a1335c3084f775f1228b6d5a0fb098411985702883c4be69ae382c"
+      },
+      {
+        "_path": "site-packages/narwhals-2.29.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/narwhals-2.29.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "de2431d790b25f01a2e1d6f281e7730383394f57aa3bf4a3c1d3df526aadd82c",
+        "size_in_bytes": 81,
+        "sha256_in_prefix": "de2431d790b25f01a2e1d6f281e7730383394f57aa3bf4a3c1d3df526aadd82c"
+      },
+      {
+        "_path": "site-packages/narwhals-2.29.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "cde2b6f9453aabe37c8b7c81a54f4f67d223759fb4052bbe20aedd1a4598d609",
+        "size_in_bytes": 128,
+        "sha256_in_prefix": "cde2b6f9453aabe37c8b7c81a54f4f67d223759fb4052bbe20aedd1a4598d609"
+      },
+      {
+        "_path": "site-packages/narwhals-2.29.0.dist-info/licenses/LICENSE.md",
+        "path_type": "hardlink",
+        "sha256": "811445f30147b8f0c9d444c9025fd528f9532c54b7b83f6e2368473dc91cfdf0",
+        "size_in_bytes": 1082,
+        "sha256_in_prefix": "811445f30147b8f0c9d444c9025fd528f9532c54b7b83f6e2368473dc91cfdf0"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5014
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 157
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/dataframe.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 58625
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/expr.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13122
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/group_by.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12546
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/namespace.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 33484
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/selectors.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2010
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/series.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 103557
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/series_cat.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1702
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/series_dt.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 20816
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/series_list.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5036
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/series_map.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1295
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/series_str.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14765
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/series_struct.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1382
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/typing.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3307
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_arrow/__pycache__/utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 50776
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2578
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/any_namespace.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 22153
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/column.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 23843
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/dataframe.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 40859
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/expr.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 108148
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/group_by.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12360
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/namespace.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 29506
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/selectors.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 33446
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/series.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 42389
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/typing.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6601
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_compliant/__pycache__/window.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1182
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/_constants.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1213
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_dask/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 156
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_dask/__pycache__/dataframe.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 35541
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_dask/__pycache__/expr.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 54994
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_dask/__pycache__/expr_dt.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 18576
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_dask/__pycache__/expr_list.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8213
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_dask/__pycache__/expr_str.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15452
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_dask/__pycache__/group_by.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11595
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_dask/__pycache__/namespace.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 28567
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_dask/__pycache__/selectors.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2020
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_dask/__pycache__/utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8206
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 158
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/dataframe.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 37700
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/expr.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 27422
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/expr_dt.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12993
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/expr_list.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8713
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/expr_map.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2094
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/expr_str.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6326
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/expr_struct.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1568
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/group_by.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2683
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/namespace.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 23087
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/selectors.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2185
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/series.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3343
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/typing.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 917
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_duckdb/__pycache__/utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 26674
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/_duration.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5188
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/_enum.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1840
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/_exceptions.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2640
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/_expression_parsing.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 49716
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 156
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/dataframe.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 32714
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/expr.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 32250
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/expr_dt.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9197
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/expr_list.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10080
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/expr_map.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1819
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/expr_str.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12119
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/expr_struct.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1746
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/group_by.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2463
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/namespace.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19145
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/selectors.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2142
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/series.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3253
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_ibis/__pycache__/utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19457
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_interchange/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 163
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_interchange/__pycache__/dataframe.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10903
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_interchange/__pycache__/series.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3788
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/_namespace.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 18492
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/_native.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 24291
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 163
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/dataframe.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 79365
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/expr.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19553
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/group_by.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 25623
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/namespace.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 42735
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/selectors.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2122
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/series.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 104473
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/series_cat.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1412
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/series_dt.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 23264
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/series_list.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7772
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/series_map.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1758
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/series_str.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16737
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/series_struct.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1390
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/typing.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1160
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_pandas_like/__pycache__/utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 37535
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_polars/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 158
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_polars/__pycache__/dataframe.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 50837
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_polars/__pycache__/expr.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 47067
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_polars/__pycache__/group_by.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5945
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_polars/__pycache__/namespace.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 32895
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_polars/__pycache__/series.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 62854
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_polars/__pycache__/typing.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 448
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_polars/__pycache__/utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 26642
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 162
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/dataframe.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 38520
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/expr.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 37390
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/expr_dt.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16481
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/expr_list.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12231
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/expr_map.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1896
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/expr_str.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7354
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/expr_struct.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1799
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/group_by.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2788
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/namespace.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 29382
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/selectors.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2258
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_spark_like/__pycache__/utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 18015
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_sql/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 155
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_sql/__pycache__/dataframe.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5933
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_sql/__pycache__/expr.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 77350
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_sql/__pycache__/expr_dt.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5902
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_sql/__pycache__/expr_str.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16162
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_sql/__pycache__/group_by.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2820
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_sql/__pycache__/namespace.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10268
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/_sql/__pycache__/typing.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 717
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/_translate.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 18602
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/_typing.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5833
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/_typing_compat.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3541
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/_utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 137544
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/compliant.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1064
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/dataframe.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 166977
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/dependencies.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 50470
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/dtypes.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 55820
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/exceptions.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8100
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/expr.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 128344
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/expr_cat.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3399
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/expr_dt.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 35886
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/expr_list.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17135
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/expr_map.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3080
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/expr_name.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6866
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/expr_str.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 35404
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/expr_struct.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2736
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/functions.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 85933
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/group_by.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8510
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/plugins.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17714
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/schema.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19725
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/selectors.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15706
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/series.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 136836
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/series_cat.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3303
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/series_dt.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 28152
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/series_list.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11514
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/series_map.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2088
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/series_str.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 30646
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/series_struct.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1950
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/sql.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5729
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/stable/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 297
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/stable/v1/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 72938
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/stable/v1/__pycache__/_dtypes.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6106
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/stable/v1/__pycache__/_namespace.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 707
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/stable/v1/__pycache__/dependencies.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4729
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/stable/v1/__pycache__/dtypes.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1692
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/stable/v1/__pycache__/selectors.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5328
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/stable/v1/__pycache__/typing.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2329
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/stable/v2/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 69003
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/stable/v2/__pycache__/_namespace.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 707
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/stable/v2/__pycache__/dependencies.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4319
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/stable/v2/__pycache__/dtypes.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 241
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/stable/v2/__pycache__/selectors.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5328
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/stable/v2/__pycache__/typing.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1290
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/testing/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 386
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/testing/asserts/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 166
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/testing/asserts/__pycache__/frame.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11205
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/testing/asserts/__pycache__/series.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15747
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/testing/asserts/__pycache__/utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3137
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/this.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1729
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/translate.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 29651
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/typing.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16569
+      },
+      {
+        "_path": "lib/python3.15/site-packages/narwhals/__pycache__/utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 338
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/narwhals-2.29.0-pyh5ded981_0",
+    "type": 1
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "name": "libtiff",
+  "version": "4.7.2",
+  "build": "h87d37ca_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libtiff-4.7.2-h87d37ca_2.conda",
+  "md5": "ac0e529ed6020472c12f740602e58ab5",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libtiff-4.7.2-h87d37ca_2.conda",
+  "sha256": "3c1cf481a60ed8598093641b3a41ee1a7bb78413029ec566a238927504e941bd",
+  "depends": [
+    "__osx >=11.0",
+    "lerc >=4.3.0,<5.0a0",
+    "libcxx >=21",
+    "libdeflate >=1.26,<1.27.0a0",
+    "libjpeg-turbo >=3.2.1,<4.0a0",
+    "liblzma >=5.8.3,<6.0a0",
+    "libwebp-base >=1.6.0,<2.0a0",
+    "libzlib >=1.3.2,<2.0a0",
+    "zstd >=1.5.7,<1.6.0a0"
+  ],
+  "constrains": [],
+  "license": "HPND",
+  "timestamp": 1794045696000,
+  "size": 380333,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/libtiff-4.7.2-h87d37ca_2.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/libtiff-4.7.2-h87d37ca_2",
+  "files": [
+    "bin/fax2ps",
+    "bin/fax2tiff",
+    "bin/pal2rgb",
+    "bin/ppm2tiff",
+    "bin/raw2tiff",
+    "bin/tiff2bw",
+    "bin/tiff2pdf",
+    "bin/tiff2ps",
+    "bin/tiff2rgba",
+    "bin/tiffcmp",
+    "bin/tiffcp",
+    "bin/tiffcrop",
+    "bin/tiffdither",
+    "bin/tiffdump",
+    "bin/tiffinfo",
+    "bin/tiffmedian",
+    "bin/tiffset",
+    "bin/tiffsplit",
+    "include/tiff.h",
+    "include/tiffconf.h",
+    "include/tiffio.h",
+    "include/tiffio.hxx",
+    "include/tiffvers.h",
+    "lib/libtiff.6.dylib",
+    "lib/libtiff.dylib",
+    "lib/libtiffxx.6.dylib",
+    "lib/libtiffxx.dylib",
+    "lib/pkgconfig/libtiff-4.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/fax2ps",
+        "path_type": "hardlink",
+        "sha256": "912f81660284f71b71f425753d059a842623a51ae007a25a0c21a81b1bbfed10",
+        "size_in_bytes": 53728,
+        "sha256_in_prefix": "912f81660284f71b71f425753d059a842623a51ae007a25a0c21a81b1bbfed10"
+      },
+      {
+        "_path": "bin/fax2tiff",
+        "path_type": "hardlink",
+        "sha256": "2a22b9c49d37690845055ff8e39155e3c1018dacf79235ba80477df86be7579c",
+        "size_in_bytes": 53888,
+        "sha256_in_prefix": "2a22b9c49d37690845055ff8e39155e3c1018dacf79235ba80477df86be7579c"
+      },
+      {
+        "_path": "bin/pal2rgb",
+        "path_type": "hardlink",
+        "sha256": "d1be3a4028904a57fba39f62d8c1e6875ed84729b2f57dd2dcee953df1084552",
+        "size_in_bytes": 52640,
+        "sha256_in_prefix": "d1be3a4028904a57fba39f62d8c1e6875ed84729b2f57dd2dcee953df1084552"
+      },
+      {
+        "_path": "bin/ppm2tiff",
+        "path_type": "hardlink",
+        "sha256": "ecfad9c8860c9378aa8b5b72d520924b5c911c5ad45a59eaa268ac5c121d44a9",
+        "size_in_bytes": 52944,
+        "sha256_in_prefix": "ecfad9c8860c9378aa8b5b72d520924b5c911c5ad45a59eaa268ac5c121d44a9"
+      },
+      {
+        "_path": "bin/raw2tiff",
+        "path_type": "hardlink",
+        "sha256": "a872a01e8276a6b1e12994574afb424e0064e61d49ec1560336d1c840bf6a835",
+        "size_in_bytes": 53264,
+        "sha256_in_prefix": "a872a01e8276a6b1e12994574afb424e0064e61d49ec1560336d1c840bf6a835"
+      },
+      {
+        "_path": "bin/tiff2bw",
+        "path_type": "hardlink",
+        "sha256": "5213d2194a93872d8adaa7df7d972ee855f4d23986073398ff87b57ed56dd897",
+        "size_in_bytes": 52960,
+        "sha256_in_prefix": "5213d2194a93872d8adaa7df7d972ee855f4d23986073398ff87b57ed56dd897"
+      },
+      {
+        "_path": "bin/tiff2pdf",
+        "path_type": "hardlink",
+        "sha256": "1ee86ee484a42f38b40f2df1468c4a15be60341cec19a4eaeb9d616221df31fe",
+        "size_in_bytes": 125872,
+        "sha256_in_prefix": "1ee86ee484a42f38b40f2df1468c4a15be60341cec19a4eaeb9d616221df31fe"
+      },
+      {
+        "_path": "bin/tiff2ps",
+        "path_type": "hardlink",
+        "sha256": "d5492d22ab01a41b7c1ca3d812b0eb0adf7c4a23a122f3d03eb1a9100eec2a7a",
+        "size_in_bytes": 90656,
+        "sha256_in_prefix": "d5492d22ab01a41b7c1ca3d812b0eb0adf7c4a23a122f3d03eb1a9100eec2a7a"
+      },
+      {
+        "_path": "bin/tiff2rgba",
+        "path_type": "hardlink",
+        "sha256": "44d70aca209f11b9740322292313d99d2a2411709c6b553abe37f61a69456ad3",
+        "size_in_bytes": 54080,
+        "sha256_in_prefix": "44d70aca209f11b9740322292313d99d2a2411709c6b553abe37f61a69456ad3"
+      },
+      {
+        "_path": "bin/tiffcmp",
+        "path_type": "hardlink",
+        "sha256": "622f09a36b0b77faedc74b0866454d9fbca904ef8bdb84eb3c1f75f8d8448b70",
+        "size_in_bytes": 52992,
+        "sha256_in_prefix": "622f09a36b0b77faedc74b0866454d9fbca904ef8bdb84eb3c1f75f8d8448b70"
+      },
+      {
+        "_path": "bin/tiffcp",
+        "path_type": "hardlink",
+        "sha256": "274a62e32b90e731121ff3ec000ca682fd8adc3dbe35536b5ac7841c7027eb9b",
+        "size_in_bytes": 90304,
+        "sha256_in_prefix": "274a62e32b90e731121ff3ec000ca682fd8adc3dbe35536b5ac7841c7027eb9b"
+      },
+      {
+        "_path": "bin/tiffcrop",
+        "path_type": "hardlink",
+        "sha256": "4a34f242df0fcd6f26cf2479400b59c0e707b7602979d01a73d2766ad48c67cb",
+        "size_in_bytes": 157808,
+        "sha256_in_prefix": "4a34f242df0fcd6f26cf2479400b59c0e707b7602979d01a73d2766ad48c67cb"
+      },
+      {
+        "_path": "bin/tiffdither",
+        "path_type": "hardlink",
+        "sha256": "47c02df5195b617f780915f0ba163d6d4719e919166d150b3d78bd6799ba27cf",
+        "size_in_bytes": 52864,
+        "sha256_in_prefix": "47c02df5195b617f780915f0ba163d6d4719e919166d150b3d78bd6799ba27cf"
+      },
+      {
+        "_path": "bin/tiffdump",
+        "path_type": "hardlink",
+        "sha256": "7a49be399b5b8575345d8cbd2eb99afc130743f6a957280b1d3f417e407c88d1",
+        "size_in_bytes": 53744,
+        "sha256_in_prefix": "7a49be399b5b8575345d8cbd2eb99afc130743f6a957280b1d3f417e407c88d1"
+      },
+      {
+        "_path": "bin/tiffinfo",
+        "path_type": "hardlink",
+        "sha256": "a1e8325803f6c8ee88ea2abf9aaa827356096b1e1a8db7fffee429d8256648ef",
+        "size_in_bytes": 55200,
+        "sha256_in_prefix": "a1e8325803f6c8ee88ea2abf9aaa827356096b1e1a8db7fffee429d8256648ef"
+      },
+      {
+        "_path": "bin/tiffmedian",
+        "path_type": "hardlink",
+        "sha256": "d10cd54a7939e73f60dc6cf918151e2878276383bff573f3c08d888cce1fd250",
+        "size_in_bytes": 53104,
+        "sha256_in_prefix": "d10cd54a7939e73f60dc6cf918151e2878276383bff573f3c08d888cce1fd250"
+      },
+      {
+        "_path": "bin/tiffset",
+        "path_type": "hardlink",
+        "sha256": "cb41e98119e5743af6588b84350f9a8beec906f97c8254b3874c1573ab1310f0",
+        "size_in_bytes": 53632,
+        "sha256_in_prefix": "cb41e98119e5743af6588b84350f9a8beec906f97c8254b3874c1573ab1310f0"
+      },
+      {
+        "_path": "bin/tiffsplit",
+        "path_type": "hardlink",
+        "sha256": "ffe9f9538e234f1460a9ff0c537ae2ec1e880fd7c19b26ff6bb86bcdb273365d",
+        "size_in_bytes": 53840,
+        "sha256_in_prefix": "ffe9f9538e234f1460a9ff0c537ae2ec1e880fd7c19b26ff6bb86bcdb273365d"
+      },
+      {
+        "_path": "include/tiff.h",
+        "path_type": "hardlink",
+        "sha256": "ff8668357867cefdb31d7807a441fea04422bcff929303be09e16d99c7528fa6",
+        "size_in_bytes": 59948,
+        "sha256_in_prefix": "ff8668357867cefdb31d7807a441fea04422bcff929303be09e16d99c7528fa6"
+      },
+      {
+        "_path": "include/tiffconf.h",
+        "path_type": "hardlink",
+        "sha256": "4848820c02e5f5a005e87107f6dcd0e3ca88db5ae15b668d71ccfcca2ce5be91",
+        "size_in_bytes": 3978,
+        "sha256_in_prefix": "4848820c02e5f5a005e87107f6dcd0e3ca88db5ae15b668d71ccfcca2ce5be91"
+      },
+      {
+        "_path": "include/tiffio.h",
+        "path_type": "hardlink",
+        "sha256": "03ed4a148b230ae5ae3636b07b66e97d55956f9a13c4baf98ed707fc7e712f5e",
+        "size_in_bytes": 29505,
+        "sha256_in_prefix": "03ed4a148b230ae5ae3636b07b66e97d55956f9a13c4baf98ed707fc7e712f5e"
+      },
+      {
+        "_path": "include/tiffio.hxx",
+        "path_type": "hardlink",
+        "sha256": "cd7ebd22cdba45167415b000e923f7d0ef9301028a3e775e3ace9e8c60d15ece",
+        "size_in_bytes": 1525,
+        "sha256_in_prefix": "cd7ebd22cdba45167415b000e923f7d0ef9301028a3e775e3ace9e8c60d15ece"
+      },
+      {
+        "_path": "include/tiffvers.h",
+        "path_type": "hardlink",
+        "sha256": "9febac3e31b5a359fa4d79c4f359d59e368e847fe718c70ea3335a579836f272",
+        "size_in_bytes": 1415,
+        "sha256_in_prefix": "9febac3e31b5a359fa4d79c4f359d59e368e847fe718c70ea3335a579836f272"
+      },
+      {
+        "_path": "lib/libtiff.6.dylib",
+        "path_type": "hardlink",
+        "sha256": "e7d6498b1be7e504809ee7f982dd698234a5eb9cd1f489f230e191404e777a83",
+        "size_in_bytes": 566192,
+        "sha256_in_prefix": "e7d6498b1be7e504809ee7f982dd698234a5eb9cd1f489f230e191404e777a83"
+      },
+      {
+        "_path": "lib/libtiff.dylib",
+        "path_type": "softlink",
+        "sha256": "e7d6498b1be7e504809ee7f982dd698234a5eb9cd1f489f230e191404e777a83",
+        "size_in_bytes": 566192
+      },
+      {
+        "_path": "lib/libtiffxx.6.dylib",
+        "path_type": "hardlink",
+        "sha256": "0425f6df40c0b5d2aab504d39490fe52fd37ef454b953899e495c6d6e26591a5",
+        "size_in_bytes": 55728,
+        "sha256_in_prefix": "0425f6df40c0b5d2aab504d39490fe52fd37ef454b953899e495c6d6e26591a5"
+      },
+      {
+        "_path": "lib/libtiffxx.dylib",
+        "path_type": "softlink",
+        "sha256": "0425f6df40c0b5d2aab504d39490fe52fd37ef454b953899e495c6d6e26591a5",
+        "size_in_bytes": 55728
+      },
+      {
+        "_path": "lib/pkgconfig/libtiff-4.pc",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/libtiff_1794045592605/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_p",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "45b85a894d16cdfa2fa54f842b8102e51636ad52fb1707f14fd7da8f4d4a1fad",
+        "size_in_bytes": 471,
+        "sha256_in_prefix": "2ff13509e86847c82fd4d1842bc7ee00d75e05c483a112a92f0891003ddcd56f"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/libtiff-4.7.2-h87d37ca_2",
+    "type": 1
+  }
+}
