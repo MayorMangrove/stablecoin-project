@@ -151,3 +151,20 @@
 # conda version: 26.1.1
 +conda-forge/noarch::python-dotenv-1.2.4-pyh5ded981_0
 # update specs: ['python-dotenv']
+==> 2026-12-11 20:31:44 <==
+# cmd: /opt/anaconda3/bin/conda install category_encoders
+# conda version: 26.1.1
++conda-forge/noarch::category_encoders-2.13.0-pyh5ded981_0
++conda-forge/noarch::formulaic-1.2.2-pyhd8ed1ab_0
++conda-forge/noarch::interface_meta-1.3.0-pyhd8ed1ab_1
++conda-forge/noarch::patsy-1.0.3-pyhcf101f3_0
++conda-forge/noarch::typing-extensions-4.16.0-h69aa097_0
++conda-forge/osx-arm64::statsmodels-0.15.0-np2py315h192d90f_2
++conda-forge/osx-arm64::wrapt-2.5.2-py315h829fc9d_0
+# update specs: ['category_encoders']
+==> 2026-12-15 17:42:06 <==
+# cmd: /opt/anaconda3/bin/conda install seaborn
+# conda version: 26.1.1
++conda-forge/noarch::seaborn-0.13.2-hd8ed1ab_3
++conda-forge/noarch::seaborn-base-0.13.2-pyhd8ed1ab_3
+# update specs: ['seaborn']

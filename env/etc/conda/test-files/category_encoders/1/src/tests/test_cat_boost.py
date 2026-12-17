@@ -1,0 +1,184 @@
+"""Tests for cat boost encoder."""
+
+from unittest import TestCase  # or `from unittest import ...` if on Python 3.4+
+
+import category_encoders as encoders
+import numpy as np
+import pandas as pd
+import pytest
+
+
+class TestCatBoostEncoder(TestCase):
+    """Tests for the CatBoostEncoder."""
+
+    def test_cat_boost(self):
+        """Test the CatBoostEncoder."""
+        X = pd.DataFrame({'col1': ['A', 'B', 'B', 'C', 'A']})
+        y = pd.Series([1, 0, 1, 0, 1])
+        enc = encoders.CatBoostEncoder()
+        obtained = enc.fit_transform(X, y)
+        self.assertEqual(
+            list(obtained['col1']),
+            [0.6, 0.6, 0.6 / 2, 0.6, 1.6 / 2],
+            'The nominator is incremented by the prior. The denominator by 1.',
+        )
+
+        # For testing set, use statistics calculated on all the training data.
+        # See: CatBoost: unbiased boosting with categorical features, page 4.
+        X_t = pd.DataFrame({'col1': ['B', 'B', 'A']})
+        obtained = enc.transform(X_t)
+        self.assertEqual(list(obtained['col1']), [1.6 / 3, 1.6 / 3, 2.6 / 3])
+
+    def test_cat_boost_missing(self):
+        """Test the CatBoostEncoder with missing values.
+
+        Should impute according to cat boost for missing values.
+        """
+        X = pd.DataFrame({'col1': ['A', 'B', 'B', 'C', 'A', np.nan, np.nan, np.nan]})
+        y = pd.Series([1, 0, 1, 0, 1, 0, 1, 0])
+        enc = encoders.CatBoostEncoder(handle_missing='value')
+        obtained = enc.fit_transform(X, y)
+        self.assertEqual(
+            list(obtained['col1']),
+            [0.5, 0.5, 0.5 / 2, 0.5, 1.5 / 2, 0.5, 0.5 / 2, 1.5 / 3],
+            'We treat None as another category.',
+        )
+
+        X_t = pd.DataFrame({'col1': ['B', 'B', 'A', np.nan]})
+        obtained = enc.transform(X_t)
+        self.assertEqual(list(obtained['col1']), [1.5 / 3, 1.5 / 3, 2.5 / 3, 1.5 / 4])
+
+    def test_cat_boost_reference(self):
+        """Test a specific case mentioned on catboost website.
+
+        The reference is from:
+          https://catboost.ai/docs/concepts/algorithm-main-stages_cat-to-numberic.html
+        paragraph:
+            Transforming categorical features to numerical features in classification
+        as obtained on 17 Aug 2019.
+        """
+        X = pd.DataFrame({'col1': ['rock', 'indie', 'rock', 'rock', 'pop', 'indie', 'rock']})
+        y = pd.Series([0, 0, 1, 1, 1, 0, 0])
+        enc = encoders.CatBoostEncoder()
+        obtained = enc.fit_transform(X, y)
+        # Since we do not support prior passing, we replace the prior in the reference = 0.05
+        # with the sample prior = 3/7.
+        prior = 3.0 / 7
+        self.assertEqual(
+            list(obtained['col1']),
+            [prior, prior, prior / 2, (1 + prior) / 3, prior, prior / 2, (2 + prior) / 4],
+        )
+
+    def test_cat_boost_reference_2(self):
+        """Test another reference case stated in a video.
+
+        The reference is from:
+          https://www.youtube.com/watch?v=hqYQ8Yj9vB0
+        time:
+            35:03
+        as obtained on 21 Aug 2019.
+        Note: they have an error at line [smooth 6 4.3 4.1]. It should be [smooth 6 4 4.1 3.9]
+        """
+        X = pd.DataFrame(
+            {'col1': ['fuzzy', 'soft', 'smooth', 'fuzzy', 'smooth', 'soft', 'smooth', 'smooth']}
+        )
+        y = pd.Series([4, 1, 4, 3, 6, 0, 7, 5])
+        enc = encoders.CatBoostEncoder()
+        obtained = enc.fit_transform(X, y)
+        prior = 30.0 / 8
+        self.assertEqual(
+            list(obtained['col1']),
+            [
+                prior,
+                prior,
+                prior,
+                (4 + prior) / 2,
+                (4 + prior) / 2,
+                (1 + prior) / 2,
+                (10 + prior) / 3,
+                (17 + prior) / 4,
+            ],
+        )
+
+
+@pytest.mark.parametrize(
+    'categories',
+    [[1, '1'], [None, 'None'], [np.nan, 'nan'], [pd.NA, '<NA>'], [True, 'True'], ['A', 'B']],
+)
+@pytest.mark.parametrize('index', [None, [7, 3, 8, 1]])
+def test_cat_boost_preserves_category_identity(categories, index):
+    """Running target statistics must not combine distinct category values."""
+    X = pd.DataFrame({'col': categories * 2}, index=index)
+    y = pd.Series([1, 0, 1, 0], index=X.index)
+    encoder = encoders.CatBoostEncoder(cols=['col'])
+
+    result = encoder.fit_transform(X, y)
+
+    # Each category starts from the prior; its next value uses only its own target.
+    np.testing.assert_allclose(result['col'], [0.5, 0.5, 0.75, 0.25])
+    pd.testing.assert_index_equal(result.index, X.index)
+
+
+def test_cat_boost_groups_missing_representations():
+    """None, NaN and pd.NA belong to one missing category, apart from strings."""
+    X = pd.DataFrame({'col': [None, 'nan', np.nan, 'nan', pd.NA, 'nan']})
+    y = pd.Series([1, 0, 1, 0, 1, 0])
+
+    result = encoders.CatBoostEncoder(cols=['col']).fit_transform(X, y)
+
+    np.testing.assert_allclose(result['col'], [0.5, 0.5, 0.75, 0.25, 2.5 / 3, 0.5 / 3])
+
+
+@pytest.mark.parametrize('handle_missing', ['value', 'return_nan'])
+def test_cat_boost_nullable_integer_with_missing(handle_missing):
+    """A nullable integer column with pd.NA is encoded like the same column with NaN."""
+    values = [1, 2, 3, 1, 2, None, 3, 2]
+    X_nullable = pd.DataFrame({'col': pd.array(values, dtype='Int64')})
+    X_float = pd.DataFrame({'col': pd.array(values, dtype='float64')})
+    y = pd.Series([0, 1, 0, 1, 1, 0, 1, 0])
+
+    expected = encoders.CatBoostEncoder(cols=['col'], handle_missing=handle_missing).fit_transform(
+        X_float, y
+    )
+    result = encoders.CatBoostEncoder(cols=['col'], handle_missing=handle_missing).fit_transform(
+        X_nullable, y
+    )
+
+    np.testing.assert_allclose(result['col'].to_numpy(dtype=float), expected['col'].to_numpy())
+
+
+def test_cat_boost_nullable_integer_missing_at_transform():
+    """A pd.NA that only appears in the data to transform gets the prior, not an error."""
+    X_train = pd.DataFrame({'col': pd.array([1, 2, 3, 1, 2, 3], dtype='Int64')})
+    X_test = pd.DataFrame({'col': pd.array([1, None, 4], dtype='Int64')})
+    y = pd.Series([0, 1, 0, 1, 1, 0])
+    encoder = encoders.CatBoostEncoder(cols=['col'], handle_missing='value', handle_unknown='value')
+    encoder.fit(X_train, y)
+
+    result = encoder.transform(X_test)
+
+    prior = y.mean()
+    encoded = result['col'].to_numpy(dtype=float)
+    np.testing.assert_allclose(encoded[1:], [prior, prior])
+
+
+@pytest.mark.parametrize(
+    ('handle_unknown', 'expected'), [('value', 3.0), ('return_nan', np.nan), ('error', None)]
+)
+@pytest.mark.parametrize(
+    ('known', 'other', 'unseen'),
+    [(1, 2, 'unseen'), (2**53 + 2, 2**53 + 1, float(2**53))],
+    ids=['string', 'float-near-large-integer'],
+)
+def test_cat_boost_unknown_after_fitting_integers(handle_unknown, expected, known, other, unseen):
+    """Unseen labels follow the unknown policy even when their dtype differs."""
+    X_train = pd.DataFrame({'col': [known, known, other, other]})
+    X_test = pd.DataFrame({'col': [known, unseen, None]})
+    encoder = encoders.CatBoostEncoder(cols=['col'], handle_unknown=handle_unknown)
+    encoder.fit(X_train, [0.0, 2.0, 4.0, 6.0])
+
+    if handle_unknown == 'error':
+        with pytest.raises(ValueError, match='Columns to be encoded cannot contain new values'):
+            encoder.transform(X_test)
+    else:
+        np.testing.assert_allclose(encoder.transform(X_test)['col'], [5 / 3, expected, 3.0])

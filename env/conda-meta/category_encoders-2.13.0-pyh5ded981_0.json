@@ -1,0 +1,895 @@
+{
+  "name": "category_encoders",
+  "version": "2.13.0",
+  "build": "pyh5ded981_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "category_encoders-2.13.0-pyh5ded981_0.conda",
+  "md5": "412dabfc7b8d721a8ad031502471e120",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/category_encoders-2.13.0-pyh5ded981_0.conda",
+  "sha256": "30001e46dfabd0faba4c99df07de4a5a35f1d43c3127e7ab420f81e1e3298932",
+  "depends": [
+    "numpy >=1.14.0",
+    "pandas >=1.0.5",
+    "python >=3.11",
+    "scikit-learn >=1.6.0",
+    "scipy >=1.0.0",
+    "statsmodels >=0.9.0",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "BSD-3-Clause",
+  "package_type": "noarch_python",
+  "timestamp": 1796653704000,
+  "size": 141150,
+  "requested_spec": "category_encoders",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/category_encoders-2.13.0-pyh5ded981_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/category_encoders-2.13.0-pyh5ded981_0",
+  "files": [
+    "etc/conda/test-files/category_encoders/1/src/tests/__init__.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/helpers.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_backward_difference.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_basen.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_binary.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_cat_boost.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_clone.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_column_name_collisions.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_composite_cols.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_contrasts.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_count.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_count_target.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_count_target_stability.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_datasets.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_encoders.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_feature_names.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_feature_names_in.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_glmm.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_gray.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_handle_strategies.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_hashing.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_helmert.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_helpers.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_inverse_prefixed_columns.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_james_stein.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_leave_one_out.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_m_estimate.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_m_validation.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_min_group_size.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_multi_hot.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_nested_cv_parameters.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_nested_cv_partition.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_one_hot.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_one_hot_get_dummies_parity.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_ordinal.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_ordinal_golden.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_polynomial.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_polynomial_wrapper_index.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_quantile_encoder.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_rankhot.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_set_params_cols.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_sum_coding.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_target_encoder.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_utils.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_woe.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_wrapper.py",
+    "etc/conda/test-files/category_encoders/1/src/tests/test_wrapper_fit_return.py",
+    "lib/python3.15/site-packages/category_encoders/__init__.py",
+    "lib/python3.15/site-packages/category_encoders/_contrasts.py",
+    "lib/python3.15/site-packages/category_encoders/backward_difference.py",
+    "lib/python3.15/site-packages/category_encoders/base_contrast_encoder.py",
+    "lib/python3.15/site-packages/category_encoders/basen.py",
+    "lib/python3.15/site-packages/category_encoders/binary.py",
+    "lib/python3.15/site-packages/category_encoders/cat_boost.py",
+    "lib/python3.15/site-packages/category_encoders/count.py",
+    "lib/python3.15/site-packages/category_encoders/count_target.py",
+    "lib/python3.15/site-packages/category_encoders/datasets/__init__.py",
+    "lib/python3.15/site-packages/category_encoders/datasets/_base.py",
+    "lib/python3.15/site-packages/category_encoders/datasets/data/compass.csv",
+    "lib/python3.15/site-packages/category_encoders/datasets/data/postcode_dataset_100.csv",
+    "lib/python3.15/site-packages/category_encoders/glmm.py",
+    "lib/python3.15/site-packages/category_encoders/gray.py",
+    "lib/python3.15/site-packages/category_encoders/hashing.py",
+    "lib/python3.15/site-packages/category_encoders/helmert.py",
+    "lib/python3.15/site-packages/category_encoders/james_stein.py",
+    "lib/python3.15/site-packages/category_encoders/leave_one_out.py",
+    "lib/python3.15/site-packages/category_encoders/m_estimate.py",
+    "lib/python3.15/site-packages/category_encoders/multi_hot.py",
+    "lib/python3.15/site-packages/category_encoders/one_hot.py",
+    "lib/python3.15/site-packages/category_encoders/ordinal.py",
+    "lib/python3.15/site-packages/category_encoders/polynomial.py",
+    "lib/python3.15/site-packages/category_encoders/quantile_encoder.py",
+    "lib/python3.15/site-packages/category_encoders/rankhot.py",
+    "lib/python3.15/site-packages/category_encoders/sum_coding.py",
+    "lib/python3.15/site-packages/category_encoders/target_encoder.py",
+    "lib/python3.15/site-packages/category_encoders/utils.py",
+    "lib/python3.15/site-packages/category_encoders/woe.py",
+    "lib/python3.15/site-packages/category_encoders/wrapper.py",
+    "lib/python3.15/site-packages/category_encoders-2.13.0.dist-info/INSTALLER",
+    "lib/python3.15/site-packages/category_encoders-2.13.0.dist-info/METADATA",
+    "lib/python3.15/site-packages/category_encoders-2.13.0.dist-info/RECORD",
+    "lib/python3.15/site-packages/category_encoders-2.13.0.dist-info/REQUESTED",
+    "lib/python3.15/site-packages/category_encoders-2.13.0.dist-info/WHEEL",
+    "lib/python3.15/site-packages/category_encoders-2.13.0.dist-info/direct_url.json",
+    "lib/python3.15/site-packages/category_encoders-2.13.0.dist-info/licenses/LICENSE.md",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/_contrasts.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/backward_difference.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/base_contrast_encoder.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/basen.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/binary.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/cat_boost.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/count.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/count_target.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/datasets/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/datasets/__pycache__/_base.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/glmm.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/gray.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/hashing.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/helmert.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/james_stein.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/leave_one_out.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/m_estimate.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/multi_hot.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/one_hot.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/ordinal.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/polynomial.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/quantile_encoder.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/rankhot.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/sum_coding.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/target_encoder.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/woe.cpython-315.pyc",
+    "lib/python3.15/site-packages/category_encoders/__pycache__/wrapper.cpython-315.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "237c39af61cd2358aba92b4e5775aab151962acf5462877aca43f4a3da953da4",
+        "size_in_bytes": 46,
+        "sha256_in_prefix": "237c39af61cd2358aba92b4e5775aab151962acf5462877aca43f4a3da953da4"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/helpers.py",
+        "path_type": "hardlink",
+        "sha256": "f5d0f495d4088212019d80025df76e43aceac200c26c6d747ca3790092a73c70",
+        "size_in_bytes": 3299,
+        "sha256_in_prefix": "f5d0f495d4088212019d80025df76e43aceac200c26c6d747ca3790092a73c70"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_backward_difference.py",
+        "path_type": "hardlink",
+        "sha256": "c0978a2cc76c2131ded56a819c39d5684848dc3387dc0c72c251355b3ffa68c0",
+        "size_in_bytes": 706,
+        "sha256_in_prefix": "c0978a2cc76c2131ded56a819c39d5684848dc3387dc0c72c251355b3ffa68c0"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_basen.py",
+        "path_type": "hardlink",
+        "sha256": "11f039c168dd784f112c5d0ce510189127db33403b6abae8643c6ddb144e848a",
+        "size_in_bytes": 17369,
+        "sha256_in_prefix": "11f039c168dd784f112c5d0ce510189127db33403b6abae8643c6ddb144e848a"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_binary.py",
+        "path_type": "hardlink",
+        "sha256": "7cc82c91aeaf809ecd00f6ffde2806321ec5293efbfc6d19761defec41447e9f",
+        "size_in_bytes": 1158,
+        "sha256_in_prefix": "7cc82c91aeaf809ecd00f6ffde2806321ec5293efbfc6d19761defec41447e9f"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_cat_boost.py",
+        "path_type": "hardlink",
+        "sha256": "09e385ace7e0421d3dd30f7fd6283e602c858a360658fc1c856672e47810b955",
+        "size_in_bytes": 7394,
+        "sha256_in_prefix": "09e385ace7e0421d3dd30f7fd6283e602c858a360658fc1c856672e47810b955"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_clone.py",
+        "path_type": "hardlink",
+        "sha256": "7a7a2d3cdf873efdfefa76e4ea3d489d5f26edd8b9d775e75499e14f4e3cd94c",
+        "size_in_bytes": 3866,
+        "sha256_in_prefix": "7a7a2d3cdf873efdfefa76e4ea3d489d5f26edd8b9d775e75499e14f4e3cd94c"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_column_name_collisions.py",
+        "path_type": "hardlink",
+        "sha256": "50195cc97d88b0439e7beb763a7b1939e9120703e583ade4a376088ba442ac6e",
+        "size_in_bytes": 3882,
+        "sha256_in_prefix": "50195cc97d88b0439e7beb763a7b1939e9120703e583ade4a376088ba442ac6e"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_composite_cols.py",
+        "path_type": "hardlink",
+        "sha256": "017499918bb8c5d8319e2518db7566ab6e1cb9688a262ee61ffd55c13442f38a",
+        "size_in_bytes": 7040,
+        "sha256_in_prefix": "017499918bb8c5d8319e2518db7566ab6e1cb9688a262ee61ffd55c13442f38a"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_contrasts.py",
+        "path_type": "hardlink",
+        "sha256": "25914b42700ee3ecdee163fa8a38708a829bff7f7b0aa18c94814266c5057ba8",
+        "size_in_bytes": 2369,
+        "sha256_in_prefix": "25914b42700ee3ecdee163fa8a38708a829bff7f7b0aa18c94814266c5057ba8"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_count.py",
+        "path_type": "hardlink",
+        "sha256": "dca7bf5c91996262ff625668395e230f094689add89945f6e9678e5127fed8fd",
+        "size_in_bytes": 17123,
+        "sha256_in_prefix": "dca7bf5c91996262ff625668395e230f094689add89945f6e9678e5127fed8fd"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_count_target.py",
+        "path_type": "hardlink",
+        "sha256": "b833e7ea78ff251775d6b4a9ee21ca2b11ff73b7e78ba7b0a1392eb336d46621",
+        "size_in_bytes": 13108,
+        "sha256_in_prefix": "b833e7ea78ff251775d6b4a9ee21ca2b11ff73b7e78ba7b0a1392eb336d46621"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_count_target_stability.py",
+        "path_type": "hardlink",
+        "sha256": "5b9fea0e74c1d08d00868261514a35fab6347fa7c587067429e50dd0d5d50924",
+        "size_in_bytes": 1376,
+        "sha256_in_prefix": "5b9fea0e74c1d08d00868261514a35fab6347fa7c587067429e50dd0d5d50924"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_datasets.py",
+        "path_type": "hardlink",
+        "sha256": "0cadeec84e520ff5b6f438b2233bd0ae36f363971a763fd6ebf694df5ecadfbe",
+        "size_in_bytes": 1547,
+        "sha256_in_prefix": "0cadeec84e520ff5b6f438b2233bd0ae36f363971a763fd6ebf694df5ecadfbe"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_encoders.py",
+        "path_type": "hardlink",
+        "sha256": "7f4929d11275a9a885564c3c23dad7ace55a96d451afb2ffa7d350c161415718",
+        "size_in_bytes": 51990,
+        "sha256_in_prefix": "7f4929d11275a9a885564c3c23dad7ace55a96d451afb2ffa7d350c161415718"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_feature_names.py",
+        "path_type": "hardlink",
+        "sha256": "cd66d02c6af36ca2f33ce368b9d1c0e874a5b185d0b229e033072cbc1f487afd",
+        "size_in_bytes": 3733,
+        "sha256_in_prefix": "cd66d02c6af36ca2f33ce368b9d1c0e874a5b185d0b229e033072cbc1f487afd"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_feature_names_in.py",
+        "path_type": "hardlink",
+        "sha256": "c0e814d82fe5c8aff85a7d0890c8257fc83bda10140cc23ff23892cf42da8f93",
+        "size_in_bytes": 1006,
+        "sha256_in_prefix": "c0e814d82fe5c8aff85a7d0890c8257fc83bda10140cc23ff23892cf42da8f93"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_glmm.py",
+        "path_type": "hardlink",
+        "sha256": "8bcb35ab22392b8114689e75776dfe0dda455ec8adaa01eb21f9565f105b0e9d",
+        "size_in_bytes": 3878,
+        "sha256_in_prefix": "8bcb35ab22392b8114689e75776dfe0dda455ec8adaa01eb21f9565f105b0e9d"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_gray.py",
+        "path_type": "hardlink",
+        "sha256": "ee4eadea8188321beca99696d56cb951410ee5348c1bb91c43cb64c4efd3341a",
+        "size_in_bytes": 5783,
+        "sha256_in_prefix": "ee4eadea8188321beca99696d56cb951410ee5348c1bb91c43cb64c4efd3341a"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_handle_strategies.py",
+        "path_type": "hardlink",
+        "sha256": "b07759c625cebe685c26f82efd70eeaad50c5f54f963a370a55d2f07cec40da8",
+        "size_in_bytes": 8311,
+        "sha256_in_prefix": "b07759c625cebe685c26f82efd70eeaad50c5f54f963a370a55d2f07cec40da8"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_hashing.py",
+        "path_type": "hardlink",
+        "sha256": "176f04c569cc0d132bcffb8340f38194f1edd8dacd740ed99b58fbd093b3dd9a",
+        "size_in_bytes": 13552,
+        "sha256_in_prefix": "176f04c569cc0d132bcffb8340f38194f1edd8dacd740ed99b58fbd093b3dd9a"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_helmert.py",
+        "path_type": "hardlink",
+        "sha256": "c4dffc99310eb96fed923200000204f3593f6716e28f9647d88cb2a895abf837",
+        "size_in_bytes": 651,
+        "sha256_in_prefix": "c4dffc99310eb96fed923200000204f3593f6716e28f9647d88cb2a895abf837"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_helpers.py",
+        "path_type": "hardlink",
+        "sha256": "3d08edd2f99955cad68ff375562497e00fabca691cae3bdcac4fd6657c4516bd",
+        "size_in_bytes": 1574,
+        "sha256_in_prefix": "3d08edd2f99955cad68ff375562497e00fabca691cae3bdcac4fd6657c4516bd"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_inverse_prefixed_columns.py",
+        "path_type": "hardlink",
+        "sha256": "f6b37aafbf3cdc8ae276c3ef9362ada5e7c7f831a10331d504d912e297f74a1b",
+        "size_in_bytes": 1647,
+        "sha256_in_prefix": "f6b37aafbf3cdc8ae276c3ef9362ada5e7c7f831a10331d504d912e297f74a1b"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_james_stein.py",
+        "path_type": "hardlink",
+        "sha256": "0148b2df3a79178af4edbe5ced728275bac24ada5348a566f1ad494454a4e368",
+        "size_in_bytes": 14496,
+        "sha256_in_prefix": "0148b2df3a79178af4edbe5ced728275bac24ada5348a566f1ad494454a4e368"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_leave_one_out.py",
+        "path_type": "hardlink",
+        "sha256": "473968e5c84639e7c5b503063315190a7b23bb5aaeefb95f76f2349feea04212",
+        "size_in_bytes": 15767,
+        "sha256_in_prefix": "473968e5c84639e7c5b503063315190a7b23bb5aaeefb95f76f2349feea04212"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_m_estimate.py",
+        "path_type": "hardlink",
+        "sha256": "751ec03f961043bba8c0133db5c1512973025fb0bbbdcaf95497a632e49b67bb",
+        "size_in_bytes": 1153,
+        "sha256_in_prefix": "751ec03f961043bba8c0133db5c1512973025fb0bbbdcaf95497a632e49b67bb"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_m_validation.py",
+        "path_type": "hardlink",
+        "sha256": "b3d63e208212fd25be03eb2cce1838e80d8cd76b80234ff4590ab363501eeeb0",
+        "size_in_bytes": 1603,
+        "sha256_in_prefix": "b3d63e208212fd25be03eb2cce1838e80d8cd76b80234ff4590ab363501eeeb0"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_min_group_size.py",
+        "path_type": "hardlink",
+        "sha256": "aa8df9d09cdbf0a4319c7534812924fbd2c252bdf719b35014dc4b1e2fd8cd91",
+        "size_in_bytes": 14365,
+        "sha256_in_prefix": "aa8df9d09cdbf0a4319c7534812924fbd2c252bdf719b35014dc4b1e2fd8cd91"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_multi_hot.py",
+        "path_type": "hardlink",
+        "sha256": "8b3999d6d2963c00be83f4665c931dd6caff88672cea3b913cefd2742ac209f3",
+        "size_in_bytes": 12085,
+        "sha256_in_prefix": "8b3999d6d2963c00be83f4665c931dd6caff88672cea3b913cefd2742ac209f3"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_nested_cv_parameters.py",
+        "path_type": "hardlink",
+        "sha256": "0ea318eb8a98cd22179321d6600af95f9891e5e16dafb868622a9142b5d453e1",
+        "size_in_bytes": 2634,
+        "sha256_in_prefix": "0ea318eb8a98cd22179321d6600af95f9891e5e16dafb868622a9142b5d453e1"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_nested_cv_partition.py",
+        "path_type": "hardlink",
+        "sha256": "4bb3c4420098092c35dbeed62d281f5315332fcf29973534b6cf43837572486c",
+        "size_in_bytes": 4200,
+        "sha256_in_prefix": "4bb3c4420098092c35dbeed62d281f5315332fcf29973534b6cf43837572486c"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_one_hot.py",
+        "path_type": "hardlink",
+        "sha256": "d0a7075cf9effb374725d0de72d9dbb2bcb66ec649bb6e0e328edda184d158d5",
+        "size_in_bytes": 16725,
+        "sha256_in_prefix": "d0a7075cf9effb374725d0de72d9dbb2bcb66ec649bb6e0e328edda184d158d5"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_one_hot_get_dummies_parity.py",
+        "path_type": "hardlink",
+        "sha256": "5f02bfe5e6fa853e5d74e9ae34dacd6f7ca7cb0d9e7622035352626a0a84a84d",
+        "size_in_bytes": 7573,
+        "sha256_in_prefix": "5f02bfe5e6fa853e5d74e9ae34dacd6f7ca7cb0d9e7622035352626a0a84a84d"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_ordinal.py",
+        "path_type": "hardlink",
+        "sha256": "12aed6ef33987a98aba2ad0b4729da8f109f4cefebc57aee2b0a50a944602900",
+        "size_in_bytes": 29457,
+        "sha256_in_prefix": "12aed6ef33987a98aba2ad0b4729da8f109f4cefebc57aee2b0a50a944602900"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_ordinal_golden.py",
+        "path_type": "hardlink",
+        "sha256": "3444e1153bd9b63e6fffd6ad97933280933bd26457a62c5402f727a17772bf32",
+        "size_in_bytes": 13049,
+        "sha256_in_prefix": "3444e1153bd9b63e6fffd6ad97933280933bd26457a62c5402f727a17772bf32"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_polynomial.py",
+        "path_type": "hardlink",
+        "sha256": "40f48c71fb4a26cf0294d924486ce512447e679177ffc1659a2b1f349aa70af4",
+        "size_in_bytes": 4746,
+        "sha256_in_prefix": "40f48c71fb4a26cf0294d924486ce512447e679177ffc1659a2b1f349aa70af4"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_polynomial_wrapper_index.py",
+        "path_type": "hardlink",
+        "sha256": "4fdd326e082a0422d4ed90a68e0b27f8cfe434ea77f344c5306d00fd3679b03a",
+        "size_in_bytes": 3068,
+        "sha256_in_prefix": "4fdd326e082a0422d4ed90a68e0b27f8cfe434ea77f344c5306d00fd3679b03a"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_quantile_encoder.py",
+        "path_type": "hardlink",
+        "sha256": "304dedfbc9c5e562c8b0e79ecd75eb0580c056dffd3b1d6155e2045731bab4e9",
+        "size_in_bytes": 11258,
+        "sha256_in_prefix": "304dedfbc9c5e562c8b0e79ecd75eb0580c056dffd3b1d6155e2045731bab4e9"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_rankhot.py",
+        "path_type": "hardlink",
+        "sha256": "faddeb74740aa0ec088566318aac04f4ecf807c8da9fdf074e9513f2d4977ad4",
+        "size_in_bytes": 9569,
+        "sha256_in_prefix": "faddeb74740aa0ec088566318aac04f4ecf807c8da9fdf074e9513f2d4977ad4"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_set_params_cols.py",
+        "path_type": "hardlink",
+        "sha256": "0295fa82755b1fdb5d2a395157ce7f11392869d0edf2abe448e1c7378921a5b0",
+        "size_in_bytes": 3721,
+        "sha256_in_prefix": "0295fa82755b1fdb5d2a395157ce7f11392869d0edf2abe448e1c7378921a5b0"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_sum_coding.py",
+        "path_type": "hardlink",
+        "sha256": "ff446735cf118bb857c53b190f2bec8cf8f620e528d4ec0b5174f8a0133e9e07",
+        "size_in_bytes": 4368,
+        "sha256_in_prefix": "ff446735cf118bb857c53b190f2bec8cf8f620e528d4ec0b5174f8a0133e9e07"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_target_encoder.py",
+        "path_type": "hardlink",
+        "sha256": "a8cc18bcad76692fa9bc87c8f45944c9f44bc70c4ea01f27bdb545a963b13534",
+        "size_in_bytes": 23531,
+        "sha256_in_prefix": "a8cc18bcad76692fa9bc87c8f45944c9f44bc70c4ea01f27bdb545a963b13534"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_utils.py",
+        "path_type": "hardlink",
+        "sha256": "b1b0147b33861a824ce16caebb78b51eb515ab65417787e24754215e848d079f",
+        "size_in_bytes": 17009,
+        "sha256_in_prefix": "b1b0147b33861a824ce16caebb78b51eb515ab65417787e24754215e848d079f"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_woe.py",
+        "path_type": "hardlink",
+        "sha256": "844bc0e2a1fee7f9d1da2eaf15e713ce670134968e970406e0e4ab023e563103",
+        "size_in_bytes": 10127,
+        "sha256_in_prefix": "844bc0e2a1fee7f9d1da2eaf15e713ce670134968e970406e0e4ab023e563103"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_wrapper.py",
+        "path_type": "hardlink",
+        "sha256": "dad9d13415b6c040e56a71f6a7274f839ae7ce5c5ef8f93634154cba14908350",
+        "size_in_bytes": 13745,
+        "sha256_in_prefix": "dad9d13415b6c040e56a71f6a7274f839ae7ce5c5ef8f93634154cba14908350"
+      },
+      {
+        "_path": "etc/conda/test-files/category_encoders/1/src/tests/test_wrapper_fit_return.py",
+        "path_type": "hardlink",
+        "sha256": "dc0838954fbdea2201e6776b12b2faa68baf808115a50c1fac534de01168e23e",
+        "size_in_bytes": 1512,
+        "sha256_in_prefix": "dc0838954fbdea2201e6776b12b2faa68baf808115a50c1fac534de01168e23e"
+      },
+      {
+        "_path": "site-packages/category_encoders/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "98c700984ee01e14de400a37529c8c178c90f01c038e4f09f1f9f9b87793371e",
+        "size_in_bytes": 2511,
+        "sha256_in_prefix": "98c700984ee01e14de400a37529c8c178c90f01c038e4f09f1f9f9b87793371e"
+      },
+      {
+        "_path": "site-packages/category_encoders/_contrasts.py",
+        "path_type": "hardlink",
+        "sha256": "17dc94b3e9c4d9fd179606e5e4cc9ab3c7a1f6dd16b3ab5cfc39c82dfd93c197",
+        "size_in_bytes": 3147,
+        "sha256_in_prefix": "17dc94b3e9c4d9fd179606e5e4cc9ab3c7a1f6dd16b3ab5cfc39c82dfd93c197"
+      },
+      {
+        "_path": "site-packages/category_encoders/backward_difference.py",
+        "path_type": "hardlink",
+        "sha256": "ce44904560a18428cdb1f92a919eb0e61380dfdd7767857c488aeff4896ea7ae",
+        "size_in_bytes": 4590,
+        "sha256_in_prefix": "ce44904560a18428cdb1f92a919eb0e61380dfdd7767857c488aeff4896ea7ae"
+      },
+      {
+        "_path": "site-packages/category_encoders/base_contrast_encoder.py",
+        "path_type": "hardlink",
+        "sha256": "0ae75c0f9e2cdceedb4965630067482cb0da838955ba1c965b27890efd907026",
+        "size_in_bytes": 6664,
+        "sha256_in_prefix": "0ae75c0f9e2cdceedb4965630067482cb0da838955ba1c965b27890efd907026"
+      },
+      {
+        "_path": "site-packages/category_encoders/basen.py",
+        "path_type": "hardlink",
+        "sha256": "03e721a837477e4bf6c9eae17aa2a52d350c7e046c8e91e5b6cbc531928e2318",
+        "size_in_bytes": 13393,
+        "sha256_in_prefix": "03e721a837477e4bf6c9eae17aa2a52d350c7e046c8e91e5b6cbc531928e2318"
+      },
+      {
+        "_path": "site-packages/category_encoders/binary.py",
+        "path_type": "hardlink",
+        "sha256": "00d786650c3ff6c8edec53cb89adc7ab6bbc96e637a99b8a80ac705511299544",
+        "size_in_bytes": 4038,
+        "sha256_in_prefix": "00d786650c3ff6c8edec53cb89adc7ab6bbc96e637a99b8a80ac705511299544"
+      },
+      {
+        "_path": "site-packages/category_encoders/cat_boost.py",
+        "path_type": "hardlink",
+        "sha256": "0dcf275ed906713b3d0b599bf554199d86efd3bea4e0c6e328b4f623ebf85930",
+        "size_in_bytes": 10399,
+        "sha256_in_prefix": "0dcf275ed906713b3d0b599bf554199d86efd3bea4e0c6e328b4f623ebf85930"
+      },
+      {
+        "_path": "site-packages/category_encoders/count.py",
+        "path_type": "hardlink",
+        "sha256": "66172ba85f118a37522a748a2c5a38286abb34763a4617db8f1c093c03148b4f",
+        "size_in_bytes": 12860,
+        "sha256_in_prefix": "66172ba85f118a37522a748a2c5a38286abb34763a4617db8f1c093c03148b4f"
+      },
+      {
+        "_path": "site-packages/category_encoders/count_target.py",
+        "path_type": "hardlink",
+        "sha256": "1bea48cd5b05970f99dc2e7d88c1efab736cad18bbc7f703bdb92caef01ae035",
+        "size_in_bytes": 11251,
+        "sha256_in_prefix": "1bea48cd5b05970f99dc2e7d88c1efab736cad18bbc7f703bdb92caef01ae035"
+      },
+      {
+        "_path": "site-packages/category_encoders/datasets/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "d92b2ce667fa330c014d8e8a2a98540906063ef88fe02806e8006730d4cc196e",
+        "size_in_bytes": 140,
+        "sha256_in_prefix": "d92b2ce667fa330c014d8e8a2a98540906063ef88fe02806e8006730d4cc196e"
+      },
+      {
+        "_path": "site-packages/category_encoders/datasets/_base.py",
+        "path_type": "hardlink",
+        "sha256": "4b77339ea7ffb966892b42511633fd97a95e4f85d94966aabdcd79a5aad7cf20",
+        "size_in_bytes": 2094,
+        "sha256_in_prefix": "4b77339ea7ffb966892b42511633fd97a95e4f85d94966aabdcd79a5aad7cf20"
+      },
+      {
+        "_path": "site-packages/category_encoders/datasets/data/compass.csv",
+        "path_type": "hardlink",
+        "sha256": "5713cf1e28f6da68016fcefc61e1edb14467bd24c6aa6ebed2da043b6e874d90",
+        "size_in_bytes": 191,
+        "sha256_in_prefix": "5713cf1e28f6da68016fcefc61e1edb14467bd24c6aa6ebed2da043b6e874d90"
+      },
+      {
+        "_path": "site-packages/category_encoders/datasets/data/postcode_dataset_100.csv",
+        "path_type": "hardlink",
+        "sha256": "15e28f1c2a05de11816dffe56660f69b38809d993aa5105749a062449a581052",
+        "size_in_bytes": 3713,
+        "sha256_in_prefix": "15e28f1c2a05de11816dffe56660f69b38809d993aa5105749a062449a581052"
+      },
+      {
+        "_path": "site-packages/category_encoders/glmm.py",
+        "path_type": "hardlink",
+        "sha256": "6f8d39eb91997922d98eccdb19963e145d3e174a9d032e2969e83e909d6b8d9a",
+        "size_in_bytes": 13281,
+        "sha256_in_prefix": "6f8d39eb91997922d98eccdb19963e145d3e174a9d032e2969e83e909d6b8d9a"
+      },
+      {
+        "_path": "site-packages/category_encoders/gray.py",
+        "path_type": "hardlink",
+        "sha256": "33687273102ad6e0bf36f1f93ffc0df18361889bb17bc135783c46d3e40e8200",
+        "size_in_bytes": 8517,
+        "sha256_in_prefix": "33687273102ad6e0bf36f1f93ffc0df18361889bb17bc135783c46d3e40e8200"
+      },
+      {
+        "_path": "site-packages/category_encoders/hashing.py",
+        "path_type": "hardlink",
+        "sha256": "51640b1ca273ce819a2629c21db9391d84fd417baaa6175aba2883e2125c4b16",
+        "size_in_bytes": 14315,
+        "sha256_in_prefix": "51640b1ca273ce819a2629c21db9391d84fd417baaa6175aba2883e2125c4b16"
+      },
+      {
+        "_path": "site-packages/category_encoders/helmert.py",
+        "path_type": "hardlink",
+        "sha256": "fb8d34d51ae61e7c3f9378d33302d9ce4bf14490f465c2fdecd2a56ae2ba41a3",
+        "size_in_bytes": 4606,
+        "sha256_in_prefix": "fb8d34d51ae61e7c3f9378d33302d9ce4bf14490f465c2fdecd2a56ae2ba41a3"
+      },
+      {
+        "_path": "site-packages/category_encoders/james_stein.py",
+        "path_type": "hardlink",
+        "sha256": "2af8f5c530d3f0190711e6c2e24fcee721aa6278c32d4e927e12001e2ae88bf3",
+        "size_in_bytes": 22418,
+        "sha256_in_prefix": "2af8f5c530d3f0190711e6c2e24fcee721aa6278c32d4e927e12001e2ae88bf3"
+      },
+      {
+        "_path": "site-packages/category_encoders/leave_one_out.py",
+        "path_type": "hardlink",
+        "sha256": "b5f2df452c844ea254f973d25896eb25d24bd316cf450e0babcb5701b9d2fd80",
+        "size_in_bytes": 9244,
+        "sha256_in_prefix": "b5f2df452c844ea254f973d25896eb25d24bd316cf450e0babcb5701b9d2fd80"
+      },
+      {
+        "_path": "site-packages/category_encoders/m_estimate.py",
+        "path_type": "hardlink",
+        "sha256": "3012b867c7f9c5c8ef4a506fd17891bbe0187346e30227658db51d6c5a644d36",
+        "size_in_bytes": 9451,
+        "sha256_in_prefix": "3012b867c7f9c5c8ef4a506fd17891bbe0187346e30227658db51d6c5a644d36"
+      },
+      {
+        "_path": "site-packages/category_encoders/multi_hot.py",
+        "path_type": "hardlink",
+        "sha256": "9d592defb4d3a358811dd9cdc4da2baa366f909a3770bc01306fb1f2d2a3106d",
+        "size_in_bytes": 11301,
+        "sha256_in_prefix": "9d592defb4d3a358811dd9cdc4da2baa366f909a3770bc01306fb1f2d2a3106d"
+      },
+      {
+        "_path": "site-packages/category_encoders/one_hot.py",
+        "path_type": "hardlink",
+        "sha256": "825a507ef8e15d2825fc1dab6a71cf75973d0620128b8b76d085bc4e5341c6ef",
+        "size_in_bytes": 15563,
+        "sha256_in_prefix": "825a507ef8e15d2825fc1dab6a71cf75973d0620128b8b76d085bc4e5341c6ef"
+      },
+      {
+        "_path": "site-packages/category_encoders/ordinal.py",
+        "path_type": "hardlink",
+        "sha256": "7b61a69c90665d11caa11f5489bf2f02715b79feb7395ca75f1326789fdde850",
+        "size_in_bytes": 20822,
+        "sha256_in_prefix": "7b61a69c90665d11caa11f5489bf2f02715b79feb7395ca75f1326789fdde850"
+      },
+      {
+        "_path": "site-packages/category_encoders/polynomial.py",
+        "path_type": "hardlink",
+        "sha256": "2f6793657f00a54aa2792831100ce0872eca2516162bc0b71daa23ba012c30df",
+        "size_in_bytes": 4559,
+        "sha256_in_prefix": "2f6793657f00a54aa2792831100ce0872eca2516162bc0b71daa23ba012c30df"
+      },
+      {
+        "_path": "site-packages/category_encoders/quantile_encoder.py",
+        "path_type": "hardlink",
+        "sha256": "a21096c758ea1b3c5f551528f7a21161aa83265b333fad95a89f4a5ea0ab234a",
+        "size_in_bytes": 22525,
+        "sha256_in_prefix": "a21096c758ea1b3c5f551528f7a21161aa83265b333fad95a89f4a5ea0ab234a"
+      },
+      {
+        "_path": "site-packages/category_encoders/rankhot.py",
+        "path_type": "hardlink",
+        "sha256": "f33330f5fc99b96a8913901a0363cb71b688fa18b6003a26fef404ce0b3ba5fa",
+        "size_in_bytes": 13329,
+        "sha256_in_prefix": "f33330f5fc99b96a8913901a0363cb71b688fa18b6003a26fef404ce0b3ba5fa"
+      },
+      {
+        "_path": "site-packages/category_encoders/sum_coding.py",
+        "path_type": "hardlink",
+        "sha256": "2a04201cc5a74c3d52c096cd57ea23a75b7067b9ad7d5f5599e239c7e624883a",
+        "size_in_bytes": 4559,
+        "sha256_in_prefix": "2a04201cc5a74c3d52c096cd57ea23a75b7067b9ad7d5f5599e239c7e624883a"
+      },
+      {
+        "_path": "site-packages/category_encoders/target_encoder.py",
+        "path_type": "hardlink",
+        "sha256": "62eada9bbee2c866d363814a41edd3f2d11d44b220b51ee4fe1df747bae67bee",
+        "size_in_bytes": 16724,
+        "sha256_in_prefix": "62eada9bbee2c866d363814a41edd3f2d11d44b220b51ee4fe1df747bae67bee"
+      },
+      {
+        "_path": "site-packages/category_encoders/utils.py",
+        "path_type": "hardlink",
+        "sha256": "51d1756314f9a2cb0a76eb60b4df4879b01020875ee97736d54a87738d9b4e31",
+        "size_in_bytes": 54505,
+        "sha256_in_prefix": "51d1756314f9a2cb0a76eb60b4df4879b01020875ee97736d54a87738d9b4e31"
+      },
+      {
+        "_path": "site-packages/category_encoders/woe.py",
+        "path_type": "hardlink",
+        "sha256": "5bb55b8d824cf36a91c84d24be808aa5e85a75da59d00f8485487a5fb97e1cfa",
+        "size_in_bytes": 10197,
+        "sha256_in_prefix": "5bb55b8d824cf36a91c84d24be808aa5e85a75da59d00f8485487a5fb97e1cfa"
+      },
+      {
+        "_path": "site-packages/category_encoders/wrapper.py",
+        "path_type": "hardlink",
+        "sha256": "a96475fadab61a0c91c51595f6eb430ec353ae58b65c7eb493709379eae9118a",
+        "size_in_bytes": 14825,
+        "sha256_in_prefix": "a96475fadab61a0c91c51595f6eb430ec353ae58b65c7eb493709379eae9118a"
+      },
+      {
+        "_path": "site-packages/category_encoders-2.13.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/category_encoders-2.13.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "b7cd0ed74e48949d78e740f468b0439353cbf8fec3a41e8446f2f6d805c3f2d2",
+        "size_in_bytes": 8693,
+        "sha256_in_prefix": "b7cd0ed74e48949d78e740f468b0439353cbf8fec3a41e8446f2f6d805c3f2d2"
+      },
+      {
+        "_path": "site-packages/category_encoders-2.13.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "31f40b9d0fa8ca13179502c4d2d08a2706766fa90ce50b336c4c21cd67d5cdba",
+        "size_in_bytes": 5183,
+        "sha256_in_prefix": "31f40b9d0fa8ca13179502c4d2d08a2706766fa90ce50b336c4c21cd67d5cdba"
+      },
+      {
+        "_path": "site-packages/category_encoders-2.13.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/category_encoders-2.13.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "2fe5af2dd481bc95875efe73ad0c43bcd467220a01ccb52971bba2c35f4a0ae4",
+        "size_in_bytes": 88,
+        "sha256_in_prefix": "2fe5af2dd481bc95875efe73ad0c43bcd467220a01ccb52971bba2c35f4a0ae4"
+      },
+      {
+        "_path": "site-packages/category_encoders-2.13.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "2424bc13bcbc1c897f9346fe73e0e1766346c4fec339c585ad6331843587453a",
+        "size_in_bytes": 142,
+        "sha256_in_prefix": "2424bc13bcbc1c897f9346fe73e0e1766346c4fec339c585ad6331843587453a"
+      },
+      {
+        "_path": "site-packages/category_encoders-2.13.0.dist-info/licenses/LICENSE.md",
+        "path_type": "hardlink",
+        "sha256": "a43ddbb6f7081d3f8a0f70782608413d07b7c9126a32cda071d072d3a30e7713",
+        "size_in_bytes": 1485,
+        "sha256_in_prefix": "a43ddbb6f7081d3f8a0f70782608413d07b7c9126a32cda071d072d3a30e7713"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2547
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/_contrasts.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6652
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/backward_difference.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5133
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/base_contrast_encoder.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9320
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/basen.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 18395
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/binary.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4237
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/cat_boost.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11722
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/count.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15103
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/count_target.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14341
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/datasets/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 319
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/datasets/__pycache__/_base.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2898
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/glmm.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14895
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/gray.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10398
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/hashing.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15985
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/helmert.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5112
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/james_stein.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 20057
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/leave_one_out.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12335
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/m_estimate.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10970
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/multi_hot.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14496
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/one_hot.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19176
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/ordinal.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 26547
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/polynomial.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5073
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/quantile_encoder.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 27980
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/rankhot.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 17107
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/sum_coding.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5032
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/target_encoder.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 20466
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 70160
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/woe.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10635
+      },
+      {
+        "_path": "lib/python3.15/site-packages/category_encoders/__pycache__/wrapper.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16188
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/category_encoders-2.13.0-pyh5ded981_0",
+    "type": 1
+  }
+}
