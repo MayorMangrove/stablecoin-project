@@ -1,0 +1,330 @@
+{
+  "name": "orc",
+  "version": "2.3.1",
+  "build": "h7cc4c93_4",
+  "build_number": 4,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "orc-2.3.1-h7cc4c93_4.conda",
+  "md5": "03fee9a92109a31eda138ebbdf0ef138",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/orc-2.3.1-h7cc4c93_4.conda",
+  "sha256": "4df9bf7f01f38dab75c4afdc7a556999637b32804d2488d496dbfa4ede5c04e3",
+  "depends": [
+    "tzdata",
+    "libcxx >=21",
+    "__osx >=12.0",
+    "libabseil >=20260817.0,<20260818.0a0",
+    "libabseil * cxx17*",
+    "snappy >=1.3.1,<1.4.0a0",
+    "zstd >=1.5.7,<1.6.0a0",
+    "libzlib >=1.3.2,<2.0a0",
+    "libprotobuf >=7.35.1,<7.35.2.0a0",
+    "lz4-c >=1.11.1,<1.12.0a0"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1795431748000,
+  "size": 520810,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/orc-2.3.1-h7cc4c93_4.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/orc-2.3.1-h7cc4c93_4",
+  "files": [
+    "bin/csv-import",
+    "bin/orc-contents",
+    "bin/orc-memory",
+    "bin/orc-metadata",
+    "bin/orc-scan",
+    "bin/orc-statistics",
+    "bin/timezone-dump",
+    "include/orc/BloomFilter.hh",
+    "include/orc/ColumnPrinter.hh",
+    "include/orc/Common.hh",
+    "include/orc/Exceptions.hh",
+    "include/orc/Geospatial.hh",
+    "include/orc/Int128.hh",
+    "include/orc/MemoryPool.hh",
+    "include/orc/OrcFile.hh",
+    "include/orc/Reader.hh",
+    "include/orc/Statistics.hh",
+    "include/orc/Type.hh",
+    "include/orc/Vector.hh",
+    "include/orc/Writer.hh",
+    "include/orc/orc-config.hh",
+    "include/orc/sargs/Literal.hh",
+    "include/orc/sargs/SearchArgument.hh",
+    "include/orc/sargs/TruthValue.hh",
+    "lib/cmake/orc/FindLZ4Alt.cmake",
+    "lib/cmake/orc/FindProtobufAlt.cmake",
+    "lib/cmake/orc/FindSnappyAlt.cmake",
+    "lib/cmake/orc/FindZLIBAlt.cmake",
+    "lib/cmake/orc/FindZSTDAlt.cmake",
+    "lib/cmake/orc/orcConfig.cmake",
+    "lib/cmake/orc/orcConfigVersion.cmake",
+    "lib/cmake/orc/orcTargets-release.cmake",
+    "lib/cmake/orc/orcTargets.cmake",
+    "lib/liborc.dylib",
+    "share/doc/orc/LICENSE",
+    "share/doc/orc/NOTICE"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/csv-import",
+        "path_type": "hardlink",
+        "sha256": "8cc9a8115d4464233bae7e11915a3c8f48d98426107ad8a9eae631d23a863870",
+        "size_in_bytes": 104816,
+        "sha256_in_prefix": "8cc9a8115d4464233bae7e11915a3c8f48d98426107ad8a9eae631d23a863870"
+      },
+      {
+        "_path": "bin/orc-contents",
+        "path_type": "hardlink",
+        "sha256": "59efd5097e0cd480d7f1945c22f26e4506d66df85e3232b5c73abfa56ff707b7",
+        "size_in_bytes": 77248,
+        "sha256_in_prefix": "59efd5097e0cd480d7f1945c22f26e4506d66df85e3232b5c73abfa56ff707b7"
+      },
+      {
+        "_path": "bin/orc-memory",
+        "path_type": "hardlink",
+        "sha256": "ae9981e0d4d193a88ff7038e017c5c87c1cb6d781dff23f6207975292e0d0e96",
+        "size_in_bytes": 96336,
+        "sha256_in_prefix": "ae9981e0d4d193a88ff7038e017c5c87c1cb6d781dff23f6207975292e0d0e96"
+      },
+      {
+        "_path": "bin/orc-metadata",
+        "path_type": "hardlink",
+        "sha256": "af0fa9385d7a74706544fcf1698d75ddfec5fc7cfb6e4986e97ab527cafb03e5",
+        "size_in_bytes": 100048,
+        "sha256_in_prefix": "af0fa9385d7a74706544fcf1698d75ddfec5fc7cfb6e4986e97ab527cafb03e5"
+      },
+      {
+        "_path": "bin/orc-scan",
+        "path_type": "hardlink",
+        "sha256": "032dc3857d76179f4cb5669c693c279cdcf4f2b906c370823b3aeca1a77544bf",
+        "size_in_bytes": 77296,
+        "sha256_in_prefix": "032dc3857d76179f4cb5669c693c279cdcf4f2b906c370823b3aeca1a77544bf"
+      },
+      {
+        "_path": "bin/orc-statistics",
+        "path_type": "hardlink",
+        "sha256": "2846749dbebb8e9cbca7a72cb243e8cf8bfcc91c4e8dd2f9b320b2cdbeea3f5a",
+        "size_in_bytes": 74256,
+        "sha256_in_prefix": "2846749dbebb8e9cbca7a72cb243e8cf8bfcc91c4e8dd2f9b320b2cdbeea3f5a"
+      },
+      {
+        "_path": "bin/timezone-dump",
+        "path_type": "hardlink",
+        "sha256": "a74ff6d39cf861f7e67aec6a0bffe33be8190ed41d20eb455c82667357884920",
+        "size_in_bytes": 56144,
+        "sha256_in_prefix": "a74ff6d39cf861f7e67aec6a0bffe33be8190ed41d20eb455c82667357884920"
+      },
+      {
+        "_path": "include/orc/BloomFilter.hh",
+        "path_type": "hardlink",
+        "sha256": "473c6e6c0ff4e2301fe4a3da129cc00ccc3a268430d6636e333d11f3bed94218",
+        "size_in_bytes": 1379,
+        "sha256_in_prefix": "473c6e6c0ff4e2301fe4a3da129cc00ccc3a268430d6636e333d11f3bed94218"
+      },
+      {
+        "_path": "include/orc/ColumnPrinter.hh",
+        "path_type": "hardlink",
+        "sha256": "3da6063ec9d786f8ef6fcb702c6e1142ae709324a01c5d61c966e83ad7e442f1",
+        "size_in_bytes": 1705,
+        "sha256_in_prefix": "3da6063ec9d786f8ef6fcb702c6e1142ae709324a01c5d61c966e83ad7e442f1"
+      },
+      {
+        "_path": "include/orc/Common.hh",
+        "path_type": "hardlink",
+        "sha256": "ef3f688827c3f51398400d44bf8dc5302fcf18e2e7a47206d4959aea32285cec",
+        "size_in_bytes": 8347,
+        "sha256_in_prefix": "ef3f688827c3f51398400d44bf8dc5302fcf18e2e7a47206d4959aea32285cec"
+      },
+      {
+        "_path": "include/orc/Exceptions.hh",
+        "path_type": "hardlink",
+        "sha256": "c13ee81ad5c8422def8c549b56ccc7a6c71695ea385e65f322b26dc9e7efb0b3",
+        "size_in_bytes": 2680,
+        "sha256_in_prefix": "c13ee81ad5c8422def8c549b56ccc7a6c71695ea385e65f322b26dc9e7efb0b3"
+      },
+      {
+        "_path": "include/orc/Geospatial.hh",
+        "path_type": "hardlink",
+        "sha256": "43d1abb3fb7ffa3526e5f4f906a288d65dedde7cae6d16312f4d7b9c95c26421",
+        "size_in_bytes": 6363,
+        "sha256_in_prefix": "43d1abb3fb7ffa3526e5f4f906a288d65dedde7cae6d16312f4d7b9c95c26421"
+      },
+      {
+        "_path": "include/orc/Int128.hh",
+        "path_type": "hardlink",
+        "sha256": "52a6935901771b7e9cc04b721c040681e4614fc78e4b9470578a1457d3599efe",
+        "size_in_bytes": 10710,
+        "sha256_in_prefix": "52a6935901771b7e9cc04b721c040681e4614fc78e4b9470578a1457d3599efe"
+      },
+      {
+        "_path": "include/orc/MemoryPool.hh",
+        "path_type": "hardlink",
+        "sha256": "40ea552a3bb3c720a217f663ccc9dd3d49ddf2f46199697de66ff641c9cc5c08",
+        "size_in_bytes": 4595,
+        "sha256_in_prefix": "40ea552a3bb3c720a217f663ccc9dd3d49ddf2f46199697de66ff641c9cc5c08"
+      },
+      {
+        "_path": "include/orc/OrcFile.hh",
+        "path_type": "hardlink",
+        "sha256": "966bb47d2b007915903c9b000ea02f225c5803f2c0fc30d9d79c3d7f820db2f9",
+        "size_in_bytes": 5368,
+        "sha256_in_prefix": "966bb47d2b007915903c9b000ea02f225c5803f2c0fc30d9d79c3d7f820db2f9"
+      },
+      {
+        "_path": "include/orc/Reader.hh",
+        "path_type": "hardlink",
+        "sha256": "d9afa1b9280c1250bf906eafde6fa9077646b35ccaa2259ac4c4812390f0567d",
+        "size_in_bytes": 25098,
+        "sha256_in_prefix": "d9afa1b9280c1250bf906eafde6fa9077646b35ccaa2259ac4c4812390f0567d"
+      },
+      {
+        "_path": "include/orc/Statistics.hh",
+        "path_type": "hardlink",
+        "sha256": "1725533f86605d2a5b0e9891c9bd86f8c539058450875d3fd60739a86b9c317a",
+        "size_in_bytes": 12830,
+        "sha256_in_prefix": "1725533f86605d2a5b0e9891c9bd86f8c539058450875d3fd60739a86b9c317a"
+      },
+      {
+        "_path": "include/orc/Type.hh",
+        "path_type": "hardlink",
+        "sha256": "7e79f2d23559a0d4e99b1fcb6a05038b1e3e339cebbaa6a7d92ea6a765f933d1",
+        "size_in_bytes": 5148,
+        "sha256_in_prefix": "7e79f2d23559a0d4e99b1fcb6a05038b1e3e339cebbaa6a7d92ea6a765f933d1"
+      },
+      {
+        "_path": "include/orc/Vector.hh",
+        "path_type": "hardlink",
+        "sha256": "e1106bd01c92c3c4ba62a536c5d09ac8cef7eb9c00276ff6ee4babf499ddb0f5",
+        "size_in_bytes": 13280,
+        "sha256_in_prefix": "e1106bd01c92c3c4ba62a536c5d09ac8cef7eb9c00276ff6ee4babf499ddb0f5"
+      },
+      {
+        "_path": "include/orc/Writer.hh",
+        "path_type": "hardlink",
+        "sha256": "325049d45c43c98a0ade2f3a648be420d78e1265a09d067ae08b43e336c22a15",
+        "size_in_bytes": 9607,
+        "sha256_in_prefix": "325049d45c43c98a0ade2f3a648be420d78e1265a09d067ae08b43e336c22a15"
+      },
+      {
+        "_path": "include/orc/orc-config.hh",
+        "path_type": "hardlink",
+        "sha256": "ee135b7ad9e9e80e74a3a277f5f114afe51da3a67f7db0bbb89abe68bd79c988",
+        "size_in_bytes": 1195,
+        "sha256_in_prefix": "ee135b7ad9e9e80e74a3a277f5f114afe51da3a67f7db0bbb89abe68bd79c988"
+      },
+      {
+        "_path": "include/orc/sargs/Literal.hh",
+        "path_type": "hardlink",
+        "sha256": "ee2d8f9410e0937276d0fd84989a5642c2ca3c073c6d9e158b9f7367e4ce998d",
+        "size_in_bytes": 4735,
+        "sha256_in_prefix": "ee2d8f9410e0937276d0fd84989a5642c2ca3c073c6d9e158b9f7367e4ce998d"
+      },
+      {
+        "_path": "include/orc/sargs/SearchArgument.hh",
+        "path_type": "hardlink",
+        "sha256": "3f8489fb29e9419e573010ef9ad75e81e6126553c2f3e15b936dc57466a0dd45",
+        "size_in_bytes": 9681,
+        "sha256_in_prefix": "3f8489fb29e9419e573010ef9ad75e81e6126553c2f3e15b936dc57466a0dd45"
+      },
+      {
+        "_path": "include/orc/sargs/TruthValue.hh",
+        "path_type": "hardlink",
+        "sha256": "ae70c7e00fca662a43fd78b85030a6297a8e8e353928301b5e4881dc6f55ebf9",
+        "size_in_bytes": 1871,
+        "sha256_in_prefix": "ae70c7e00fca662a43fd78b85030a6297a8e8e353928301b5e4881dc6f55ebf9"
+      },
+      {
+        "_path": "lib/cmake/orc/FindLZ4Alt.cmake",
+        "path_type": "hardlink",
+        "sha256": "1a1e0bb0edc4032b6db060fbedccd7503d76d07b72e6112e64f47a0fa37ad0ce",
+        "size_in_bytes": 2847,
+        "sha256_in_prefix": "1a1e0bb0edc4032b6db060fbedccd7503d76d07b72e6112e64f47a0fa37ad0ce"
+      },
+      {
+        "_path": "lib/cmake/orc/FindProtobufAlt.cmake",
+        "path_type": "hardlink",
+        "sha256": "6e96c4f4fffb7aa75643960576cee2be63c0a3ab6e7a4c60f4a67cf4ba58e1a0",
+        "size_in_bytes": 6246,
+        "sha256_in_prefix": "6e96c4f4fffb7aa75643960576cee2be63c0a3ab6e7a4c60f4a67cf4ba58e1a0"
+      },
+      {
+        "_path": "lib/cmake/orc/FindSnappyAlt.cmake",
+        "path_type": "hardlink",
+        "sha256": "01082e57918ae0cc9cabbbfbf9add7cad03f3d071e9343fcb1df233551f7f59e",
+        "size_in_bytes": 3198,
+        "sha256_in_prefix": "01082e57918ae0cc9cabbbfbf9add7cad03f3d071e9343fcb1df233551f7f59e"
+      },
+      {
+        "_path": "lib/cmake/orc/FindZLIBAlt.cmake",
+        "path_type": "hardlink",
+        "sha256": "adb09201c3750af6b142f0f925eb63534d039aaabef4d243dd3e26f1b23c7c78",
+        "size_in_bytes": 3004,
+        "sha256_in_prefix": "adb09201c3750af6b142f0f925eb63534d039aaabef4d243dd3e26f1b23c7c78"
+      },
+      {
+        "_path": "lib/cmake/orc/FindZSTDAlt.cmake",
+        "path_type": "hardlink",
+        "sha256": "2d5cf1a894a70000e77b344cc62b263c64513d1bb6da7aa61e8fcd43f05afd27",
+        "size_in_bytes": 3353,
+        "sha256_in_prefix": "2d5cf1a894a70000e77b344cc62b263c64513d1bb6da7aa61e8fcd43f05afd27"
+      },
+      {
+        "_path": "lib/cmake/orc/orcConfig.cmake",
+        "path_type": "hardlink",
+        "sha256": "bfd66e60974caf1a1a6bdcfaf846c6e70c27bca986343398f41b0930839adf1f",
+        "size_in_bytes": 3365,
+        "sha256_in_prefix": "bfd66e60974caf1a1a6bdcfaf846c6e70c27bca986343398f41b0930839adf1f"
+      },
+      {
+        "_path": "lib/cmake/orc/orcConfigVersion.cmake",
+        "path_type": "hardlink",
+        "sha256": "962d7e3ca886c4d57ebdbd7c164e062999439298db9632e8656fc7a51040cf00",
+        "size_in_bytes": 2762,
+        "sha256_in_prefix": "962d7e3ca886c4d57ebdbd7c164e062999439298db9632e8656fc7a51040cf00"
+      },
+      {
+        "_path": "lib/cmake/orc/orcTargets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "c8a4d6b16cb99405c88ab5a7982049f87a46ffafec8127acf61444b6d0cd7efa",
+        "size_in_bytes": 813,
+        "sha256_in_prefix": "c8a4d6b16cb99405c88ab5a7982049f87a46ffafec8127acf61444b6d0cd7efa"
+      },
+      {
+        "_path": "lib/cmake/orc/orcTargets.cmake",
+        "path_type": "hardlink",
+        "sha256": "d237d8c073ea2bf65cd55cfc42f273227c280c2ef929a6629a6dfb6bf9d13354",
+        "size_in_bytes": 4335,
+        "sha256_in_prefix": "d237d8c073ea2bf65cd55cfc42f273227c280c2ef929a6629a6dfb6bf9d13354"
+      },
+      {
+        "_path": "lib/liborc.dylib",
+        "path_type": "hardlink",
+        "sha256": "1fbff62eb2aa087490767bb35cd517a614591cbf3a851d8d4959cdbce4aaf2b7",
+        "size_in_bytes": 1651008,
+        "sha256_in_prefix": "1fbff62eb2aa087490767bb35cd517a614591cbf3a851d8d4959cdbce4aaf2b7"
+      },
+      {
+        "_path": "share/doc/orc/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "7722d6ce394ee750497a810b5e7c4eb52e9390128854d67ac1f5ffe29e5c0067",
+        "size_in_bytes": 19441,
+        "sha256_in_prefix": "7722d6ce394ee750497a810b5e7c4eb52e9390128854d67ac1f5ffe29e5c0067"
+      },
+      {
+        "_path": "share/doc/orc/NOTICE",
+        "path_type": "hardlink",
+        "sha256": "2fbb61b828d64a29b14904edf544e0a33ab710e22bc8bf74923e92c52188d5aa",
+        "size_in_bytes": 302,
+        "sha256_in_prefix": "2fbb61b828d64a29b14904edf544e0a33ab710e22bc8bf74923e92c52188d5aa"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/orc-2.3.1-h7cc4c93_4",
+    "type": 1
+  }
+}

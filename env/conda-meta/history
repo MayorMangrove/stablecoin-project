@@ -175,3 +175,105 @@
 +conda-forge/noarch::tqdm-4.70.2-pyhfa0c392_0
 +conda-forge/osx-arm64::shap-0.54.1-np2py312h73fe072_0
 # update specs: ['shap']
+==> 2026-12-18 19:33:56 <==
+# cmd: /opt/anaconda3/bin/conda install streamlit
+# conda version: 26.1.1
++conda-forge/noarch::altair-6.4.0-pyh5ded981_0
++conda-forge/noarch::anyio-4.16.0-pyh5ded981_1
++conda-forge/noarch::attrs-26.1.0-pyhcf101f3_0
++conda-forge/noarch::blinker-1.9.0-pyhff2d567_0
++conda-forge/noarch::cachetools-7.3.0-pyhd8ed1ab_0
++conda-forge/noarch::click-8.5.1-pyh5ded981_0
++conda-forge/noarch::gitdb-4.0.12-pyhd8ed1ab_0
++conda-forge/noarch::gitpython-3.2.1-pyh5ded981_0
++conda-forge/noarch::h11-0.16.0-pyhcf101f3_1
++conda-forge/noarch::importlib-metadata-10.2.0-pyh5ded981_0
++conda-forge/noarch::itsdangerous-2.2.0-pyhd8ed1ab_1
++conda-forge/noarch::jinja2-3.1.6-pyhcf101f3_1
++conda-forge/noarch::jsonschema-4.26.0-pyhcf101f3_1
++conda-forge/noarch::jsonschema-specifications-2025.9.1-pyhcf101f3_0
++conda-forge/noarch::lazy-importer-0.1.0-pyh5ded981_0
++conda-forge/noarch::pydeck-0.9.4-pyhd8ed1ab_0
++conda-forge/noarch::python-multipart-0.0.36-pyh5ded981_0
++conda-forge/noarch::referencing-0.37.0-pyhcf101f3_0
++conda-forge/noarch::smmap-5.0.3-pyhcf101f3_1
++conda-forge/noarch::starlette-1.10.0-pyh5ded981_0
++conda-forge/noarch::streamlit-1.68.0-pyhd8ed1ab_0
++conda-forge/noarch::tenacity-9.2.1-pyh5ded981_0
++conda-forge/noarch::toml-0.10.2-pyhcf101f3_3
++conda-forge/noarch::uvicorn-0.58.0-pyh53cf698_0
++conda-forge/noarch::zipp-4.1.2-pyh5ded981_0
++conda-forge/osx-arm64::aws-c-auth-1.1.0-hcc7bc54_1
++conda-forge/osx-arm64::aws-c-cal-1.0.0-h8632edb_2
++conda-forge/osx-arm64::aws-c-common-1.0.7-h4c53d1a_1
++conda-forge/osx-arm64::aws-c-compression-1.0.0-h8632edb_2
++conda-forge/osx-arm64::aws-c-event-stream-1.0.0-ha9f8630_4
++conda-forge/osx-arm64::aws-c-http-1.3.2-h90b88a9_0
++conda-forge/osx-arm64::aws-c-io-1.1.4-hdd71482_2
++conda-forge/osx-arm64::aws-c-mqtt-1.1.5-hc2335f4_1
++conda-forge/osx-arm64::aws-c-s3-1.5.3-h7b7d1fe_2
++conda-forge/osx-arm64::aws-c-sdkutils-1.0.1-h8632edb_1
++conda-forge/osx-arm64::aws-checksums-1.0.1-h8632edb_2
++conda-forge/osx-arm64::aws-crt-cpp-0.43.9-h0a29637_4
++conda-forge/osx-arm64::aws-sdk-cpp-1.11.931-hf16b8bb_1
++conda-forge/osx-arm64::azure-core-cpp-1.16.4-h4dc68b6_2
++conda-forge/osx-arm64::azure-identity-cpp-1.13.3-hc8e4f31_4
++conda-forge/osx-arm64::azure-storage-blobs-cpp-12.19.0-hca1b0b9_0
++conda-forge/osx-arm64::azure-storage-common-cpp-12.15.0-h22f15f8_1
++conda-forge/osx-arm64::azure-storage-files-datalake-cpp-12.17.0-h3517be1_0
++conda-forge/osx-arm64::c-ares-1.34.9-h74c22ad_0
++conda-forge/osx-arm64::gflags-2.3.1-ha89b795_1
++conda-forge/osx-arm64::glog-0.7.1-hb7fde46_2
++conda-forge/osx-arm64::httptools-0.9.0-py315h374c6dc_2
++conda-forge/osx-arm64::libabseil-20260817.0-cxx17_h08226d7_2
++conda-forge/osx-arm64::libarrow-26.0.1-h1944735_10_cpu
++conda-forge/osx-arm64::libarrow-acero-26.0.1-h2c531f0_10_cpu
++conda-forge/osx-arm64::libarrow-compute-26.0.1-h5f17654_10_cpu
++conda-forge/osx-arm64::libarrow-dataset-26.0.1-h2c531f0_10_cpu
++conda-forge/osx-arm64::libarrow-s3-26.0.1-hc9cd006_10_cpu
++conda-forge/osx-arm64::libarrow-substrait-26.0.1-hee402e8_10_cpu
++conda-forge/osx-arm64::libcrc32c-1.1.2-ha89b795_1
++conda-forge/osx-arm64::libcurl-8.23.0-h6651222_0
++conda-forge/osx-arm64::libev-4.33-h1a92334_3
++conda-forge/osx-arm64::libevent-2.1.13-h4b5715a_0
++conda-forge/osx-arm64::libgoogle-cloud-3.14.2-h03851c9_0
++conda-forge/osx-arm64::libgoogle-cloud-storage-3.14.2-h17c969b_0
++conda-forge/osx-arm64::libgrpc-1.85.4-h5e70af3_1
++conda-forge/osx-arm64::libnanoarrow-0.9.0-hf314aa5_6
++conda-forge/osx-arm64::libnghttp2-1.71.0-hf8569fa_1
++conda-forge/osx-arm64::libopentelemetry-cpp-1.30.0-hd13ea3c_2
++conda-forge/osx-arm64::libopentelemetry-cpp-headers-1.30.0-hce30654_2
++conda-forge/osx-arm64::libparquet-26.0.1-h2da2c75_10_cpu
++conda-forge/osx-arm64::libprotobuf-7.35.1-hcde48f4_4
++conda-forge/osx-arm64::libpsl-0.23.1-h697dbc8_4
++conda-forge/osx-arm64::libre2-11-2026.12.08-hcb27652_0
++conda-forge/osx-arm64::libssh2-1.11.1-hbf2880b_3
++conda-forge/osx-arm64::libthrift-0.25.0-h7c0a2d5_2
++conda-forge/osx-arm64::libutf8proc-2.12.0-ha4d55f7_1
++conda-forge/osx-arm64::libxml2-16-2.15.4-ha49afa4_2
++conda-forge/osx-arm64::libxml2-2.15.4-h70d4af1_2
++conda-forge/osx-arm64::lz4-c-1.11.1-ha89b795_0
++conda-forge/osx-arm64::markupsafe-3.0.4-py315h0c34f12_5
++conda-forge/osx-arm64::nlohmann_json-3.12.0-h784d473_2
++conda-forge/osx-arm64::orc-2.3.1-h7cc4c93_4
++conda-forge/osx-arm64::prometheus-cpp-1.3.0-hfe14bbf_2
++conda-forge/osx-arm64::protobuf-7.35.1-py315hcd5963c_7
++conda-forge/osx-arm64::pyarrow-26.0.1-py315h016ee38_1
++conda-forge/osx-arm64::pyarrow-core-26.0.1-py315h978f751_1_cpu
++conda-forge/osx-arm64::pyyaml-6.0.5-py315hbb77c16_0
++conda-forge/osx-arm64::re2-2026.12.08-h66bdfee_0
++conda-forge/osx-arm64::rpds-py-2026.9.1-py315hc3dac8f_1
++conda-forge/osx-arm64::s2n-1.7.15-h6d59769_1
++conda-forge/osx-arm64::simdjson-5.3.0-he80e296_0
++conda-forge/osx-arm64::snappy-1.3.1-h71c68b4_2
++conda-forge/osx-arm64::uriparser-0.9.9-h367fcd6_0
++conda-forge/osx-arm64::watchdog-7.1.1-py315h829fc9d_0
++conda-forge/osx-arm64::websockets-17.4-py315h4a77b07_2
++conda-forge/osx-arm64::yaml-0.2.7-h4c53d1a_0
++conda-forge/osx-arm64::zlib-1.3.2-h8088a28_3
+# update specs: ['streamlit']
+==> 2026-12-18 20:19:34 <==
+# cmd: /opt/anaconda3/bin/conda install plotly
+# conda version: 26.1.1
++conda-forge/noarch::plotly-7.2.0-pyhd8ed1ab_0
+# update specs: ['plotly']

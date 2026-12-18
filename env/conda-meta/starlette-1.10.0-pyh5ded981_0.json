@@ -1,0 +1,606 @@
+{
+  "name": "starlette",
+  "version": "1.10.0",
+  "build": "pyh5ded981_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "starlette-1.10.0-pyh5ded981_0.conda",
+  "md5": "35731ac8737eb81e812ef4146e735380",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/starlette-1.10.0-pyh5ded981_0.conda",
+  "sha256": "896d9ec155079615d565d642d1f0a12c74eb573e13257e792f0e0f493eabfd8b",
+  "depends": [
+    "anyio >=4,<5",
+    "python >=3.11",
+    "typing_extensions >=4.10.0",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "BSD-3-Clause",
+  "package_type": "noarch_python",
+  "timestamp": 1792905759000,
+  "size": 69246,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/starlette-1.10.0-pyh5ded981_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/starlette-1.10.0-pyh5ded981_0",
+  "files": [
+    "lib/python3.15/site-packages/starlette/__init__.py",
+    "lib/python3.15/site-packages/starlette/_exception_handler.py",
+    "lib/python3.15/site-packages/starlette/_utils.py",
+    "lib/python3.15/site-packages/starlette/applications.py",
+    "lib/python3.15/site-packages/starlette/authentication.py",
+    "lib/python3.15/site-packages/starlette/background.py",
+    "lib/python3.15/site-packages/starlette/concurrency.py",
+    "lib/python3.15/site-packages/starlette/config.py",
+    "lib/python3.15/site-packages/starlette/convertors.py",
+    "lib/python3.15/site-packages/starlette/datastructures.py",
+    "lib/python3.15/site-packages/starlette/endpoints.py",
+    "lib/python3.15/site-packages/starlette/exceptions.py",
+    "lib/python3.15/site-packages/starlette/formparsers.py",
+    "lib/python3.15/site-packages/starlette/middleware/__init__.py",
+    "lib/python3.15/site-packages/starlette/middleware/authentication.py",
+    "lib/python3.15/site-packages/starlette/middleware/base.py",
+    "lib/python3.15/site-packages/starlette/middleware/body_limit.py",
+    "lib/python3.15/site-packages/starlette/middleware/cors.py",
+    "lib/python3.15/site-packages/starlette/middleware/errors.py",
+    "lib/python3.15/site-packages/starlette/middleware/exceptions.py",
+    "lib/python3.15/site-packages/starlette/middleware/gzip.py",
+    "lib/python3.15/site-packages/starlette/middleware/httpsredirect.py",
+    "lib/python3.15/site-packages/starlette/middleware/opentelemetry.py",
+    "lib/python3.15/site-packages/starlette/middleware/sessions.py",
+    "lib/python3.15/site-packages/starlette/middleware/trustedhost.py",
+    "lib/python3.15/site-packages/starlette/middleware/wsgi.py",
+    "lib/python3.15/site-packages/starlette/py.typed",
+    "lib/python3.15/site-packages/starlette/requests.py",
+    "lib/python3.15/site-packages/starlette/responses.py",
+    "lib/python3.15/site-packages/starlette/routing.py",
+    "lib/python3.15/site-packages/starlette/schemas.py",
+    "lib/python3.15/site-packages/starlette/staticfiles.py",
+    "lib/python3.15/site-packages/starlette/status.py",
+    "lib/python3.15/site-packages/starlette/templating.py",
+    "lib/python3.15/site-packages/starlette/testclient.py",
+    "lib/python3.15/site-packages/starlette/types.py",
+    "lib/python3.15/site-packages/starlette/websockets.py",
+    "lib/python3.15/site-packages/starlette-1.10.0.dist-info/INSTALLER",
+    "lib/python3.15/site-packages/starlette-1.10.0.dist-info/METADATA",
+    "lib/python3.15/site-packages/starlette-1.10.0.dist-info/RECORD",
+    "lib/python3.15/site-packages/starlette-1.10.0.dist-info/REQUESTED",
+    "lib/python3.15/site-packages/starlette-1.10.0.dist-info/WHEEL",
+    "lib/python3.15/site-packages/starlette-1.10.0.dist-info/direct_url.json",
+    "lib/python3.15/site-packages/starlette-1.10.0.dist-info/licenses/LICENSE.md",
+    "lib/python3.15/site-packages/starlette/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/_exception_handler.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/_utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/applications.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/authentication.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/background.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/concurrency.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/config.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/convertors.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/datastructures.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/endpoints.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/exceptions.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/formparsers.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/middleware/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/middleware/__pycache__/authentication.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/middleware/__pycache__/base.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/middleware/__pycache__/body_limit.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/middleware/__pycache__/cors.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/middleware/__pycache__/errors.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/middleware/__pycache__/exceptions.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/middleware/__pycache__/gzip.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/middleware/__pycache__/httpsredirect.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/middleware/__pycache__/opentelemetry.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/middleware/__pycache__/sessions.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/middleware/__pycache__/trustedhost.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/middleware/__pycache__/wsgi.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/requests.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/responses.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/routing.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/schemas.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/staticfiles.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/status.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/templating.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/testclient.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/types.cpython-315.pyc",
+    "lib/python3.15/site-packages/starlette/__pycache__/websockets.cpython-315.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/starlette/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "90b35d8dbf2ad4f17e9b6557068f989ab2b478c1547d8372b3493f4d5bcd987c",
+        "size_in_bytes": 23,
+        "sha256_in_prefix": "90b35d8dbf2ad4f17e9b6557068f989ab2b478c1547d8372b3493f4d5bcd987c"
+      },
+      {
+        "_path": "site-packages/starlette/_exception_handler.py",
+        "path_type": "hardlink",
+        "sha256": "098778c3e19778a1dc9d270b2742022b06e4af7e34aab5bbbf990c2957061d48",
+        "size_in_bytes": 2374,
+        "sha256_in_prefix": "098778c3e19778a1dc9d270b2742022b06e4af7e34aab5bbbf990c2957061d48"
+      },
+      {
+        "_path": "site-packages/starlette/_utils.py",
+        "path_type": "hardlink",
+        "sha256": "413355d540af9e719cefaa92c1ed70af338e263c375cb336644309b1d242a6f4",
+        "size_in_bytes": 4109,
+        "sha256_in_prefix": "413355d540af9e719cefaa92c1ed70af338e263c375cb336644309b1d242a6f4"
+      },
+      {
+        "_path": "site-packages/starlette/applications.py",
+        "path_type": "hardlink",
+        "sha256": "81887e0baf7dda5811ba4b7a67e49cbbab7ae97b321ba72e475c797f989690e9",
+        "size_in_bytes": 5763,
+        "sha256_in_prefix": "81887e0baf7dda5811ba4b7a67e49cbbab7ae97b321ba72e475c797f989690e9"
+      },
+      {
+        "_path": "site-packages/starlette/authentication.py",
+        "path_type": "hardlink",
+        "sha256": "ac9c74c2f935c6c5627cbb3288757a3ff6f7a0085eac14575ba4245cac3700f3",
+        "size_in_bytes": 5341,
+        "sha256_in_prefix": "ac9c74c2f935c6c5627cbb3288757a3ff6f7a0085eac14575ba4245cac3700f3"
+      },
+      {
+        "_path": "site-packages/starlette/background.py",
+        "path_type": "hardlink",
+        "sha256": "0fe5e952915181406765e035b4783330e82e6dee8809564594e03830bd2ad53f",
+        "size_in_bytes": 1122,
+        "sha256_in_prefix": "0fe5e952915181406765e035b4783330e82e6dee8809564594e03830bd2ad53f"
+      },
+      {
+        "_path": "site-packages/starlette/concurrency.py",
+        "path_type": "hardlink",
+        "sha256": "3e9e245d060ef39716c58ed754db7995c62f8581d4aaec8b82e09e73b84a2a83",
+        "size_in_bytes": 1701,
+        "sha256_in_prefix": "3e9e245d060ef39716c58ed754db7995c62f8581d4aaec8b82e09e73b84a2a83"
+      },
+      {
+        "_path": "site-packages/starlette/config.py",
+        "path_type": "hardlink",
+        "sha256": "42d5f430d22e13578d2781aeadcb9b0c422ec0c9afd8fbd19155e244fa25dcb9",
+        "size_in_bytes": 4545,
+        "sha256_in_prefix": "42d5f430d22e13578d2781aeadcb9b0c422ec0c9afd8fbd19155e244fa25dcb9"
+      },
+      {
+        "_path": "site-packages/starlette/convertors.py",
+        "path_type": "hardlink",
+        "sha256": "791b6d17f8e01c7ea93021a9eb844074d594ad39834b94e3a07aab907c12ad73",
+        "size_in_bytes": 2304,
+        "sha256_in_prefix": "791b6d17f8e01c7ea93021a9eb844074d594ad39834b94e3a07aab907c12ad73"
+      },
+      {
+        "_path": "site-packages/starlette/datastructures.py",
+        "path_type": "hardlink",
+        "sha256": "7df0564ee8944c485ca18453f57a59b678181ce4c603ce2b537bce1cc6fd2898",
+        "size_in_bytes": 23886,
+        "sha256_in_prefix": "7df0564ee8944c485ca18453f57a59b678181ce4c603ce2b537bce1cc6fd2898"
+      },
+      {
+        "_path": "site-packages/starlette/endpoints.py",
+        "path_type": "hardlink",
+        "sha256": "34aea6a53dc929483e2ea70f73b15a122711cd2ef3a11261adb0b0b9c5e5b751",
+        "size_in_bytes": 5332,
+        "sha256_in_prefix": "34aea6a53dc929483e2ea70f73b15a122711cd2ef3a11261adb0b0b9c5e5b751"
+      },
+      {
+        "_path": "site-packages/starlette/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "fb4b0d98d34b6b8ea0f55eb1a6ca8eaaa3f00d124ca1ee2f12a0c06c25502535",
+        "size_in_bytes": 1492,
+        "sha256_in_prefix": "fb4b0d98d34b6b8ea0f55eb1a6ca8eaaa3f00d124ca1ee2f12a0c06c25502535"
+      },
+      {
+        "_path": "site-packages/starlette/formparsers.py",
+        "path_type": "hardlink",
+        "sha256": "6fe3b95bd253788f4001a9a462607a841d591f4001639b58994ba69468c9d0e2",
+        "size_in_bytes": 11732,
+        "sha256_in_prefix": "6fe3b95bd253788f4001a9a462607a841d591f4001639b58994ba69468c9d0e2"
+      },
+      {
+        "_path": "site-packages/starlette/middleware/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "04e4673a3d27d262f5396514b353cb4eed520129af4fc90410303a71bba1b8fa",
+        "size_in_bytes": 1349,
+        "sha256_in_prefix": "04e4673a3d27d262f5396514b353cb4eed520129af4fc90410303a71bba1b8fa"
+      },
+      {
+        "_path": "site-packages/starlette/middleware/authentication.py",
+        "path_type": "hardlink",
+        "sha256": "f914b0c09d29224accd2ffb6229f075d5076e31b52a7b39bcd1dce7d30bcc120",
+        "size_in_bytes": 1800,
+        "sha256_in_prefix": "f914b0c09d29224accd2ffb6229f075d5076e31b52a7b39bcd1dce7d30bcc120"
+      },
+      {
+        "_path": "site-packages/starlette/middleware/base.py",
+        "path_type": "hardlink",
+        "sha256": "d054b70ac0cff44bb83b08a39c48542f25be8305c2e547a91635498c4ffc44d0",
+        "size_in_bytes": 10734,
+        "sha256_in_prefix": "d054b70ac0cff44bb83b08a39c48542f25be8305c2e547a91635498c4ffc44d0"
+      },
+      {
+        "_path": "site-packages/starlette/middleware/body_limit.py",
+        "path_type": "hardlink",
+        "sha256": "2f5d84bc50bef6bc8efc0ff69e0743a6de96695930840b6a8ae24f87286ac80f",
+        "size_in_bytes": 4609,
+        "sha256_in_prefix": "2f5d84bc50bef6bc8efc0ff69e0743a6de96695930840b6a8ae24f87286ac80f"
+      },
+      {
+        "_path": "site-packages/starlette/middleware/cors.py",
+        "path_type": "hardlink",
+        "sha256": "fce9d679b52dd9670f38216daacdcab159c6995cdb5256ee5162dc58d25a5c4f",
+        "size_in_bytes": 7688,
+        "sha256_in_prefix": "fce9d679b52dd9670f38216daacdcab159c6995cdb5256ee5162dc58d25a5c4f"
+      },
+      {
+        "_path": "site-packages/starlette/middleware/errors.py",
+        "path_type": "hardlink",
+        "sha256": "135e006618f26dc7d11fbd81ca2690ecc76dd00c27619aa2bfacc6b42d05d313",
+        "size_in_bytes": 8126,
+        "sha256_in_prefix": "135e006618f26dc7d11fbd81ca2690ecc76dd00c27619aa2bfacc6b42d05d313"
+      },
+      {
+        "_path": "site-packages/starlette/middleware/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "ece812522060c074b854c9a9696970db5b8328d0e638cccb559ad60cb0d4a96a",
+        "size_in_bytes": 2784,
+        "sha256_in_prefix": "ece812522060c074b854c9a9696970db5b8328d0e638cccb559ad60cb0d4a96a"
+      },
+      {
+        "_path": "site-packages/starlette/middleware/gzip.py",
+        "path_type": "hardlink",
+        "sha256": "d8396f87b8dbb514bddc885f30f40fc094c31ec7648c7ed14fe0814180fb1159",
+        "size_in_bytes": 9319,
+        "sha256_in_prefix": "d8396f87b8dbb514bddc885f30f40fc094c31ec7648c7ed14fe0814180fb1159"
+      },
+      {
+        "_path": "site-packages/starlette/middleware/httpsredirect.py",
+        "path_type": "hardlink",
+        "sha256": "7e88112b2a4cc7780ace81e026928f2084c674ac4575408402ab244479dd6414",
+        "size_in_bytes": 1023,
+        "sha256_in_prefix": "7e88112b2a4cc7780ace81e026928f2084c674ac4575408402ab244479dd6414"
+      },
+      {
+        "_path": "site-packages/starlette/middleware/opentelemetry.py",
+        "path_type": "hardlink",
+        "sha256": "9403f7058bce8ee9ef9cf04af4671069947b305eb056660b6e973be7ee788702",
+        "size_in_bytes": 5719,
+        "sha256_in_prefix": "9403f7058bce8ee9ef9cf04af4671069947b305eb056660b6e973be7ee788702"
+      },
+      {
+        "_path": "site-packages/starlette/middleware/sessions.py",
+        "path_type": "hardlink",
+        "sha256": "1eb1ccea4379d8f469fba034316a5ae923bf30cdc9e1a6229eff48062bc909a3",
+        "size_in_bytes": 5241,
+        "sha256_in_prefix": "1eb1ccea4379d8f469fba034316a5ae923bf30cdc9e1a6229eff48062bc909a3"
+      },
+      {
+        "_path": "site-packages/starlette/middleware/trustedhost.py",
+        "path_type": "hardlink",
+        "sha256": "c10f831a36a50dfa7119e50cc36022cd9d39b3cf825ba61e63903562ebad5475",
+        "size_in_bytes": 2491,
+        "sha256_in_prefix": "c10f831a36a50dfa7119e50cc36022cd9d39b3cf825ba61e63903562ebad5475"
+      },
+      {
+        "_path": "site-packages/starlette/middleware/wsgi.py",
+        "path_type": "hardlink",
+        "sha256": "570be287b4fcef49172240bd7b82a2614eb91c38f5cdf87537c1597b6d35904d",
+        "size_in_bytes": 5582,
+        "sha256_in_prefix": "570be287b4fcef49172240bd7b82a2614eb91c38f5cdf87537c1597b6d35904d"
+      },
+      {
+        "_path": "site-packages/starlette/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/starlette/requests.py",
+        "path_type": "hardlink",
+        "sha256": "86da15ffa9b425831728bde97a8d56f5f80156dfa701ff1aff891e0882820454",
+        "size_in_bytes": 13313,
+        "sha256_in_prefix": "86da15ffa9b425831728bde97a8d56f5f80156dfa701ff1aff891e0882820454"
+      },
+      {
+        "_path": "site-packages/starlette/responses.py",
+        "path_type": "hardlink",
+        "sha256": "bdc555b820c2f4c433c06895c00fbf915ddc3fdd20f3388e99996b0c1d08e228",
+        "size_in_bytes": 23780,
+        "sha256_in_prefix": "bdc555b820c2f4c433c06895c00fbf915ddc3fdd20f3388e99996b0c1d08e228"
+      },
+      {
+        "_path": "site-packages/starlette/routing.py",
+        "path_type": "hardlink",
+        "sha256": "d188bff888d4e96c9197b00daba35d50c9b0422d06a734fff436a5ae91d69753",
+        "size_in_bytes": 30777,
+        "sha256_in_prefix": "d188bff888d4e96c9197b00daba35d50c9b0422d06a734fff436a5ae91d69753"
+      },
+      {
+        "_path": "site-packages/starlette/schemas.py",
+        "path_type": "hardlink",
+        "sha256": "7bd2a708737528157d17c325e78c02e7922d1c4e4b112e565972d5118520a2dd",
+        "size_in_bytes": 5494,
+        "sha256_in_prefix": "7bd2a708737528157d17c325e78c02e7922d1c4e4b112e565972d5118520a2dd"
+      },
+      {
+        "_path": "site-packages/starlette/staticfiles.py",
+        "path_type": "hardlink",
+        "sha256": "50f5551817d2f21097859e3918d88829ebf93b62a59647b3be76157fd3141624",
+        "size_in_bytes": 9103,
+        "sha256_in_prefix": "50f5551817d2f21097859e3918d88829ebf93b62a59647b3be76157fd3141624"
+      },
+      {
+        "_path": "site-packages/starlette/status.py",
+        "path_type": "hardlink",
+        "sha256": "5d87159fe694e76d93609f012719745949dfe89ff7c814d0cfb4ea8327bc28ee",
+        "size_in_bytes": 6430,
+        "sha256_in_prefix": "5d87159fe694e76d93609f012719745949dfe89ff7c814d0cfb4ea8327bc28ee"
+      },
+      {
+        "_path": "site-packages/starlette/templating.py",
+        "path_type": "hardlink",
+        "sha256": "cbe013950acd0e82cc66ce61ac7cd00536a9102043afdc0097e6ecf01964e63c",
+        "size_in_bytes": 5447,
+        "sha256_in_prefix": "cbe013950acd0e82cc66ce61ac7cd00536a9102043afdc0097e6ecf01964e63c"
+      },
+      {
+        "_path": "site-packages/starlette/testclient.py",
+        "path_type": "hardlink",
+        "sha256": "869a53e6511c25707432d7c91ca8cc22ea32775ac20c0fc8959ac609ad8a4d56",
+        "size_in_bytes": 24035,
+        "sha256_in_prefix": "869a53e6511c25707432d7c91ca8cc22ea32775ac20c0fc8959ac609ad8a4d56"
+      },
+      {
+        "_path": "site-packages/starlette/types.py",
+        "path_type": "hardlink",
+        "sha256": "f3bc13bb0175d37e90c51b1ede62f9a8eb92f62e1af7168864ca938d8fa5befa",
+        "size_in_bytes": 1041,
+        "sha256_in_prefix": "f3bc13bb0175d37e90c51b1ede62f9a8eb92f62e1af7168864ca938d8fa5befa"
+      },
+      {
+        "_path": "site-packages/starlette/websockets.py",
+        "path_type": "hardlink",
+        "sha256": "99f948f4b53095ff77feeba323cc3eb58fa7a12fb375111bcda52678e5433fd7",
+        "size_in_bytes": 8518,
+        "sha256_in_prefix": "99f948f4b53095ff77feeba323cc3eb58fa7a12fb375111bcda52678e5433fd7"
+      },
+      {
+        "_path": "site-packages/starlette-1.10.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/starlette-1.10.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "82f72dde2c5c3c55d45d9461adce5e30973481f7f3e10b59e497bbc5b8abf598",
+        "size_in_bytes": 6560,
+        "sha256_in_prefix": "82f72dde2c5c3c55d45d9461adce5e30973481f7f3e10b59e497bbc5b8abf598"
+      },
+      {
+        "_path": "site-packages/starlette-1.10.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "85217d49c0e4cf92ccdddb39d53af1ef3bad5ae9efe047ea400022d17cb3d54f",
+        "size_in_bytes": 5697,
+        "sha256_in_prefix": "85217d49c0e4cf92ccdddb39d53af1ef3bad5ae9efe047ea400022d17cb3d54f"
+      },
+      {
+        "_path": "site-packages/starlette-1.10.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/starlette-1.10.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "5b77e4a649bbfb07fdbc123967eeecd1e5a478cfaca6eefc23c35e6fdf037848",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "5b77e4a649bbfb07fdbc123967eeecd1e5a478cfaca6eefc23c35e6fdf037848"
+      },
+      {
+        "_path": "site-packages/starlette-1.10.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "0c2493d81285ea80c15ec7646308f6eaaece9f40c1c7378305e1e4551bbe822a",
+        "size_in_bytes": 120,
+        "sha256_in_prefix": "0c2493d81285ea80c15ec7646308f6eaaece9f40c1c7378305e1e4551bbe822a"
+      },
+      {
+        "_path": "site-packages/starlette-1.10.0.dist-info/licenses/LICENSE.md",
+        "path_type": "hardlink",
+        "sha256": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf",
+        "size_in_bytes": 1518,
+        "sha256_in_prefix": "dcb95677a02240243187e964f941847d19b17821cf99e5afae684fab328c19bf"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 177
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/_exception_handler.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4033
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/_utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9907
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/applications.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9473
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/authentication.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12016
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/background.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3568
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/concurrency.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4242
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/config.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10317
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/convertors.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7360
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/datastructures.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 59172
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/endpoints.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10532
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/exceptions.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4160
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/formparsers.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19024
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/middleware/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3391
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/middleware/__pycache__/authentication.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3558
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/middleware/__pycache__/base.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15882
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/middleware/__pycache__/body_limit.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10027
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/middleware/__pycache__/cors.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9894
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/middleware/__pycache__/errors.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11967
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/middleware/__pycache__/exceptions.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5194
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/middleware/__pycache__/gzip.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15077
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/middleware/__pycache__/httpsredirect.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2507
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/middleware/__pycache__/opentelemetry.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9814
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/middleware/__pycache__/sessions.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10528
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/middleware/__pycache__/trustedhost.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4063
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/middleware/__pycache__/wsgi.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10672
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/requests.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 24808
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/responses.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 40882
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/routing.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 51378
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/schemas.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9323
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/staticfiles.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14302
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/status.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6780
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/templating.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8613
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/testclient.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 45040
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/types.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1454
+      },
+      {
+        "_path": "lib/python3.15/site-packages/starlette/__pycache__/websockets.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15987
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/starlette-1.10.0-pyh5ded981_0",
+    "type": 1
+  }
+}

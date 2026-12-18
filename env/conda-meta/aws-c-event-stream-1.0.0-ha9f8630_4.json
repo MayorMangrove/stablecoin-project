@@ -1,0 +1,133 @@
+{
+  "name": "aws-c-event-stream",
+  "version": "1.0.0",
+  "build": "ha9f8630_4",
+  "build_number": 4,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "aws-c-event-stream-1.0.0-ha9f8630_4.conda",
+  "md5": "05d2de0c39ecd3630de40abfb8e75758",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/aws-c-event-stream-1.0.0-ha9f8630_4.conda",
+  "sha256": "ba81025bfae7de526905eab46bf4ecb6f2c33829208357ae315b5b1ebf2a7508",
+  "depends": [
+    "libcxx >=22",
+    "__osx >=11.0",
+    "aws-checksums >=1.0.1,<1.0.2.0a0",
+    "aws-c-common >=1.0.7,<1.1.0a0",
+    "aws-c-io >=1.1.4,<1.2.0a0"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1796542543000,
+  "size": 53843,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/aws-c-event-stream-1.0.0-ha9f8630_4.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/aws-c-event-stream-1.0.0-ha9f8630_4",
+  "files": [
+    "include/aws/event-stream/event_stream.h",
+    "include/aws/event-stream/event_stream_channel_handler.h",
+    "include/aws/event-stream/event_stream_exports.h",
+    "include/aws/event-stream/event_stream_rpc.h",
+    "include/aws/event-stream/event_stream_rpc_client.h",
+    "include/aws/event-stream/event_stream_rpc_server.h",
+    "lib/cmake/aws-c-event-stream/aws-c-event-stream-config.cmake",
+    "lib/cmake/aws-c-event-stream/shared/aws-c-event-stream-targets-release.cmake",
+    "lib/cmake/aws-c-event-stream/shared/aws-c-event-stream-targets.cmake",
+    "lib/libaws-c-event-stream.1.0.0.dylib",
+    "lib/libaws-c-event-stream.1.0.dylib",
+    "lib/libaws-c-event-stream.dylib"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/aws/event-stream/event_stream.h",
+        "path_type": "hardlink",
+        "sha256": "8cbd1a2247edc59b732e14005a7e080472f1acb28c73cafa152373114af72b6b",
+        "size_in_bytes": 24724,
+        "sha256_in_prefix": "8cbd1a2247edc59b732e14005a7e080472f1acb28c73cafa152373114af72b6b"
+      },
+      {
+        "_path": "include/aws/event-stream/event_stream_channel_handler.h",
+        "path_type": "hardlink",
+        "sha256": "d6938db5f1020c362b9f54f69b697c9cd0cf160f90000081bdc86127e59a5e32",
+        "size_in_bytes": 3516,
+        "sha256_in_prefix": "d6938db5f1020c362b9f54f69b697c9cd0cf160f90000081bdc86127e59a5e32"
+      },
+      {
+        "_path": "include/aws/event-stream/event_stream_exports.h",
+        "path_type": "hardlink",
+        "sha256": "8d3f06a8f549d96b66cea9b0f1a3c52e4cfcdcded98c94d65d9e0e5d8fc8e10a",
+        "size_in_bytes": 1047,
+        "sha256_in_prefix": "8d3f06a8f549d96b66cea9b0f1a3c52e4cfcdcded98c94d65d9e0e5d8fc8e10a"
+      },
+      {
+        "_path": "include/aws/event-stream/event_stream_rpc.h",
+        "path_type": "hardlink",
+        "sha256": "b9246b5f3017590648f1ae1d62d048352a766bd3739a72b1338fca4e3a5973b0",
+        "size_in_bytes": 2518,
+        "sha256_in_prefix": "b9246b5f3017590648f1ae1d62d048352a766bd3739a72b1338fca4e3a5973b0"
+      },
+      {
+        "_path": "include/aws/event-stream/event_stream_rpc_client.h",
+        "path_type": "hardlink",
+        "sha256": "b9c4a134f5dee1b9c14532c223808dc90770d77563fa13ed904b088e8c89507c",
+        "size_in_bytes": 10235,
+        "sha256_in_prefix": "b9c4a134f5dee1b9c14532c223808dc90770d77563fa13ed904b088e8c89507c"
+      },
+      {
+        "_path": "include/aws/event-stream/event_stream_rpc_server.h",
+        "path_type": "hardlink",
+        "sha256": "71e00587b69aa671ffb69c9548447396b5e28ca17e5c587bc6a3b15c7c963476",
+        "size_in_bytes": 9380,
+        "sha256_in_prefix": "71e00587b69aa671ffb69c9548447396b5e28ca17e5c587bc6a3b15c7c963476"
+      },
+      {
+        "_path": "lib/cmake/aws-c-event-stream/aws-c-event-stream-config.cmake",
+        "path_type": "hardlink",
+        "sha256": "b0b6039a743824f130f868288246a5a205dc74039ca3100fd4ad68b1f954473b",
+        "size_in_bytes": 603,
+        "sha256_in_prefix": "b0b6039a743824f130f868288246a5a205dc74039ca3100fd4ad68b1f954473b"
+      },
+      {
+        "_path": "lib/cmake/aws-c-event-stream/shared/aws-c-event-stream-targets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "6ba8235b0c499d9b2c515ce03749cdc9c5cd2f7aace08d8373ec76a482e6dc5d",
+        "size_in_bytes": 949,
+        "sha256_in_prefix": "6ba8235b0c499d9b2c515ce03749cdc9c5cd2f7aace08d8373ec76a482e6dc5d"
+      },
+      {
+        "_path": "lib/cmake/aws-c-event-stream/shared/aws-c-event-stream-targets.cmake",
+        "path_type": "hardlink",
+        "sha256": "15813103fa8fb750995993555d059a2ea5d8f8a9ce2d514badc1d2c48d3f218f",
+        "size_in_bytes": 4381,
+        "sha256_in_prefix": "15813103fa8fb750995993555d059a2ea5d8f8a9ce2d514badc1d2c48d3f218f"
+      },
+      {
+        "_path": "lib/libaws-c-event-stream.1.0.0.dylib",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_aws-c-event-stream_ha9f8630_1796542543/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "binary",
+        "path_type": "hardlink",
+        "sha256": "716de0b5008541d937d889e0202d033ff83f83c7794352aa8fa827500c2e178b",
+        "size_in_bytes": 151760,
+        "sha256_in_prefix": "246599e0e9ece36a9424603d37d4ce03f9f505e90ca6a3f286deed8e6e89bd90"
+      },
+      {
+        "_path": "lib/libaws-c-event-stream.1.0.dylib",
+        "path_type": "softlink",
+        "sha256": "716de0b5008541d937d889e0202d033ff83f83c7794352aa8fa827500c2e178b",
+        "size_in_bytes": 33
+      },
+      {
+        "_path": "lib/libaws-c-event-stream.dylib",
+        "path_type": "softlink",
+        "sha256": "716de0b5008541d937d889e0202d033ff83f83c7794352aa8fa827500c2e178b",
+        "size_in_bytes": 31
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/aws-c-event-stream-1.0.0-ha9f8630_4",
+    "type": 1
+  }
+}

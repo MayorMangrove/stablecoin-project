@@ -1,0 +1,146 @@
+{
+  "name": "uriparser",
+  "version": "0.9.9",
+  "build": "h367fcd6_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "uriparser-0.9.9-h367fcd6_0.conda",
+  "md5": "35bcc10bd4316c10c9bacafe0c83ae50",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/uriparser-0.9.9-h367fcd6_0.conda",
+  "sha256": "6c0ebe0bb2511bda59ab35f906c2d1aced88f08ac74b5714a35a2271369d8ff1",
+  "depends": [
+    "__osx >=11.0",
+    "libcxx >=22"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1796598816000,
+  "size": 49762,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/uriparser-0.9.9-h367fcd6_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/uriparser-0.9.9-h367fcd6_0",
+  "files": [
+    "include/uriparser/Uri.h",
+    "include/uriparser/UriBase.h",
+    "include/uriparser/UriDefsAnsi.h",
+    "include/uriparser/UriDefsConfig.h",
+    "include/uriparser/UriDefsUnicode.h",
+    "include/uriparser/UriIp4.h",
+    "lib/cmake/uriparser-0.9.9/uriparser-config-version.cmake",
+    "lib/cmake/uriparser-0.9.9/uriparser-config.cmake",
+    "lib/cmake/uriparser-0.9.9/uriparser-release.cmake",
+    "lib/cmake/uriparser-0.9.9/uriparser.cmake",
+    "lib/liburiparser.1.1.0.dylib",
+    "lib/liburiparser.1.dylib",
+    "lib/liburiparser.dylib",
+    "lib/pkgconfig/liburiparser.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/uriparser/Uri.h",
+        "path_type": "hardlink",
+        "sha256": "8d477d6936846b2f6b0faf32b613f1d8edfdea8a281f2a4eda67de9c49e70833",
+        "size_in_bytes": 81387,
+        "sha256_in_prefix": "8d477d6936846b2f6b0faf32b613f1d8edfdea8a281f2a4eda67de9c49e70833"
+      },
+      {
+        "_path": "include/uriparser/UriBase.h",
+        "path_type": "hardlink",
+        "sha256": "f73dc21658197ba91334ea8353afbe30b033395af5695c692468ab8934fc5cd8",
+        "size_in_bytes": 13186,
+        "sha256_in_prefix": "f73dc21658197ba91334ea8353afbe30b033395af5695c692468ab8934fc5cd8"
+      },
+      {
+        "_path": "include/uriparser/UriDefsAnsi.h",
+        "path_type": "hardlink",
+        "sha256": "c4b0fcf5edcb068c0e0a32c52a3d4e8c4f4aecf53aa59c19b2d8317caf8a811c",
+        "size_in_bytes": 2583,
+        "sha256_in_prefix": "c4b0fcf5edcb068c0e0a32c52a3d4e8c4f4aecf53aa59c19b2d8317caf8a811c"
+      },
+      {
+        "_path": "include/uriparser/UriDefsConfig.h",
+        "path_type": "hardlink",
+        "sha256": "4971bdec1d1ce4c15b26ee31b70aea5db844a62c00b3fb5c4db957f63958d78d",
+        "size_in_bytes": 3312,
+        "sha256_in_prefix": "4971bdec1d1ce4c15b26ee31b70aea5db844a62c00b3fb5c4db957f63958d78d"
+      },
+      {
+        "_path": "include/uriparser/UriDefsUnicode.h",
+        "path_type": "hardlink",
+        "sha256": "4c46e9fbf1996080de79c3ce17c4f91a27e16fc6c334fefee802eea399ad7cec",
+        "size_in_bytes": 2600,
+        "sha256_in_prefix": "4c46e9fbf1996080de79c3ce17c4f91a27e16fc6c334fefee802eea399ad7cec"
+      },
+      {
+        "_path": "include/uriparser/UriIp4.h",
+        "path_type": "hardlink",
+        "sha256": "e54c40fb948d7a810a7a39225ddbf5d7a9eb103edc6e53e3d39ca6a06506afc2",
+        "size_in_bytes": 3526,
+        "sha256_in_prefix": "e54c40fb948d7a810a7a39225ddbf5d7a9eb103edc6e53e3d39ca6a06506afc2"
+      },
+      {
+        "_path": "lib/cmake/uriparser-0.9.9/uriparser-config-version.cmake",
+        "path_type": "hardlink",
+        "sha256": "649a52038a422ca0525d919a3c43695a5da381af0d853e2e92aed31695fdec5f",
+        "size_in_bytes": 2762,
+        "sha256_in_prefix": "649a52038a422ca0525d919a3c43695a5da381af0d853e2e92aed31695fdec5f"
+      },
+      {
+        "_path": "lib/cmake/uriparser-0.9.9/uriparser-config.cmake",
+        "path_type": "hardlink",
+        "sha256": "b66b26460755fcf5b13f4e20c22446a58528a0096065b97740c4bfd66050203b",
+        "size_in_bytes": 3069,
+        "sha256_in_prefix": "b66b26460755fcf5b13f4e20c22446a58528a0096065b97740c4bfd66050203b"
+      },
+      {
+        "_path": "lib/cmake/uriparser-0.9.9/uriparser-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "06f311af1909ebf90b9d56fd110af05832d1565cbfff89375f783174c3c33463",
+        "size_in_bytes": 905,
+        "sha256_in_prefix": "06f311af1909ebf90b9d56fd110af05832d1565cbfff89375f783174c3c33463"
+      },
+      {
+        "_path": "lib/cmake/uriparser-0.9.9/uriparser.cmake",
+        "path_type": "hardlink",
+        "sha256": "c634bc64a372cc57d6ee4f2c8678fe1881f9d5b7f209b81888c074381e6c1240",
+        "size_in_bytes": 4184,
+        "sha256_in_prefix": "c634bc64a372cc57d6ee4f2c8678fe1881f9d5b7f209b81888c074381e6c1240"
+      },
+      {
+        "_path": "lib/liburiparser.1.1.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "43bbb0b23764b9bba59b5f4df9336202f24cc561bfc47d9fd099d33be0b7ef33",
+        "size_in_bytes": 109120,
+        "sha256_in_prefix": "43bbb0b23764b9bba59b5f4df9336202f24cc561bfc47d9fd099d33be0b7ef33"
+      },
+      {
+        "_path": "lib/liburiparser.1.dylib",
+        "path_type": "softlink",
+        "sha256": "43bbb0b23764b9bba59b5f4df9336202f24cc561bfc47d9fd099d33be0b7ef33",
+        "size_in_bytes": 109120
+      },
+      {
+        "_path": "lib/liburiparser.dylib",
+        "path_type": "softlink",
+        "sha256": "43bbb0b23764b9bba59b5f4df9336202f24cc561bfc47d9fd099d33be0b7ef33",
+        "size_in_bytes": 109120
+      },
+      {
+        "_path": "lib/pkgconfig/liburiparser.pc",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/uriparser_1796598771624/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "54e574c8b86be3ca55cccb92c60f8e588854c616978df932e3289bda88ce10d1",
+        "size_in_bytes": 510,
+        "sha256_in_prefix": "d625c475c36cc067c0a3272361486c6e539d37fdcd21280586cd07b790bccc01"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/uriparser-0.9.9-h367fcd6_0",
+    "type": 1
+  }
+}

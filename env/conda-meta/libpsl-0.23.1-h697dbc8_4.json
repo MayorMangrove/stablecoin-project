@@ -1,0 +1,68 @@
+{
+  "name": "libpsl",
+  "version": "0.23.1",
+  "build": "h697dbc8_4",
+  "build_number": 4,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libpsl-0.23.1-h697dbc8_4.conda",
+  "md5": "f813d83d62636623b4af61dbbb624112",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libpsl-0.23.1-h697dbc8_4.conda",
+  "sha256": "b3ab4a152e1afaae56751f72169739d958f105062b8e1872ef4529250c9d944f",
+  "depends": [
+    "libcxx >=22",
+    "__osx >=11.0",
+    "icu >=79.1,<80.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1797245888000,
+  "size": 72658,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/libpsl-0.23.1-h697dbc8_4.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/libpsl-0.23.1-h697dbc8_4",
+  "files": [
+    "include/libpsl.h",
+    "lib/libpsl.5.dylib",
+    "lib/libpsl.dylib",
+    "lib/pkgconfig/libpsl.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/libpsl.h",
+        "path_type": "hardlink",
+        "sha256": "c6ef8f826ae6af359f3cd303314164aa13c7ff61e2e38daa11c4ede5b528532e",
+        "size_in_bytes": 5766,
+        "sha256_in_prefix": "c6ef8f826ae6af359f3cd303314164aa13c7ff61e2e38daa11c4ede5b528532e"
+      },
+      {
+        "_path": "lib/libpsl.5.dylib",
+        "path_type": "hardlink",
+        "sha256": "49096326f1408b148c4f46d287f334ff0437ca51750822161b3a7de49250e058",
+        "size_in_bytes": 137392,
+        "sha256_in_prefix": "49096326f1408b148c4f46d287f334ff0437ca51750822161b3a7de49250e058"
+      },
+      {
+        "_path": "lib/libpsl.dylib",
+        "path_type": "softlink",
+        "sha256": "49096326f1408b148c4f46d287f334ff0437ca51750822161b3a7de49250e058",
+        "size_in_bytes": 14
+      },
+      {
+        "_path": "lib/pkgconfig/libpsl.pc",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_libpsl_h697dbc8_1797245888/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeh",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "892bfd68fa694b6871b2672b16cabed50e58bf325a1696182076893fccfd7d8f",
+        "size_in_bytes": 458,
+        "sha256_in_prefix": "791b1457a7e5d6c24aa21d81d62da219d88b544f87a4c2b1f471ab8623dfc584"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/libpsl-0.23.1-h697dbc8_4",
+    "type": 1
+  }
+}

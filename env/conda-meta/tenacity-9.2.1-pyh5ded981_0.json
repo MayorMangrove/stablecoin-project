@@ -1,0 +1,282 @@
+{
+  "name": "tenacity",
+  "version": "9.2.1",
+  "build": "pyh5ded981_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "tenacity-9.2.1-pyh5ded981_0.conda",
+  "md5": "9109f6f3ffe88f0a111ac94ca8b13189",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/tenacity-9.2.1-pyh5ded981_0.conda",
+  "sha256": "c2b35be158f719906558e69d5fe3cca573ac031704bb2041dab90886ee165991",
+  "depends": [
+    "python >=3.11",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "Apache-2.0",
+  "package_type": "noarch_python",
+  "timestamp": 1791389550000,
+  "size": 34691,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/tenacity-9.2.1-pyh5ded981_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/tenacity-9.2.1-pyh5ded981_0",
+  "files": [
+    "lib/python3.15/site-packages/tenacity/__init__.py",
+    "lib/python3.15/site-packages/tenacity/_utils.py",
+    "lib/python3.15/site-packages/tenacity/_version.py",
+    "lib/python3.15/site-packages/tenacity/after.py",
+    "lib/python3.15/site-packages/tenacity/asyncio/__init__.py",
+    "lib/python3.15/site-packages/tenacity/asyncio/retry.py",
+    "lib/python3.15/site-packages/tenacity/before.py",
+    "lib/python3.15/site-packages/tenacity/before_sleep.py",
+    "lib/python3.15/site-packages/tenacity/nap.py",
+    "lib/python3.15/site-packages/tenacity/py.typed",
+    "lib/python3.15/site-packages/tenacity/retry.py",
+    "lib/python3.15/site-packages/tenacity/stop.py",
+    "lib/python3.15/site-packages/tenacity/tornadoweb.py",
+    "lib/python3.15/site-packages/tenacity/wait.py",
+    "lib/python3.15/site-packages/tenacity-9.2.1.dist-info/INSTALLER",
+    "lib/python3.15/site-packages/tenacity-9.2.1.dist-info/METADATA",
+    "lib/python3.15/site-packages/tenacity-9.2.1.dist-info/RECORD",
+    "lib/python3.15/site-packages/tenacity-9.2.1.dist-info/REQUESTED",
+    "lib/python3.15/site-packages/tenacity-9.2.1.dist-info/WHEEL",
+    "lib/python3.15/site-packages/tenacity-9.2.1.dist-info/direct_url.json",
+    "lib/python3.15/site-packages/tenacity-9.2.1.dist-info/licenses/LICENSE",
+    "lib/python3.15/site-packages/tenacity/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/tenacity/__pycache__/_utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/tenacity/__pycache__/_version.cpython-315.pyc",
+    "lib/python3.15/site-packages/tenacity/__pycache__/after.cpython-315.pyc",
+    "lib/python3.15/site-packages/tenacity/asyncio/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/tenacity/asyncio/__pycache__/retry.cpython-315.pyc",
+    "lib/python3.15/site-packages/tenacity/__pycache__/before.cpython-315.pyc",
+    "lib/python3.15/site-packages/tenacity/__pycache__/before_sleep.cpython-315.pyc",
+    "lib/python3.15/site-packages/tenacity/__pycache__/nap.cpython-315.pyc",
+    "lib/python3.15/site-packages/tenacity/__pycache__/retry.cpython-315.pyc",
+    "lib/python3.15/site-packages/tenacity/__pycache__/stop.cpython-315.pyc",
+    "lib/python3.15/site-packages/tenacity/__pycache__/tornadoweb.cpython-315.pyc",
+    "lib/python3.15/site-packages/tenacity/__pycache__/wait.cpython-315.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/tenacity/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "9c050f8f59801a5bfb5a1738dd75d4ee544f368481e068268571c266e2b96577",
+        "size_in_bytes": 29653,
+        "sha256_in_prefix": "9c050f8f59801a5bfb5a1738dd75d4ee544f368481e068268571c266e2b96577"
+      },
+      {
+        "_path": "site-packages/tenacity/_utils.py",
+        "path_type": "hardlink",
+        "sha256": "6ecccb8012d314f5000d75a5a01a1e3257ab1a3d727a21b457e2c922fbe3e79e",
+        "size_in_bytes": 4094,
+        "sha256_in_prefix": "6ecccb8012d314f5000d75a5a01a1e3257ab1a3d727a21b457e2c922fbe3e79e"
+      },
+      {
+        "_path": "site-packages/tenacity/_version.py",
+        "path_type": "hardlink",
+        "sha256": "77736d849eed3214e16a785532634d1f854367fcdd73c6f7d2803fb940312d1e",
+        "size_in_bytes": 520,
+        "sha256_in_prefix": "77736d849eed3214e16a785532634d1f854367fcdd73c6f7d2803fb940312d1e"
+      },
+      {
+        "_path": "site-packages/tenacity/after.py",
+        "path_type": "hardlink",
+        "sha256": "7ba2aec841d36f880c998f6f2030695db2f4d9bd0ec858273a7b3443a3b429fa",
+        "size_in_bytes": 1516,
+        "sha256_in_prefix": "7ba2aec841d36f880c998f6f2030695db2f4d9bd0ec858273a7b3443a3b429fa"
+      },
+      {
+        "_path": "site-packages/tenacity/asyncio/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "40cfb868e1a035bb3c0d890502585b9f0265cf1c3d07dc62b9cd7007c2fc93cf",
+        "size_in_bytes": 9234,
+        "sha256_in_prefix": "40cfb868e1a035bb3c0d890502585b9f0265cf1c3d07dc62b9cd7007c2fc93cf"
+      },
+      {
+        "_path": "site-packages/tenacity/asyncio/retry.py",
+        "path_type": "hardlink",
+        "sha256": "af1d7dc2e951639ad9981ca724b9e484a800d7546d0777edfc2787be6e27310a",
+        "size_in_bytes": 4835,
+        "sha256_in_prefix": "af1d7dc2e951639ad9981ca724b9e484a800d7546d0777edfc2787be6e27310a"
+      },
+      {
+        "_path": "site-packages/tenacity/before.py",
+        "path_type": "hardlink",
+        "sha256": "7db2c269be3697181f9ed6267a5b58052d58f615fd18a61e02972cbb3dbcc32e",
+        "size_in_bytes": 1354,
+        "sha256_in_prefix": "7db2c269be3697181f9ed6267a5b58052d58f615fd18a61e02972cbb3dbcc32e"
+      },
+      {
+        "_path": "site-packages/tenacity/before_sleep.py",
+        "path_type": "hardlink",
+        "sha256": "4679592140a66a2692b2e070ac0e9076c6cc6093effe073bada55497ac1e2f5f",
+        "size_in_bytes": 2190,
+        "sha256_in_prefix": "4679592140a66a2692b2e070ac0e9076c6cc6093effe073bada55497ac1e2f5f"
+      },
+      {
+        "_path": "site-packages/tenacity/nap.py",
+        "path_type": "hardlink",
+        "sha256": "3cf785c410dd6d4cbf5de5be03e8e9b2a61ef4bb7709c230afe4eff95629be6c",
+        "size_in_bytes": 1373,
+        "sha256_in_prefix": "3cf785c410dd6d4cbf5de5be03e8e9b2a61ef4bb7709c230afe4eff95629be6c"
+      },
+      {
+        "_path": "site-packages/tenacity/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/tenacity/retry.py",
+        "path_type": "hardlink",
+        "sha256": "04b41b9a78df02c9143a0199ac5437656f680f42a644edde1b7bfad471925e77",
+        "size_in_bytes": 10442,
+        "sha256_in_prefix": "04b41b9a78df02c9143a0199ac5437656f680f42a644edde1b7bfad471925e77"
+      },
+      {
+        "_path": "site-packages/tenacity/stop.py",
+        "path_type": "hardlink",
+        "sha256": "bd4b852e18e886fc271da51760c39fe49ff4174f916f07f3565c280f4f2d2c71",
+        "size_in_bytes": 4235,
+        "sha256_in_prefix": "bd4b852e18e886fc271da51760c39fe49ff4174f916f07f3565c280f4f2d2c71"
+      },
+      {
+        "_path": "site-packages/tenacity/tornadoweb.py",
+        "path_type": "hardlink",
+        "sha256": "84e90c180d40ed1e96b29c7607bef40b9f9e840f823c3e883a4d32c8efdfa91d",
+        "size_in_bytes": 2142,
+        "sha256_in_prefix": "84e90c180d40ed1e96b29c7607bef40b9f9e840f823c3e883a4d32c8efdfa91d"
+      },
+      {
+        "_path": "site-packages/tenacity/wait.py",
+        "path_type": "hardlink",
+        "sha256": "fab8c53ae00dda64008a70c03654f22e059f3d697c3c8a6029513910fa7179fc",
+        "size_in_bytes": 11543,
+        "sha256_in_prefix": "fab8c53ae00dda64008a70c03654f22e059f3d697c3c8a6029513910fa7179fc"
+      },
+      {
+        "_path": "site-packages/tenacity-9.2.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/tenacity-9.2.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "1d30f0b4cd3cf1ad585400f9ea9c424e64c630ea63e57209a1f16fce72e68eb7",
+        "size_in_bytes": 1450,
+        "sha256_in_prefix": "1d30f0b4cd3cf1ad585400f9ea9c424e64c630ea63e57209a1f16fce72e68eb7"
+      },
+      {
+        "_path": "site-packages/tenacity-9.2.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "60b49ae8a6110c8035680c35f8d978bea95a7d425410b052b87743a1237d0f71",
+        "size_in_bytes": 2304,
+        "sha256_in_prefix": "60b49ae8a6110c8035680c35f8d978bea95a7d425410b052b87743a1237d0f71"
+      },
+      {
+        "_path": "site-packages/tenacity-9.2.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/tenacity-9.2.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "5b77e4a649bbfb07fdbc123967eeecd1e5a478cfaca6eefc23c35e6fdf037848",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "5b77e4a649bbfb07fdbc123967eeecd1e5a478cfaca6eefc23c35e6fdf037848"
+      },
+      {
+        "_path": "site-packages/tenacity-9.2.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "58971190bd7ce93f1fcd952211283da22845629b67ba209efc501685becdc5e8",
+        "size_in_bytes": 119,
+        "sha256_in_prefix": "58971190bd7ce93f1fcd952211283da22845629b67ba209efc501685becdc5e8"
+      },
+      {
+        "_path": "site-packages/tenacity-9.2.1.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+        "size_in_bytes": 11357,
+        "sha256_in_prefix": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/tenacity/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 55582
+      },
+      {
+        "_path": "lib/python3.15/site-packages/tenacity/__pycache__/_utils.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7388
+      },
+      {
+        "_path": "lib/python3.15/site-packages/tenacity/__pycache__/_version.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 648
+      },
+      {
+        "_path": "lib/python3.15/site-packages/tenacity/__pycache__/after.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2089
+      },
+      {
+        "_path": "lib/python3.15/site-packages/tenacity/asyncio/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 14005
+      },
+      {
+        "_path": "lib/python3.15/site-packages/tenacity/asyncio/__pycache__/retry.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9486
+      },
+      {
+        "_path": "lib/python3.15/site-packages/tenacity/__pycache__/before.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1880
+      },
+      {
+        "_path": "lib/python3.15/site-packages/tenacity/__pycache__/before_sleep.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3198
+      },
+      {
+        "_path": "lib/python3.15/site-packages/tenacity/__pycache__/nap.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1977
+      },
+      {
+        "_path": "lib/python3.15/site-packages/tenacity/__pycache__/retry.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 22329
+      },
+      {
+        "_path": "lib/python3.15/site-packages/tenacity/__pycache__/stop.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10165
+      },
+      {
+        "_path": "lib/python3.15/site-packages/tenacity/__pycache__/tornadoweb.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3374
+      },
+      {
+        "_path": "lib/python3.15/site-packages/tenacity/__pycache__/wait.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19898
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/tenacity-9.2.1-pyh5ded981_0",
+    "type": 1
+  }
+}

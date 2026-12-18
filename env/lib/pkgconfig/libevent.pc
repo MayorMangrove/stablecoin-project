@@ -1,0 +1,16 @@
+#libevent pkg-config source file
+
+prefix=/Users/aaravkumar/Desktop/finance/stablecoin project/env
+exec_prefix=/Users/aaravkumar/Desktop/finance/stablecoin project/env
+libdir=/Users/aaravkumar/Desktop/finance/stablecoin project/env/lib
+includedir=/Users/aaravkumar/Desktop/finance/stablecoin project/env/include
+
+Name: libevent
+Description: libevent is an asynchronous notification event loop library
+Version: 2.1.13
+Requires:
+Conflicts:
+Libs: -L${libdir} -levent
+Libs.private: 
+Cflags: -I${includedir}
+

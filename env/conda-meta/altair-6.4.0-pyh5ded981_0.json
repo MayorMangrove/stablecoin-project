@@ -1,0 +1,932 @@
+{
+  "name": "altair",
+  "version": "6.4.0",
+  "build": "pyh5ded981_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "altair-6.4.0-pyh5ded981_0.conda",
+  "md5": "e5a3156a22ce5e096b8907b83803d438",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/altair-6.4.0-pyh5ded981_0.conda",
+  "sha256": "454292f2f1d805ce64f27406f489d5504072d2ebd46f2a670933b1aefc5fb2ab",
+  "depends": [
+    "packaging",
+    "python >=3.11",
+    "importlib-metadata",
+    "typing_extensions >=4.12.0",
+    "jinja2",
+    "jsonschema >=3.0",
+    "narwhals >=2.4.0",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "BSD-3-Clause",
+  "package_type": "noarch_python",
+  "timestamp": 1796745388000,
+  "size": 316973,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/altair-6.4.0-pyh5ded981_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/altair-6.4.0-pyh5ded981_0",
+  "files": [
+    "lib/python3.15/site-packages/altair/__init__.py",
+    "lib/python3.15/site-packages/altair/_magics.py",
+    "lib/python3.15/site-packages/altair/datasets/__init__.py",
+    "lib/python3.15/site-packages/altair/datasets/_cache.py",
+    "lib/python3.15/site-packages/altair/datasets/_constraints.py",
+    "lib/python3.15/site-packages/altair/datasets/_data.py",
+    "lib/python3.15/site-packages/altair/datasets/_exceptions.py",
+    "lib/python3.15/site-packages/altair/datasets/_loader.py",
+    "lib/python3.15/site-packages/altair/datasets/_metadata/metadata.csv.gz",
+    "lib/python3.15/site-packages/altair/datasets/_metadata/metadata.parquet",
+    "lib/python3.15/site-packages/altair/datasets/_metadata/schemas.json.gz",
+    "lib/python3.15/site-packages/altair/datasets/_reader.py",
+    "lib/python3.15/site-packages/altair/datasets/_readimpl.py",
+    "lib/python3.15/site-packages/altair/datasets/_typing.py",
+    "lib/python3.15/site-packages/altair/expr/__init__.py",
+    "lib/python3.15/site-packages/altair/expr/consts.py",
+    "lib/python3.15/site-packages/altair/expr/core.py",
+    "lib/python3.15/site-packages/altair/expr/funcs.py",
+    "lib/python3.15/site-packages/altair/jupyter/__init__.py",
+    "lib/python3.15/site-packages/altair/jupyter/js/README.md",
+    "lib/python3.15/site-packages/altair/jupyter/js/index.js",
+    "lib/python3.15/site-packages/altair/jupyter/jupyter_chart.py",
+    "lib/python3.15/site-packages/altair/py.typed",
+    "lib/python3.15/site-packages/altair/theme.py",
+    "lib/python3.15/site-packages/altair/typing/__init__.py",
+    "lib/python3.15/site-packages/altair/utils/__init__.py",
+    "lib/python3.15/site-packages/altair/utils/_dfi_types.py",
+    "lib/python3.15/site-packages/altair/utils/_importers.py",
+    "lib/python3.15/site-packages/altair/utils/_show.py",
+    "lib/python3.15/site-packages/altair/utils/_transformed_data.py",
+    "lib/python3.15/site-packages/altair/utils/_vegafusion_data.py",
+    "lib/python3.15/site-packages/altair/utils/compiler.py",
+    "lib/python3.15/site-packages/altair/utils/core.py",
+    "lib/python3.15/site-packages/altair/utils/data.py",
+    "lib/python3.15/site-packages/altair/utils/deprecation.py",
+    "lib/python3.15/site-packages/altair/utils/display.py",
+    "lib/python3.15/site-packages/altair/utils/execeval.py",
+    "lib/python3.15/site-packages/altair/utils/html.py",
+    "lib/python3.15/site-packages/altair/utils/mimebundle.py",
+    "lib/python3.15/site-packages/altair/utils/plugin_registry.py",
+    "lib/python3.15/site-packages/altair/utils/save.py",
+    "lib/python3.15/site-packages/altair/utils/schemapi.py",
+    "lib/python3.15/site-packages/altair/utils/selection.py",
+    "lib/python3.15/site-packages/altair/utils/server.py",
+    "lib/python3.15/site-packages/altair/vegalite/__init__.py",
+    "lib/python3.15/site-packages/altair/vegalite/api.py",
+    "lib/python3.15/site-packages/altair/vegalite/data.py",
+    "lib/python3.15/site-packages/altair/vegalite/display.py",
+    "lib/python3.15/site-packages/altair/vegalite/schema.py",
+    "lib/python3.15/site-packages/altair/vegalite/v6/__init__.py",
+    "lib/python3.15/site-packages/altair/vegalite/v6/api.py",
+    "lib/python3.15/site-packages/altair/vegalite/v6/compiler.py",
+    "lib/python3.15/site-packages/altair/vegalite/v6/data.py",
+    "lib/python3.15/site-packages/altair/vegalite/v6/display.py",
+    "lib/python3.15/site-packages/altair/vegalite/v6/schema/__init__.py",
+    "lib/python3.15/site-packages/altair/vegalite/v6/schema/_config.py",
+    "lib/python3.15/site-packages/altair/vegalite/v6/schema/_typing.py",
+    "lib/python3.15/site-packages/altair/vegalite/v6/schema/channels.py",
+    "lib/python3.15/site-packages/altair/vegalite/v6/schema/core.py",
+    "lib/python3.15/site-packages/altair/vegalite/v6/schema/mixins.py",
+    "lib/python3.15/site-packages/altair/vegalite/v6/schema/vega-lite-schema.json",
+    "lib/python3.15/site-packages/altair/vegalite/v6/schema/vega-themes.json",
+    "lib/python3.15/site-packages/altair/vegalite/v6/theme.py",
+    "lib/python3.15/site-packages/altair-6.4.0.dist-info/INSTALLER",
+    "lib/python3.15/site-packages/altair-6.4.0.dist-info/METADATA",
+    "lib/python3.15/site-packages/altair-6.4.0.dist-info/RECORD",
+    "lib/python3.15/site-packages/altair-6.4.0.dist-info/REQUESTED",
+    "lib/python3.15/site-packages/altair-6.4.0.dist-info/WHEEL",
+    "lib/python3.15/site-packages/altair-6.4.0.dist-info/direct_url.json",
+    "lib/python3.15/site-packages/altair-6.4.0.dist-info/licenses/LICENSE",
+    "lib/python3.15/site-packages/altair/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/__pycache__/_magics.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/datasets/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/datasets/__pycache__/_cache.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/datasets/__pycache__/_constraints.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/datasets/__pycache__/_data.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/datasets/__pycache__/_exceptions.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/datasets/__pycache__/_loader.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/datasets/__pycache__/_reader.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/datasets/__pycache__/_readimpl.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/datasets/__pycache__/_typing.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/expr/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/expr/__pycache__/consts.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/expr/__pycache__/core.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/expr/__pycache__/funcs.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/jupyter/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/jupyter/__pycache__/jupyter_chart.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/__pycache__/theme.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/typing/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/_dfi_types.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/_importers.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/_show.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/_transformed_data.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/_vegafusion_data.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/compiler.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/core.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/data.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/deprecation.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/display.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/execeval.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/html.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/mimebundle.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/plugin_registry.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/save.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/schemapi.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/selection.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/utils/__pycache__/server.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/__pycache__/api.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/__pycache__/data.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/__pycache__/display.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/__pycache__/schema.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/v6/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/v6/__pycache__/api.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/v6/__pycache__/compiler.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/v6/__pycache__/data.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/v6/__pycache__/display.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/v6/schema/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/v6/schema/__pycache__/_config.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/v6/schema/__pycache__/_typing.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/v6/schema/__pycache__/channels.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/v6/schema/__pycache__/core.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/v6/schema/__pycache__/mixins.cpython-315.pyc",
+    "lib/python3.15/site-packages/altair/vegalite/v6/__pycache__/theme.cpython-315.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/altair/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "44b9d65f061facf5b3183d08f545502d98f87c0725c0021380b485fc382ba493",
+        "size_in_bytes": 17777,
+        "sha256_in_prefix": "44b9d65f061facf5b3183d08f545502d98f87c0725c0021380b485fc382ba493"
+      },
+      {
+        "_path": "site-packages/altair/_magics.py",
+        "path_type": "hardlink",
+        "sha256": "7825d823bd6b24f4d09ec0cf17eaa22704ee033ecbf1b797c31056512d1e0655",
+        "size_in_bytes": 3174,
+        "sha256_in_prefix": "7825d823bd6b24f4d09ec0cf17eaa22704ee033ecbf1b797c31056512d1e0655"
+      },
+      {
+        "_path": "site-packages/altair/datasets/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f2eafca3e064a48e88f236543b6d31aa16899a55d25963183e854c857fcaad34",
+        "size_in_bytes": 4350,
+        "sha256_in_prefix": "f2eafca3e064a48e88f236543b6d31aa16899a55d25963183e854c857fcaad34"
+      },
+      {
+        "_path": "site-packages/altair/datasets/_cache.py",
+        "path_type": "hardlink",
+        "sha256": "748678ca144976ee6cb80c3075b961f833612db867c0cb83502cb233aefb2a01",
+        "size_in_bytes": 14351,
+        "sha256_in_prefix": "748678ca144976ee6cb80c3075b961f833612db867c0cb83502cb233aefb2a01"
+      },
+      {
+        "_path": "site-packages/altair/datasets/_constraints.py",
+        "path_type": "hardlink",
+        "sha256": "3fce640f30b983f42a3a57e99812ff5832a320a15cb23af8d3413531a6764336",
+        "size_in_bytes": 3243,
+        "sha256_in_prefix": "3fce640f30b983f42a3a57e99812ff5832a320a15cb23af8d3413531a6764336"
+      },
+      {
+        "_path": "site-packages/altair/datasets/_data.py",
+        "path_type": "hardlink",
+        "sha256": "a67873010fdff46a57317b2e7acba5e83b44ccc7d272aa4cd148ff0d56339f3a",
+        "size_in_bytes": 10466,
+        "sha256_in_prefix": "a67873010fdff46a57317b2e7acba5e83b44ccc7d272aa4cd148ff0d56339f3a"
+      },
+      {
+        "_path": "site-packages/altair/datasets/_exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "c7b478b9c4d3618df0410e7892163dac6882f10ee89d084ab092f1f8c867b737",
+        "size_in_bytes": 3823,
+        "sha256_in_prefix": "c7b478b9c4d3618df0410e7892163dac6882f10ee89d084ab092f1f8c867b737"
+      },
+      {
+        "_path": "site-packages/altair/datasets/_loader.py",
+        "path_type": "hardlink",
+        "sha256": "1961c6ee05194026841fbe5cbc7776926306bd3bec3a8c29f0074cd52174d82b",
+        "size_in_bytes": 10391,
+        "sha256_in_prefix": "1961c6ee05194026841fbe5cbc7776926306bd3bec3a8c29f0074cd52174d82b"
+      },
+      {
+        "_path": "site-packages/altair/datasets/_metadata/metadata.csv.gz",
+        "path_type": "hardlink",
+        "sha256": "775dd9d824302d61ebb157ca351c232bf84007c11d0864e0b9e7b637794b8566",
+        "size_in_bytes": 3810,
+        "sha256_in_prefix": "775dd9d824302d61ebb157ca351c232bf84007c11d0864e0b9e7b637794b8566"
+      },
+      {
+        "_path": "site-packages/altair/datasets/_metadata/metadata.parquet",
+        "path_type": "hardlink",
+        "sha256": "733603145dcf0ed69fd0cda558f50534850ddaa9652c0afd5bbb3ab0585f2bc5",
+        "size_in_bytes": 9039,
+        "sha256_in_prefix": "733603145dcf0ed69fd0cda558f50534850ddaa9652c0afd5bbb3ab0585f2bc5"
+      },
+      {
+        "_path": "site-packages/altair/datasets/_metadata/schemas.json.gz",
+        "path_type": "hardlink",
+        "sha256": "dade47f2360675f86998296c2cc21dfc7ea1ec055e61d5da21f589bbb8fa1577",
+        "size_in_bytes": 2588,
+        "sha256_in_prefix": "dade47f2360675f86998296c2cc21dfc7ea1ec055e61d5da21f589bbb8fa1577"
+      },
+      {
+        "_path": "site-packages/altair/datasets/_reader.py",
+        "path_type": "hardlink",
+        "sha256": "0ffd8c45bd53e6d8cc563ce53856dbea7802e086c006179196be683e93ed538d",
+        "size_in_bytes": 19230,
+        "sha256_in_prefix": "0ffd8c45bd53e6d8cc563ce53856dbea7802e086c006179196be683e93ed538d"
+      },
+      {
+        "_path": "site-packages/altair/datasets/_readimpl.py",
+        "path_type": "hardlink",
+        "sha256": "0792d1c14767a1f9d25f1aae79d3b286942443260627a002a60d13e2d873eb61",
+        "size_in_bytes": 15909,
+        "sha256_in_prefix": "0792d1c14767a1f9d25f1aae79d3b286942443260627a002a60d13e2d873eb61"
+      },
+      {
+        "_path": "site-packages/altair/datasets/_typing.py",
+        "path_type": "hardlink",
+        "sha256": "cfc1e95218567696616473809e651ecec3f1bc86e7443bbd80a08a0f76cb10d6",
+        "size_in_bytes": 7336,
+        "sha256_in_prefix": "cfc1e95218567696616473809e651ecec3f1bc86e7443bbd80a08a0f76cb10d6"
+      },
+      {
+        "_path": "site-packages/altair/expr/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "7d75e778bc1736c7e6f86bd456212148323ad23d51b031ea2a7650eac6d68c87",
+        "size_in_bytes": 81701,
+        "sha256_in_prefix": "7d75e778bc1736c7e6f86bd456212148323ad23d51b031ea2a7650eac6d68c87"
+      },
+      {
+        "_path": "site-packages/altair/expr/consts.py",
+        "path_type": "hardlink",
+        "sha256": "37bc155758e929e101121e2ec8339b9f80186c04497972ae109232337c090a11",
+        "size_in_bytes": 602,
+        "sha256_in_prefix": "37bc155758e929e101121e2ec8339b9f80186c04497972ae109232337c090a11"
+      },
+      {
+        "_path": "site-packages/altair/expr/core.py",
+        "path_type": "hardlink",
+        "sha256": "a1e32f10e2710fe5fc152c52a08cdc04e91504a62171a24bce98a56c647c273f",
+        "size_in_bytes": 9100,
+        "sha256_in_prefix": "a1e32f10e2710fe5fc152c52a08cdc04e91504a62171a24bce98a56c647c273f"
+      },
+      {
+        "_path": "site-packages/altair/expr/funcs.py",
+        "path_type": "hardlink",
+        "sha256": "05378c0eaf9814f48e29dc7403ecb4559afa6750b2c1261ebfa00f9c1296ebc7",
+        "size_in_bytes": 33826,
+        "sha256_in_prefix": "05378c0eaf9814f48e29dc7403ecb4559afa6750b2c1261ebfa00f9c1296ebc7"
+      },
+      {
+        "_path": "site-packages/altair/jupyter/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "58a2c98bff582ea24d9be4aaefe857ac42974ae412ab88cfe8481902826b1d5e",
+        "size_in_bytes": 1200,
+        "sha256_in_prefix": "58a2c98bff582ea24d9be4aaefe857ac42974ae412ab88cfe8481902826b1d5e"
+      },
+      {
+        "_path": "site-packages/altair/jupyter/js/README.md",
+        "path_type": "hardlink",
+        "sha256": "8b0cebca1014826f870fb2aea6f295d93298e54ef84bb98bc8629ed2b801e03f",
+        "size_in_bytes": 172,
+        "sha256_in_prefix": "8b0cebca1014826f870fb2aea6f295d93298e54ef84bb98bc8629ed2b801e03f"
+      },
+      {
+        "_path": "site-packages/altair/jupyter/js/index.js",
+        "path_type": "hardlink",
+        "sha256": "d4cdddb5b1c0344c79315e9fb03d1dff6f260f287e1b3c242f0319a36fa4c4fb",
+        "size_in_bytes": 8057,
+        "sha256_in_prefix": "d4cdddb5b1c0344c79315e9fb03d1dff6f260f287e1b3c242f0319a36fa4c4fb"
+      },
+      {
+        "_path": "site-packages/altair/jupyter/jupyter_chart.py",
+        "path_type": "hardlink",
+        "sha256": "b62225fa0eba6c7e6fe611621bb5be5b0a11fc24954bdef43fc3d6c2eeff8f60",
+        "size_in_bytes": 15231,
+        "sha256_in_prefix": "b62225fa0eba6c7e6fe611621bb5be5b0a11fc24954bdef43fc3d6c2eeff8f60"
+      },
+      {
+        "_path": "site-packages/altair/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/altair/theme.py",
+        "path_type": "hardlink",
+        "sha256": "d3e121564a8f3f513b12d190a3e4adba6bfbf1e064f15dcd79d9c599865fc780",
+        "size_in_bytes": 7923,
+        "sha256_in_prefix": "d3e121564a8f3f513b12d190a3e4adba6bfbf1e064f15dcd79d9c599865fc780"
+      },
+      {
+        "_path": "site-packages/altair/typing/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "db135b3768e599ccad26bff5be04aff9a999c4da59f6c4c48b8f177e0978dbde",
+        "size_in_bytes": 1956,
+        "sha256_in_prefix": "db135b3768e599ccad26bff5be04aff9a999c4da59f6c4c48b8f177e0978dbde"
+      },
+      {
+        "_path": "site-packages/altair/utils/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "48ff32b48c887c5a1a4ffe29b51121619d80861920edbeba6b3fa574aabeda7a",
+        "size_in_bytes": 1054,
+        "sha256_in_prefix": "48ff32b48c887c5a1a4ffe29b51121619d80861920edbeba6b3fa574aabeda7a"
+      },
+      {
+        "_path": "site-packages/altair/utils/_dfi_types.py",
+        "path_type": "hardlink",
+        "sha256": "68acc0ad5e076945d4be29c3afc978dbc109ff658a182b144343b58ffd76a062",
+        "size_in_bytes": 6512,
+        "sha256_in_prefix": "68acc0ad5e076945d4be29c3afc978dbc109ff658a182b144343b58ffd76a062"
+      },
+      {
+        "_path": "site-packages/altair/utils/_importers.py",
+        "path_type": "hardlink",
+        "sha256": "c98ede825644bfb034e75447dbb5130d90062a8980d2673b708a189a32f4d413",
+        "size_in_bytes": 3442,
+        "sha256_in_prefix": "c98ede825644bfb034e75447dbb5130d90062a8980d2673b708a189a32f4d413"
+      },
+      {
+        "_path": "site-packages/altair/utils/_show.py",
+        "path_type": "hardlink",
+        "sha256": "fb18480693234ee3633ac2fbaf0f209593f4df1d6cb2ecfeb3d1d2dd8248deb4",
+        "size_in_bytes": 2310,
+        "sha256_in_prefix": "fb18480693234ee3633ac2fbaf0f209593f4df1d6cb2ecfeb3d1d2dd8248deb4"
+      },
+      {
+        "_path": "site-packages/altair/utils/_transformed_data.py",
+        "path_type": "hardlink",
+        "sha256": "d094ea90fd98409450dc23f7515535e08ef99cf4c82a64009a42d2e68e08c922",
+        "size_in_bytes": 19063,
+        "sha256_in_prefix": "d094ea90fd98409450dc23f7515535e08ef99cf4c82a64009a42d2e68e08c922"
+      },
+      {
+        "_path": "site-packages/altair/utils/_vegafusion_data.py",
+        "path_type": "hardlink",
+        "sha256": "49ecbf31ca797880f8bd23b99fd283daacbe0200abd3b2bb17708231564a1fe4",
+        "size_in_bytes": 9647,
+        "sha256_in_prefix": "49ecbf31ca797880f8bd23b99fd283daacbe0200abd3b2bb17708231564a1fe4"
+      },
+      {
+        "_path": "site-packages/altair/utils/compiler.py",
+        "path_type": "hardlink",
+        "sha256": "40ae563472797e4a293f3c9c27ecd2ae992ac4d36e9597dabdad93e71e9444f7",
+        "size_in_bytes": 465,
+        "sha256_in_prefix": "40ae563472797e4a293f3c9c27ecd2ae992ac4d36e9597dabdad93e71e9444f7"
+      },
+      {
+        "_path": "site-packages/altair/utils/core.py",
+        "path_type": "hardlink",
+        "sha256": "d9a00ff873a18cf76f6aeadb8c11eea52227b2ce0c2e5dfe58568d68c4fb1e7d",
+        "size_in_bytes": 33403,
+        "sha256_in_prefix": "d9a00ff873a18cf76f6aeadb8c11eea52227b2ce0c2e5dfe58568d68c4fb1e7d"
+      },
+      {
+        "_path": "site-packages/altair/utils/data.py",
+        "path_type": "hardlink",
+        "sha256": "1101c1888f15b5eb77e1144476dedcfbec4cfe072ca8d7b945bd49f3a3910289",
+        "size_in_bytes": 14635,
+        "sha256_in_prefix": "1101c1888f15b5eb77e1144476dedcfbec4cfe072ca8d7b945bd49f3a3910289"
+      },
+      {
+        "_path": "site-packages/altair/utils/deprecation.py",
+        "path_type": "hardlink",
+        "sha256": "d5c6627b69bea87a50f7340bef70789c00eff024c3b9a665d1e465a01a96e58c",
+        "size_in_bytes": 5518,
+        "sha256_in_prefix": "d5c6627b69bea87a50f7340bef70789c00eff024c3b9a665d1e465a01a96e58c"
+      },
+      {
+        "_path": "site-packages/altair/utils/display.py",
+        "path_type": "hardlink",
+        "sha256": "2aa3f17ca2a45e2db480acb0bb743928a4c279fbbd183f933f84e7bb2cd6a864",
+        "size_in_bytes": 8567,
+        "sha256_in_prefix": "2aa3f17ca2a45e2db480acb0bb743928a4c279fbbd183f933f84e7bb2cd6a864"
+      },
+      {
+        "_path": "site-packages/altair/utils/execeval.py",
+        "path_type": "hardlink",
+        "sha256": "11f43247a869e53629621a79f6009199911ce5e781274bd9201d5c879ca5593d",
+        "size_in_bytes": 2553,
+        "sha256_in_prefix": "11f43247a869e53629621a79f6009199911ce5e781274bd9201d5c879ca5593d"
+      },
+      {
+        "_path": "site-packages/altair/utils/html.py",
+        "path_type": "hardlink",
+        "sha256": "5fa0d49b52aea2556fb0e70d63881000ce776fb53412e2e473d8dd8ded2f5bd9",
+        "size_in_bytes": 14952,
+        "sha256_in_prefix": "5fa0d49b52aea2556fb0e70d63881000ce776fb53412e2e473d8dd8ded2f5bd9"
+      },
+      {
+        "_path": "site-packages/altair/utils/mimebundle.py",
+        "path_type": "hardlink",
+        "sha256": "071c7ca6633bdf3217ca52fae5571ee3e60d5c5fe26856fc4bddefc20b5ad7ef",
+        "size_in_bytes": 12871,
+        "sha256_in_prefix": "071c7ca6633bdf3217ca52fae5571ee3e60d5c5fe26856fc4bddefc20b5ad7ef"
+      },
+      {
+        "_path": "site-packages/altair/utils/plugin_registry.py",
+        "path_type": "hardlink",
+        "sha256": "cf5b86f87ab0be1e3b6e6d2a191a8040a92508cb8e097fe9e4f0cc8ada8012bf",
+        "size_in_bytes": 9741,
+        "sha256_in_prefix": "cf5b86f87ab0be1e3b6e6d2a191a8040a92508cb8e097fe9e4f0cc8ada8012bf"
+      },
+      {
+        "_path": "site-packages/altair/utils/save.py",
+        "path_type": "hardlink",
+        "sha256": "fb0bbab9263c556ce79acd8a6f85ada1a863e06b4c8c45d0f2c46182a484d764",
+        "size_in_bytes": 10365,
+        "sha256_in_prefix": "fb0bbab9263c556ce79acd8a6f85ada1a863e06b4c8c45d0f2c46182a484d764"
+      },
+      {
+        "_path": "site-packages/altair/utils/schemapi.py",
+        "path_type": "hardlink",
+        "sha256": "e1a8bf2a3de87294a566cfd5b426e1aa1db202c31ff50986f3cf0a7bf4079f6d",
+        "size_in_bytes": 67562,
+        "sha256_in_prefix": "e1a8bf2a3de87294a566cfd5b426e1aa1db202c31ff50986f3cf0a7bf4079f6d"
+      },
+      {
+        "_path": "site-packages/altair/utils/selection.py",
+        "path_type": "hardlink",
+        "sha256": "ddf72a4da5ccad270491fe823902633c2e449b7c39bf589ec343607dbddc68af",
+        "size_in_bytes": 3928,
+        "sha256_in_prefix": "ddf72a4da5ccad270491fe823902633c2e449b7c39bf589ec343607dbddc68af"
+      },
+      {
+        "_path": "site-packages/altair/utils/server.py",
+        "path_type": "hardlink",
+        "sha256": "ef817ca1bdfb139d9ed957896ddc2a5f8d31527081ff0e500b6209252ab0ec61",
+        "size_in_bytes": 4100,
+        "sha256_in_prefix": "ef817ca1bdfb139d9ed957896ddc2a5f8d31527081ff0e500b6209252ab0ec61"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c2b4d174ab1eafd4c49f19718a9be9091da9ae73dfe2f825f71648a5592131a5",
+        "size_in_bytes": 37,
+        "sha256_in_prefix": "c2b4d174ab1eafd4c49f19718a9be9091da9ae73dfe2f825f71648a5592131a5"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/api.py",
+        "path_type": "hardlink",
+        "sha256": "bb49eade5da319366e83980054b8548b227e609315f2566494360e2d3c662ef4",
+        "size_in_bytes": 35,
+        "sha256_in_prefix": "bb49eade5da319366e83980054b8548b227e609315f2566494360e2d3c662ef4"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/data.py",
+        "path_type": "hardlink",
+        "sha256": "7f651299dc01ae53e5c99c67d40d640e0c53149644164ddf555bb6435134845f",
+        "size_in_bytes": 1783,
+        "sha256_in_prefix": "7f651299dc01ae53e5c99c67d40d640e0c53149644164ddf555bb6435134845f"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/display.py",
+        "path_type": "hardlink",
+        "sha256": "50b4f567abce3652421c08fcbaa2d56fd2c29cfa43e3c277e18f3e69579a64d5",
+        "size_in_bytes": 342,
+        "sha256_in_prefix": "50b4f567abce3652421c08fcbaa2d56fd2c29cfa43e3c277e18f3e69579a64d5"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/schema.py",
+        "path_type": "hardlink",
+        "sha256": "2b6ff7d07f8c7948cee1b81fd9f2157b57f911affb0997c3614810d58dff981a",
+        "size_in_bytes": 75,
+        "sha256_in_prefix": "2b6ff7d07f8c7948cee1b81fd9f2157b57f911affb0997c3614810d58dff981a"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/v6/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "27ed723c2808367c41be064fde74594f723b966a1540c6527ec83552d440be28",
+        "size_in_bytes": 16123,
+        "sha256_in_prefix": "27ed723c2808367c41be064fde74594f723b966a1540c6527ec83552d440be28"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/v6/api.py",
+        "path_type": "hardlink",
+        "sha256": "68ea032f07ff035094ad737a621cf606adcd00121553b78fdf93aa1c822962f6",
+        "size_in_bytes": 208433,
+        "sha256_in_prefix": "68ea032f07ff035094ad737a621cf606adcd00121553b78fdf93aa1c822962f6"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/v6/compiler.py",
+        "path_type": "hardlink",
+        "sha256": "a78b8918506a602894e3a1ac9649b6b358ed172561960cca7d3487af1e44b263",
+        "size_in_bytes": 816,
+        "sha256_in_prefix": "a78b8918506a602894e3a1ac9649b6b358ed172561960cca7d3487af1e44b263"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/v6/data.py",
+        "path_type": "hardlink",
+        "sha256": "4f4cf471bfce5955a7c5060672873663d29fd6964fa1c537c4d37a9a3a0802ea",
+        "size_in_bytes": 1165,
+        "sha256_in_prefix": "4f4cf471bfce5955a7c5060672873663d29fd6964fa1c537c4d37a9a3a0802ea"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/v6/display.py",
+        "path_type": "hardlink",
+        "sha256": "6bd811610fffcdb9d1e4d7f255d7e1e707446cd37c504e1705a93cf01e51d66b",
+        "size_in_bytes": 5775,
+        "sha256_in_prefix": "6bd811610fffcdb9d1e4d7f255d7e1e707446cd37c504e1705a93cf01e51d66b"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/v6/schema/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "ccb2add414d9051278a146cbb64fa2fe2bbdbf8aab98c65b185c35796957a238",
+        "size_in_bytes": 14606,
+        "sha256_in_prefix": "ccb2add414d9051278a146cbb64fa2fe2bbdbf8aab98c65b185c35796957a238"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/v6/schema/_config.py",
+        "path_type": "hardlink",
+        "sha256": "4218a30e31570030d73bc99716b08998538e7a9356eb4c127dce5e30ad2f2f1b",
+        "size_in_bytes": 310731,
+        "sha256_in_prefix": "4218a30e31570030d73bc99716b08998538e7a9356eb4c127dce5e30ad2f2f1b"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/v6/schema/_typing.py",
+        "path_type": "hardlink",
+        "sha256": "7eafc2aba7fc0f90dce523b8774b503ca144136bdbe65f01d1f2efdeea9438d1",
+        "size_in_bytes": 23443,
+        "sha256_in_prefix": "7eafc2aba7fc0f90dce523b8774b503ca144136bdbe65f01d1f2efdeea9438d1"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/v6/schema/channels.py",
+        "path_type": "hardlink",
+        "sha256": "c73bcd6604b68dc32e595d620fe97995abf6c6bbc2495fd6e5cbcfaa595eba18",
+        "size_in_bytes": 1203625,
+        "sha256_in_prefix": "c73bcd6604b68dc32e595d620fe97995abf6c6bbc2495fd6e5cbcfaa595eba18"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/v6/schema/core.py",
+        "path_type": "hardlink",
+        "sha256": "beae69d832c1c8f74e247a6775d919a48cda69dc9d70fa0cf739a50950da6a3d",
+        "size_in_bytes": 1600639,
+        "sha256_in_prefix": "beae69d832c1c8f74e247a6775d919a48cda69dc9d70fa0cf739a50950da6a3d"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/v6/schema/mixins.py",
+        "path_type": "hardlink",
+        "sha256": "165c3fce692840f3583729bdb6c6f18e44ba28bab69147f5782b62384b6fa678",
+        "size_in_bytes": 84796,
+        "sha256_in_prefix": "165c3fce692840f3583729bdb6c6f18e44ba28bab69147f5782b62384b6fa678"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/v6/schema/vega-lite-schema.json",
+        "path_type": "hardlink",
+        "sha256": "4f11cd379b7cac0ddee17eefea84c028bd41619ace28778acf843c009e43abd2",
+        "size_in_bytes": 1879222,
+        "sha256_in_prefix": "4f11cd379b7cac0ddee17eefea84c028bd41619ace28778acf843c009e43abd2"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/v6/schema/vega-themes.json",
+        "path_type": "hardlink",
+        "sha256": "4b0538e6bc5824e07aea71bc2187bd82cd3141c2fcde998d9b9112f46ec4000f",
+        "size_in_bytes": 25729,
+        "sha256_in_prefix": "4b0538e6bc5824e07aea71bc2187bd82cd3141c2fcde998d9b9112f46ec4000f"
+      },
+      {
+        "_path": "site-packages/altair/vegalite/v6/theme.py",
+        "path_type": "hardlink",
+        "sha256": "f262e3c12915dd0102683c8e30c6e25875605304f27d56163c7a10690125fbaf",
+        "size_in_bytes": 3675,
+        "sha256_in_prefix": "f262e3c12915dd0102683c8e30c6e25875605304f27d56163c7a10690125fbaf"
+      },
+      {
+        "_path": "site-packages/altair-6.4.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/altair-6.4.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "09e9fcf8c9d9c635084eb5de60770c9696c29fd24ff054006c5c0860211eafd1",
+        "size_in_bytes": 9682,
+        "sha256_in_prefix": "09e9fcf8c9d9c635084eb5de60770c9696c29fd24ff054006c5c0860211eafd1"
+      },
+      {
+        "_path": "site-packages/altair-6.4.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "8f7e28cdf2597c282ab2bf0a5d13bd950e19114fe84a196383482efd0d01aff6",
+        "size_in_bytes": 8982,
+        "sha256_in_prefix": "8f7e28cdf2597c282ab2bf0a5d13bd950e19114fe84a196383482efd0d01aff6"
+      },
+      {
+        "_path": "site-packages/altair-6.4.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/altair-6.4.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c"
+      },
+      {
+        "_path": "site-packages/altair-6.4.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "d7934f17019d1edeba75bf82ca96adb5221a109d81c9f4e482261c70cd1ceb3e",
+        "size_in_bytes": 126,
+        "sha256_in_prefix": "d7934f17019d1edeba75bf82ca96adb5221a109d81c9f4e482261c70cd1ceb3e"
+      },
+      {
+        "_path": "site-packages/altair-6.4.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "648332da6631555f71f18305b96e9a2c409e73d73613b6c96587cdc0a449e054",
+        "size_in_bytes": 1497,
+        "sha256_in_prefix": "648332da6631555f71f18305b96e9a2c409e73d73613b6c96587cdc0a449e054"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 25884
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/__pycache__/_magics.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4657
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/datasets/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4372
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/datasets/__pycache__/_cache.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 29336
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/datasets/__pycache__/_constraints.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9005
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/datasets/__pycache__/_data.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15770
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/datasets/__pycache__/_exceptions.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7479
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/datasets/__pycache__/_loader.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 13495
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/datasets/__pycache__/_reader.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 33874
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/datasets/__pycache__/_readimpl.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 33723
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/datasets/__pycache__/_typing.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6919
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/expr/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 109043
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/expr/__pycache__/consts.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 791
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/expr/__pycache__/core.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 18945
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/expr/__pycache__/funcs.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 36370
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/jupyter/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2195
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/jupyter/__pycache__/jupyter_chart.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19007
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/__pycache__/theme.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10218
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/typing/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2366
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 979
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/_dfi_types.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7442
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/_importers.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4420
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/_show.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3723
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/_transformed_data.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19780
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/_vegafusion_data.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12026
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/compiler.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 725
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/core.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 43674
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/data.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 22507
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/deprecation.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7356
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/display.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11080
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/execeval.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5015
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/html.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 15218
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/mimebundle.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12652
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/plugin_registry.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 16194
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/save.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 11181
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/schemapi.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 93727
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/selection.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5311
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/utils/__pycache__/server.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7149
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 180
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/__pycache__/api.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 179
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/__pycache__/data.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3424
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/__pycache__/display.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 388
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/__pycache__/schema.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 223
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/v6/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 23796
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/v6/__pycache__/api.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 252529
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/v6/__pycache__/compiler.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1568
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/v6/__pycache__/data.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1283
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/v6/__pycache__/display.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7226
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/v6/schema/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 21424
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/v6/schema/__pycache__/_config.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 295338
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/v6/schema/__pycache__/_typing.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 19700
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/v6/schema/__pycache__/channels.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1203706
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/v6/schema/__pycache__/core.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1566111
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/v6/schema/__pycache__/mixins.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 109853
+      },
+      {
+        "_path": "lib/python3.15/site-packages/altair/vegalite/v6/__pycache__/theme.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6243
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/altair-6.4.0-pyh5ded981_0",
+    "type": 1
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "name": "libre2-11",
+  "version": "2026.12.08",
+  "build": "hcb27652_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libre2-11-2026.12.08-hcb27652_0.conda",
+  "md5": "21d9d366e69fb9e55cf35fb2496d5561",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libre2-11-2026.12.08-hcb27652_0.conda",
+  "sha256": "49483fc1118c9388e0890fd3e5a3aeba1de3d17b8b707b019eddaa99018794bb",
+  "depends": [
+    "__osx >=12.0",
+    "libabseil * cxx17*",
+    "libabseil >=20260817.0,<20260818.0a0",
+    "libcxx >=22"
+  ],
+  "constrains": [
+    "re2 2026.12.08.*"
+  ],
+  "license": "BSD-3-Clause",
+  "timestamp": 1796769983000,
+  "size": 165876,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/libre2-11-2026.12.08-hcb27652_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/libre2-11-2026.12.08-hcb27652_0",
+  "files": [
+    "lib/libre2.11.0.0.dylib",
+    "lib/libre2.11.dylib"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/libre2.11.0.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "639f4d9c2e721d696ff0dfa800b1c5c32c9b6b7b400c381f0add96087758c4f1",
+        "size_in_bytes": 483136,
+        "sha256_in_prefix": "639f4d9c2e721d696ff0dfa800b1c5c32c9b6b7b400c381f0add96087758c4f1"
+      },
+      {
+        "_path": "lib/libre2.11.dylib",
+        "path_type": "hardlink",
+        "sha256": "f4b117c754110a501cfe92df6ce86cd2a3449a036f4955c12687110e81a9b632",
+        "size_in_bytes": 483120,
+        "sha256_in_prefix": "f4b117c754110a501cfe92df6ce86cd2a3449a036f4955c12687110e81a9b632"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/libre2-11-2026.12.08-hcb27652_0",
+    "type": 1
+  }
+}

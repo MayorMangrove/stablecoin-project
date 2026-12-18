@@ -1,0 +1,661 @@
+{
+  "name": "pydeck",
+  "version": "0.9.4",
+  "build": "pyhd8ed1ab_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "pydeck-0.9.4-pyhd8ed1ab_0.conda",
+  "md5": "509b4cdffeac0609323962d75f79115a",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/pydeck-0.9.4-pyhd8ed1ab_0.conda",
+  "sha256": "90e380c8db6828137f023fbfab600e22da9b5b1228c00a68d36983b2b621e8a6",
+  "depends": [
+    "jinja2 >=2.10.1",
+    "numpy >=1.16.4",
+    "python >=3.11"
+  ],
+  "constrains": [
+    "ipykernel >=5.1.2",
+    "ipywidgets >=7,<8",
+    "traitlets >=4.3.2"
+  ],
+  "noarch": "python",
+  "license": "Apache-2.0",
+  "package_type": "noarch_python",
+  "timestamp": 1796970954000,
+  "size": 9597338,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/pydeck-0.9.4-pyhd8ed1ab_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/pydeck-0.9.4-pyhd8ed1ab_0",
+  "files": [
+    "etc/jupyter/nbconfig/notebook.d/pydeck.json",
+    "share/jupyter/nbextensions/pydeck/extensionRequires.js",
+    "share/jupyter/nbextensions/pydeck/index.js",
+    "share/jupyter/nbextensions/pydeck/index.js.map",
+    "lib/python3.15/site-packages/pydeck-0.9.4.dist-info/INSTALLER",
+    "lib/python3.15/site-packages/pydeck-0.9.4.dist-info/METADATA",
+    "lib/python3.15/site-packages/pydeck-0.9.4.dist-info/RECORD",
+    "lib/python3.15/site-packages/pydeck-0.9.4.dist-info/REQUESTED",
+    "lib/python3.15/site-packages/pydeck-0.9.4.dist-info/WHEEL",
+    "lib/python3.15/site-packages/pydeck-0.9.4.dist-info/direct_url.json",
+    "lib/python3.15/site-packages/pydeck-0.9.4.dist-info/licenses/LICENSE.txt",
+    "lib/python3.15/site-packages/pydeck-0.9.4.dist-info/top_level.txt",
+    "lib/python3.15/site-packages/pydeck/__init__.py",
+    "lib/python3.15/site-packages/pydeck/_version.py",
+    "lib/python3.15/site-packages/pydeck/bindings/__init__.py",
+    "lib/python3.15/site-packages/pydeck/bindings/base_map_provider.py",
+    "lib/python3.15/site-packages/pydeck/bindings/deck.py",
+    "lib/python3.15/site-packages/pydeck/bindings/effect.py",
+    "lib/python3.15/site-packages/pydeck/bindings/extension.py",
+    "lib/python3.15/site-packages/pydeck/bindings/json_tools.py",
+    "lib/python3.15/site-packages/pydeck/bindings/layer.py",
+    "lib/python3.15/site-packages/pydeck/bindings/map_styles.py",
+    "lib/python3.15/site-packages/pydeck/bindings/view.py",
+    "lib/python3.15/site-packages/pydeck/bindings/view_state.py",
+    "lib/python3.15/site-packages/pydeck/bindings/widget.py",
+    "lib/python3.15/site-packages/pydeck/data_utils/__init__.py",
+    "lib/python3.15/site-packages/pydeck/data_utils/binary_transfer.py",
+    "lib/python3.15/site-packages/pydeck/data_utils/color_scales.py",
+    "lib/python3.15/site-packages/pydeck/data_utils/type_checking.py",
+    "lib/python3.15/site-packages/pydeck/data_utils/viewport_helpers.py",
+    "lib/python3.15/site-packages/pydeck/exceptions/__init__.py",
+    "lib/python3.15/site-packages/pydeck/exceptions/exceptions.py",
+    "lib/python3.15/site-packages/pydeck/frontend_semver.py",
+    "lib/python3.15/site-packages/pydeck/io/__init__.py",
+    "lib/python3.15/site-packages/pydeck/io/html.py",
+    "lib/python3.15/site-packages/pydeck/io/templates/index.j2",
+    "lib/python3.15/site-packages/pydeck/io/templates/style.j2",
+    "lib/python3.15/site-packages/pydeck/nbextension/__init__.py",
+    "lib/python3.15/site-packages/pydeck/nbextension/static/.gitkeep",
+    "lib/python3.15/site-packages/pydeck/nbextension/static/extensionRequires.js",
+    "lib/python3.15/site-packages/pydeck/nbextension/static/index.js",
+    "lib/python3.15/site-packages/pydeck/nbextension/static/index.js.map",
+    "lib/python3.15/site-packages/pydeck/settings.py",
+    "lib/python3.15/site-packages/pydeck/types/__init__.py",
+    "lib/python3.15/site-packages/pydeck/types/base.py",
+    "lib/python3.15/site-packages/pydeck/types/function.py",
+    "lib/python3.15/site-packages/pydeck/types/image.py",
+    "lib/python3.15/site-packages/pydeck/types/string.py",
+    "lib/python3.15/site-packages/pydeck/widget/__init__.py",
+    "lib/python3.15/site-packages/pydeck/widget/_frontend.py",
+    "lib/python3.15/site-packages/pydeck/widget/debounce.py",
+    "lib/python3.15/site-packages/pydeck/widget/widget.py",
+    "lib/python3.15/site-packages/pydeck/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/__pycache__/_version.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/bindings/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/bindings/__pycache__/base_map_provider.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/bindings/__pycache__/deck.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/bindings/__pycache__/effect.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/bindings/__pycache__/extension.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/bindings/__pycache__/json_tools.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/bindings/__pycache__/layer.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/bindings/__pycache__/map_styles.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/bindings/__pycache__/view.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/bindings/__pycache__/view_state.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/bindings/__pycache__/widget.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/data_utils/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/data_utils/__pycache__/binary_transfer.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/data_utils/__pycache__/color_scales.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/data_utils/__pycache__/type_checking.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/data_utils/__pycache__/viewport_helpers.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/exceptions/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/exceptions/__pycache__/exceptions.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/__pycache__/frontend_semver.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/io/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/io/__pycache__/html.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/nbextension/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/__pycache__/settings.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/types/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/types/__pycache__/base.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/types/__pycache__/function.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/types/__pycache__/image.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/types/__pycache__/string.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/widget/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/widget/__pycache__/_frontend.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/widget/__pycache__/debounce.cpython-315.pyc",
+    "lib/python3.15/site-packages/pydeck/widget/__pycache__/widget.cpython-315.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "etc/jupyter/nbconfig/notebook.d/pydeck.json",
+        "path_type": "hardlink",
+        "sha256": "78d6d6a460d37ab56ea3be14f55d6ab84d9f405604eac7a14675d520cd3760ac",
+        "size_in_bytes": 76,
+        "sha256_in_prefix": "78d6d6a460d37ab56ea3be14f55d6ab84d9f405604eac7a14675d520cd3760ac"
+      },
+      {
+        "_path": "share/jupyter/nbextensions/pydeck/extensionRequires.js",
+        "path_type": "hardlink",
+        "sha256": "f4aa244bd6575b6a98eff4ddfdecadfb5942b5286344050256469c194a2c1027",
+        "size_in_bytes": 304,
+        "sha256_in_prefix": "f4aa244bd6575b6a98eff4ddfdecadfb5942b5286344050256469c194a2c1027"
+      },
+      {
+        "_path": "share/jupyter/nbextensions/pydeck/index.js",
+        "path_type": "hardlink",
+        "sha256": "91c50456349bd7c168bfa63e9eb3146b5c3e2efde6dedbc45539e77e259f538f",
+        "size_in_bytes": 5123746,
+        "sha256_in_prefix": "91c50456349bd7c168bfa63e9eb3146b5c3e2efde6dedbc45539e77e259f538f"
+      },
+      {
+        "_path": "share/jupyter/nbextensions/pydeck/index.js.map",
+        "path_type": "hardlink",
+        "sha256": "468260a93c025a0055b72b6c57b855ff420861072fef53e49c8f4f08b47a065d",
+        "size_in_bytes": 22107825,
+        "sha256_in_prefix": "468260a93c025a0055b72b6c57b855ff420861072fef53e49c8f4f08b47a065d"
+      },
+      {
+        "_path": "site-packages/pydeck-0.9.4.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "site-packages/pydeck-0.9.4.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "e26282b5379ab2e05ba47696f6916230a061f39737805de08e2ff358f9401046",
+        "size_in_bytes": 4218,
+        "sha256_in_prefix": "e26282b5379ab2e05ba47696f6916230a061f39737805de08e2ff358f9401046"
+      },
+      {
+        "_path": "site-packages/pydeck-0.9.4.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "087fd9e9e33ad8021bf40d767df662cc99a5d4f1a7a32422046578e41af81081",
+        "size_in_bytes": 6384,
+        "sha256_in_prefix": "087fd9e9e33ad8021bf40d767df662cc99a5d4f1a7a32422046578e41af81081"
+      },
+      {
+        "_path": "site-packages/pydeck-0.9.4.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/pydeck-0.9.4.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "52f960d9a36510a76296cc85489b75417e667b47846c28d0cd1de765e164bf2e",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "52f960d9a36510a76296cc85489b75417e667b47846c28d0cd1de765e164bf2e"
+      },
+      {
+        "_path": "site-packages/pydeck-0.9.4.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "b6ff930b239be4419d6df25fc8bb8042647df2056815c1624388b713145ef600",
+        "size_in_bytes": 102,
+        "sha256_in_prefix": "b6ff930b239be4419d6df25fc8bb8042647df2056815c1624388b713145ef600"
+      },
+      {
+        "_path": "site-packages/pydeck-0.9.4.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "fa22bc5599b857a628e0757d4a95024f4c392aa2a4321053d61f34ce505d6d90",
+        "size_in_bytes": 621,
+        "sha256_in_prefix": "fa22bc5599b857a628e0757d4a95024f4c392aa2a4321053d61f34ce505d6d90"
+      },
+      {
+        "_path": "site-packages/pydeck-0.9.4.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "94b3831000cf5955dd379b78ea394776c5bbab6e21060487a09220b04e607a48",
+        "size_in_bytes": 7,
+        "sha256_in_prefix": "94b3831000cf5955dd379b78ea394776c5bbab6e21060487a09220b04e607a48"
+      },
+      {
+        "_path": "site-packages/pydeck/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "fedfacca890226b40c637c76bc87a46c8587cb40321781f6d3bf180ceba2f034",
+        "size_in_bytes": 242,
+        "sha256_in_prefix": "fedfacca890226b40c637c76bc87a46c8587cb40321781f6d3bf180ceba2f034"
+      },
+      {
+        "_path": "site-packages/pydeck/_version.py",
+        "path_type": "hardlink",
+        "sha256": "7b9e80bc77c90ad1b6670c0836ab3120d55b7a159d2b13188080db8ddecff882",
+        "size_in_bytes": 22,
+        "sha256_in_prefix": "7b9e80bc77c90ad1b6670c0836ab3120d55b7a159d2b13188080db8ddecff882"
+      },
+      {
+        "_path": "site-packages/pydeck/bindings/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "244916531ca5aa7669015aa987b49550748c449ff5c02a48c74304edaad1c025",
+        "size_in_bytes": 282,
+        "sha256_in_prefix": "244916531ca5aa7669015aa987b49550748c449ff5c02a48c74304edaad1c025"
+      },
+      {
+        "_path": "site-packages/pydeck/bindings/base_map_provider.py",
+        "path_type": "hardlink",
+        "sha256": "7e5f1eb5261b331ae735cc167be93e7c7bf2f7d480012534085671695cd38738",
+        "size_in_bytes": 201,
+        "sha256_in_prefix": "7e5f1eb5261b331ae735cc167be93e7c7bf2f7d480012534085671695cd38738"
+      },
+      {
+        "_path": "site-packages/pydeck/bindings/deck.py",
+        "path_type": "hardlink",
+        "sha256": "51597c40ae31bc2c62f27871087e2e4b413f6f98052b93d62e2e49c051025516",
+        "size_in_bytes": 12745,
+        "sha256_in_prefix": "51597c40ae31bc2c62f27871087e2e4b413f6f98052b93d62e2e49c051025516"
+      },
+      {
+        "_path": "site-packages/pydeck/bindings/effect.py",
+        "path_type": "hardlink",
+        "sha256": "ebab5e6e9ebbc6fc07a8ed3d9b663c2e982ab30ba51a96f4df94e0d566d84624",
+        "size_in_bytes": 681,
+        "sha256_in_prefix": "ebab5e6e9ebbc6fc07a8ed3d9b663c2e982ab30ba51a96f4df94e0d566d84624"
+      },
+      {
+        "_path": "site-packages/pydeck/bindings/extension.py",
+        "path_type": "hardlink",
+        "sha256": "6a77aa2aa7077a0ae660de712c9d40931263c8c6aa1fe75caa0d669ea2801aff",
+        "size_in_bytes": 1950,
+        "sha256_in_prefix": "6a77aa2aa7077a0ae660de712c9d40931263c8c6aa1fe75caa0d669ea2801aff"
+      },
+      {
+        "_path": "site-packages/pydeck/bindings/json_tools.py",
+        "path_type": "hardlink",
+        "sha256": "664591a90149f8909085836538e8c6165608b28a25934c226f9b2ac6c62de8ba",
+        "size_in_bytes": 3100,
+        "sha256_in_prefix": "664591a90149f8909085836538e8c6165608b28a25934c226f9b2ac6c62de8ba"
+      },
+      {
+        "_path": "site-packages/pydeck/bindings/layer.py",
+        "path_type": "hardlink",
+        "sha256": "a9e2b1de6f3e0d7c9377b221bc7ebfc4df7bb50781ac8294e7f3b92ecddeb7fc",
+        "size_in_bytes": 8610,
+        "sha256_in_prefix": "a9e2b1de6f3e0d7c9377b221bc7ebfc4df7bb50781ac8294e7f3b92ecddeb7fc"
+      },
+      {
+        "_path": "site-packages/pydeck/bindings/map_styles.py",
+        "path_type": "hardlink",
+        "sha256": "50965bd822a60682f84f83c15848f15cdc611d7131f3586ff6cd9cbe3c5fb7e9",
+        "size_in_bytes": 2633,
+        "sha256_in_prefix": "50965bd822a60682f84f83c15848f15cdc611d7131f3586ff6cd9cbe3c5fb7e9"
+      },
+      {
+        "_path": "site-packages/pydeck/bindings/view.py",
+        "path_type": "hardlink",
+        "sha256": "d37ac36b444a5a7994247442ecfcec4affda0b8f388e3cc6b59388ca386d4cb3",
+        "size_in_bytes": 1573,
+        "sha256_in_prefix": "d37ac36b444a5a7994247442ecfcec4affda0b8f388e3cc6b59388ca386d4cb3"
+      },
+      {
+        "_path": "site-packages/pydeck/bindings/view_state.py",
+        "path_type": "hardlink",
+        "sha256": "de29ee3d5a124921c6418fdf94e4f1dc540eb956060ace2fe3c13753522debdd",
+        "size_in_bytes": 1516,
+        "sha256_in_prefix": "de29ee3d5a124921c6418fdf94e4f1dc540eb956060ace2fe3c13753522debdd"
+      },
+      {
+        "_path": "site-packages/pydeck/bindings/widget.py",
+        "path_type": "hardlink",
+        "sha256": "29647dd4274ae1314031844156f0ff8dea1c308aec87aa1ba27c88028ef62b9b",
+        "size_in_bytes": 1568,
+        "sha256_in_prefix": "29647dd4274ae1314031844156f0ff8dea1c308aec87aa1ba27c88028ef62b9b"
+      },
+      {
+        "_path": "site-packages/pydeck/data_utils/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "ac341c79dbbd77dd319ff72c3d32e46234db07c63b111a97a62ad2958992f9c4",
+        "size_in_bytes": 201,
+        "sha256_in_prefix": "ac341c79dbbd77dd319ff72c3d32e46234db07c63b111a97a62ad2958992f9c4"
+      },
+      {
+        "_path": "site-packages/pydeck/data_utils/binary_transfer.py",
+        "path_type": "hardlink",
+        "sha256": "da5f25ac16b52c0ab8737dd4f80a1dbd52fd595f5998fa0b3048282b1f524559",
+        "size_in_bytes": 2230,
+        "sha256_in_prefix": "da5f25ac16b52c0ab8737dd4f80a1dbd52fd595f5998fa0b3048282b1f524559"
+      },
+      {
+        "_path": "site-packages/pydeck/data_utils/color_scales.py",
+        "path_type": "hardlink",
+        "sha256": "c52450b7c051febfe8f522d2aa65328f832a48a27822fb27bc8a9ef0d2dcd6b4",
+        "size_in_bytes": 875,
+        "sha256_in_prefix": "c52450b7c051febfe8f522d2aa65328f832a48a27822fb27bc8a9ef0d2dcd6b4"
+      },
+      {
+        "_path": "site-packages/pydeck/data_utils/type_checking.py",
+        "path_type": "hardlink",
+        "sha256": "446c6efaf85d26cebd6dbea79d287dfa11e912d2135592d467beafca0397e1c2",
+        "size_in_bytes": 1156,
+        "sha256_in_prefix": "446c6efaf85d26cebd6dbea79d287dfa11e912d2135592d467beafca0397e1c2"
+      },
+      {
+        "_path": "site-packages/pydeck/data_utils/viewport_helpers.py",
+        "path_type": "hardlink",
+        "sha256": "ea88f4940eadfa3d47abfcfe6146abd5a350b36741dee86bc39959f37ced15c0",
+        "size_in_bytes": 4804,
+        "sha256_in_prefix": "ea88f4940eadfa3d47abfcfe6146abd5a350b36741dee86bc39959f37ced15c0"
+      },
+      {
+        "_path": "site-packages/pydeck/exceptions/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e1d525cb1daf6130ef691ae58df5e2d04d000f451069514826d3388b430a9b6c",
+        "size_in_bytes": 75,
+        "sha256_in_prefix": "e1d525cb1daf6130ef691ae58df5e2d04d000f451069514826d3388b430a9b6c"
+      },
+      {
+        "_path": "site-packages/pydeck/exceptions/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "ad8153fbe8390ff7da518318055b090cabda07e8f361b2c575040a504b742fe8",
+        "size_in_bytes": 107,
+        "sha256_in_prefix": "ad8153fbe8390ff7da518318055b090cabda07e8f361b2c575040a504b742fe8"
+      },
+      {
+        "_path": "site-packages/pydeck/frontend_semver.py",
+        "path_type": "hardlink",
+        "sha256": "465c82f554be702c7e1fcb626c17ce97e76716e50aae71b003757fee5c9cc643",
+        "size_in_bytes": 25,
+        "sha256_in_prefix": "465c82f554be702c7e1fcb626c17ce97e76716e50aae71b003757fee5c9cc643"
+      },
+      {
+        "_path": "site-packages/pydeck/io/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/pydeck/io/html.py",
+        "path_type": "hardlink",
+        "sha256": "48dd467d4692c4da19869f378c07a8731881f57e3fc62b1bed738a4b44444bd4",
+        "size_in_bytes": 5882,
+        "sha256_in_prefix": "48dd467d4692c4da19869f378c07a8731881f57e3fc62b1bed738a4b44444bd4"
+      },
+      {
+        "_path": "site-packages/pydeck/io/templates/index.j2",
+        "path_type": "hardlink",
+        "sha256": "d190cb34ea7b26fa105badbfff314cc3f28a52bef30b5ccf5d861c69131ddd76",
+        "size_in_bytes": 1671,
+        "sha256_in_prefix": "d190cb34ea7b26fa105badbfff314cc3f28a52bef30b5ccf5d861c69131ddd76"
+      },
+      {
+        "_path": "site-packages/pydeck/io/templates/style.j2",
+        "path_type": "hardlink",
+        "sha256": "50c9ba3cf4e164d0d768041a7e352e55c14caa1531ea4e6377e1adb1c0c85d8c",
+        "size_in_bytes": 337,
+        "sha256_in_prefix": "50c9ba3cf4e164d0d768041a7e352e55c14caa1531ea4e6377e1adb1c0c85d8c"
+      },
+      {
+        "_path": "site-packages/pydeck/nbextension/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "162e615bed7354c80d74b84ca4bda403640682cccc638389e16e24f9bd54d1ea",
+        "size_in_bytes": 529,
+        "sha256_in_prefix": "162e615bed7354c80d74b84ca4bda403640682cccc638389e16e24f9bd54d1ea"
+      },
+      {
+        "_path": "site-packages/pydeck/nbextension/static/.gitkeep",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/pydeck/nbextension/static/extensionRequires.js",
+        "path_type": "hardlink",
+        "sha256": "f4aa244bd6575b6a98eff4ddfdecadfb5942b5286344050256469c194a2c1027",
+        "size_in_bytes": 304,
+        "sha256_in_prefix": "f4aa244bd6575b6a98eff4ddfdecadfb5942b5286344050256469c194a2c1027"
+      },
+      {
+        "_path": "site-packages/pydeck/nbextension/static/index.js",
+        "path_type": "hardlink",
+        "sha256": "91c50456349bd7c168bfa63e9eb3146b5c3e2efde6dedbc45539e77e259f538f",
+        "size_in_bytes": 5123746,
+        "sha256_in_prefix": "91c50456349bd7c168bfa63e9eb3146b5c3e2efde6dedbc45539e77e259f538f"
+      },
+      {
+        "_path": "site-packages/pydeck/nbextension/static/index.js.map",
+        "path_type": "hardlink",
+        "sha256": "468260a93c025a0055b72b6c57b855ff420861072fef53e49c8f4f08b47a065d",
+        "size_in_bytes": 22107825,
+        "sha256_in_prefix": "468260a93c025a0055b72b6c57b855ff420861072fef53e49c8f4f08b47a065d"
+      },
+      {
+        "_path": "site-packages/pydeck/settings.py",
+        "path_type": "hardlink",
+        "sha256": "193a91e5dd2cf148c240b8d3440249a7941b4dfbe68d4354ef9013ace01d5bc0",
+        "size_in_bytes": 6571,
+        "sha256_in_prefix": "193a91e5dd2cf148c240b8d3440249a7941b4dfbe68d4354ef9013ace01d5bc0"
+      },
+      {
+        "_path": "site-packages/pydeck/types/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "a29a47df0009fa4129c1a2a724bf0087f446710700319094a785590eab256b03",
+        "size_in_bytes": 107,
+        "sha256_in_prefix": "a29a47df0009fa4129c1a2a724bf0087f446710700319094a785590eab256b03"
+      },
+      {
+        "_path": "site-packages/pydeck/types/base.py",
+        "path_type": "hardlink",
+        "sha256": "3abc1a18acd38ce0e7af1d6fe462fcda5e83dde54d335e70b4eb3aeaf10663c6",
+        "size_in_bytes": 118,
+        "sha256_in_prefix": "3abc1a18acd38ce0e7af1d6fe462fcda5e83dde54d335e70b4eb3aeaf10663c6"
+      },
+      {
+        "_path": "site-packages/pydeck/types/function.py",
+        "path_type": "hardlink",
+        "sha256": "2199d122d45f57a7dcaad465647f7aed6fdcfa77b53b462e6fc04f77b16da63c",
+        "size_in_bytes": 747,
+        "sha256_in_prefix": "2199d122d45f57a7dcaad465647f7aed6fdcfa77b53b462e6fc04f77b16da63c"
+      },
+      {
+        "_path": "site-packages/pydeck/types/image.py",
+        "path_type": "hardlink",
+        "sha256": "725b0bd9393ab9d99bb0ec6d824e7ab0e0a960c43e2769ce55519ab623377f35",
+        "size_in_bytes": 1771,
+        "sha256_in_prefix": "725b0bd9393ab9d99bb0ec6d824e7ab0e0a960c43e2769ce55519ab623377f35"
+      },
+      {
+        "_path": "site-packages/pydeck/types/string.py",
+        "path_type": "hardlink",
+        "sha256": "2305920cb2367ba607a3e48a2deed5a947ebecb019cef6c2dfe72f7ce1d7d72b",
+        "size_in_bytes": 531,
+        "sha256_in_prefix": "2305920cb2367ba607a3e48a2deed5a947ebecb019cef6c2dfe72f7ce1d7d72b"
+      },
+      {
+        "_path": "site-packages/pydeck/widget/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c3968c59d42b93fd8cee0091310fe254f99202c0f3d2d35a536939989e83712c",
+        "size_in_bytes": 41,
+        "sha256_in_prefix": "c3968c59d42b93fd8cee0091310fe254f99202c0f3d2d35a536939989e83712c"
+      },
+      {
+        "_path": "site-packages/pydeck/widget/_frontend.py",
+        "path_type": "hardlink",
+        "sha256": "07f6ea4df2f5a0a142cf7cf67f2f5c66f7ac1e1ec83e3311eeee758467638e26",
+        "size_in_bytes": 447,
+        "sha256_in_prefix": "07f6ea4df2f5a0a142cf7cf67f2f5c66f7ac1e1ec83e3311eeee758467638e26"
+      },
+      {
+        "_path": "site-packages/pydeck/widget/debounce.py",
+        "path_type": "hardlink",
+        "sha256": "89a233221588b558706ad71756784671cddc88ee1b988042dfd87efd7b60e095",
+        "size_in_bytes": 694,
+        "sha256_in_prefix": "89a233221588b558706ad71756784671cddc88ee1b988042dfd87efd7b60e095"
+      },
+      {
+        "_path": "site-packages/pydeck/widget/widget.py",
+        "path_type": "hardlink",
+        "sha256": "0635da193408641d5bf545eb8037a27764c5d13cb4536c7f614ce8a2cdf4d41c",
+        "size_in_bytes": 5132,
+        "sha256_in_prefix": "0635da193408641d5bf545eb8037a27764c5d13cb4536c7f614ce8a2cdf4d41c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 459
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/__pycache__/_version.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 173
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/bindings/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 463
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/bindings/__pycache__/base_map_provider.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 604
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/bindings/__pycache__/deck.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12159
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/bindings/__pycache__/effect.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1483
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/bindings/__pycache__/extension.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2658
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/bindings/__pycache__/json_tools.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4440
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/bindings/__pycache__/layer.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10423
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/bindings/__pycache__/map_styles.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3242
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/bindings/__pycache__/view.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2294
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/bindings/__pycache__/view_state.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1963
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/bindings/__pycache__/widget.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2413
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/data_utils/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 391
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/data_utils/__pycache__/binary_transfer.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2731
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/data_utils/__pycache__/color_scales.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1558
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/data_utils/__pycache__/type_checking.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1774
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/data_utils/__pycache__/viewport_helpers.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6976
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/exceptions/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 249
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/exceptions/__pycache__/exceptions.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 583
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/__pycache__/frontend_semver.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 183
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/io/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 151
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/io/__pycache__/html.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 8111
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/nbextension/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 758
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/__pycache__/settings.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6816
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/types/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 271
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/types/__pycache__/base.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 640
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/types/__pycache__/function.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1871
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/types/__pycache__/image.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3718
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/types/__pycache__/string.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1587
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/widget/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 200
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/widget/__pycache__/_frontend.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 296
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/widget/__pycache__/debounce.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2109
+      },
+      {
+        "_path": "lib/python3.15/site-packages/pydeck/widget/__pycache__/widget.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7693
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/pydeck-0.9.4-pyhd8ed1ab_0",
+    "type": 1
+  }
+}

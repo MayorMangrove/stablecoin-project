@@ -1,0 +1,104 @@
+{
+  "name": "libarrow-substrait",
+  "version": "26.0.1",
+  "build": "hee402e8_10_cpu",
+  "build_number": 10,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libarrow-substrait-26.0.1-hee402e8_10_cpu.conda",
+  "md5": "c98f83f72879cd16faaae9e7b8df6185",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libarrow-substrait-26.0.1-hee402e8_10_cpu.conda",
+  "sha256": "38914e1a5816595e78cc326d352fbbf2ed7f4a959e18338d316fa2d113c5fc1b",
+  "depends": [
+    "__osx >=12.0",
+    "libabseil * cxx17*",
+    "libabseil >=20260817.0,<20260818.0a0",
+    "libarrow 26.0.1 h1944735_10_cpu",
+    "libarrow-acero 26.0.1 h2c531f0_10_cpu",
+    "libarrow-dataset 26.0.1 h2c531f0_10_cpu",
+    "libcxx >=21",
+    "libprotobuf >=7.35.1,<7.35.2.0a0"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1795505693000,
+  "size": 400075,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/libarrow-substrait-26.0.1-hee402e8_10_cpu.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/libarrow-substrait-26.0.1-hee402e8_10_cpu",
+  "files": [
+    "lib/cmake/ArrowSubstrait/ArrowSubstraitConfig.cmake",
+    "lib/cmake/ArrowSubstrait/ArrowSubstraitConfigVersion.cmake",
+    "lib/cmake/ArrowSubstrait/ArrowSubstraitTargets-release.cmake",
+    "lib/cmake/ArrowSubstrait/ArrowSubstraitTargets.cmake",
+    "lib/libarrow_substrait.2600.1.0.dylib",
+    "lib/libarrow_substrait.2600.dylib",
+    "lib/libarrow_substrait.dylib",
+    "lib/pkgconfig/arrow-substrait.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/cmake/ArrowSubstrait/ArrowSubstraitConfig.cmake",
+        "path_type": "hardlink",
+        "sha256": "97c977532a7e614c4096a57717cf5068155fc0d36c8f4a98fbc059bcecbb1091",
+        "size_in_bytes": 2471,
+        "sha256_in_prefix": "97c977532a7e614c4096a57717cf5068155fc0d36c8f4a98fbc059bcecbb1091"
+      },
+      {
+        "_path": "lib/cmake/ArrowSubstrait/ArrowSubstraitConfigVersion.cmake",
+        "path_type": "hardlink",
+        "sha256": "5b75b5982c89196c1c7648146ec2cddc74c58a0bd227bb637184471a9049ad8c",
+        "size_in_bytes": 2765,
+        "sha256_in_prefix": "5b75b5982c89196c1c7648146ec2cddc74c58a0bd227bb637184471a9049ad8c"
+      },
+      {
+        "_path": "lib/cmake/ArrowSubstrait/ArrowSubstraitTargets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "56787f4032e9482136e81cbc24bcfea975da60a4d7889d0f6b671c8416b9f39c",
+        "size_in_bytes": 1022,
+        "sha256_in_prefix": "56787f4032e9482136e81cbc24bcfea975da60a4d7889d0f6b671c8416b9f39c"
+      },
+      {
+        "_path": "lib/cmake/ArrowSubstrait/ArrowSubstraitTargets.cmake",
+        "path_type": "hardlink",
+        "sha256": "a19c74ddc10defd069e02249ba77341d31e38e702a75299c65bc65f9282e5915",
+        "size_in_bytes": 4287,
+        "sha256_in_prefix": "a19c74ddc10defd069e02249ba77341d31e38e702a75299c65bc65f9282e5915"
+      },
+      {
+        "_path": "lib/libarrow_substrait.2600.1.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "63802b830e11ee11ee7eae96fb1b6e2e02a6b07d98bc389c7cc7347cbe32cdfa",
+        "size_in_bytes": 1666576,
+        "sha256_in_prefix": "63802b830e11ee11ee7eae96fb1b6e2e02a6b07d98bc389c7cc7347cbe32cdfa"
+      },
+      {
+        "_path": "lib/libarrow_substrait.2600.dylib",
+        "path_type": "softlink",
+        "sha256": "63802b830e11ee11ee7eae96fb1b6e2e02a6b07d98bc389c7cc7347cbe32cdfa",
+        "size_in_bytes": 1666576
+      },
+      {
+        "_path": "lib/libarrow_substrait.dylib",
+        "path_type": "softlink",
+        "sha256": "63802b830e11ee11ee7eae96fb1b6e2e02a6b07d98bc389c7cc7347cbe32cdfa",
+        "size_in_bytes": 1666576
+      },
+      {
+        "_path": "lib/pkgconfig/arrow-substrait.pc",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/apache-arrow_1795504241977/_h_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeh",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "98a27a409e0bd89e04677a093b48df834658e8a0a4bc4ee535e34649f6339a04",
+        "size_in_bytes": 1286,
+        "sha256_in_prefix": "3e8fb4ddbcb045d304bbb54ab70513b0531831e782903a059afdaa1f5b933cdb"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/libarrow-substrait-26.0.1-hee402e8_10_cpu",
+    "type": 1
+  }
+}

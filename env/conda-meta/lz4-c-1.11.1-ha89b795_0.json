@@ -1,0 +1,192 @@
+{
+  "name": "lz4-c",
+  "version": "1.11.1",
+  "build": "ha89b795_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "lz4-c-1.11.1-ha89b795_0.conda",
+  "md5": "3d570da28233bb41fc19ea36a5d95382",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/lz4-c-1.11.1-ha89b795_0.conda",
+  "sha256": "9f37a2d03a872312ff1d183fa3d9c1652906e0f9f7391ab90130e49b14976d3f",
+  "depends": [
+    "__osx >=11.0",
+    "libcxx >=21"
+  ],
+  "constrains": [],
+  "license": "BSD-2-Clause",
+  "timestamp": 1794357677000,
+  "size": 186300,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/lz4-c-1.11.1-ha89b795_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/lz4-c-1.11.1-ha89b795_0",
+  "files": [
+    "bin/lz4",
+    "bin/lz4c",
+    "bin/lz4cat",
+    "bin/unlz4",
+    "etc/conda/test-files/lz4-c/0/test_shared_cmake/CMakeLists.txt",
+    "include/lz4.h",
+    "include/lz4file.h",
+    "include/lz4frame.h",
+    "include/lz4hc.h",
+    "lib/cmake/lz4/lz4Config.cmake",
+    "lib/cmake/lz4/lz4ConfigVersion.cmake",
+    "lib/cmake/lz4/lz4Targets-release.cmake",
+    "lib/cmake/lz4/lz4Targets.cmake",
+    "lib/liblz4.1.11.1.dylib",
+    "lib/liblz4.1.dylib",
+    "lib/liblz4.dylib",
+    "lib/pkgconfig/liblz4.pc",
+    "share/man/man1/lz4.1",
+    "share/man/man1/lz4cat.1",
+    "share/man/man1/unlz4.1"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/lz4",
+        "path_type": "hardlink",
+        "sha256": "638cbcd6d3e3abaf17288d04df2ccdb8c9389b4c13fe1ee4b04bad2108aaa35c",
+        "size_in_bytes": 320608,
+        "sha256_in_prefix": "638cbcd6d3e3abaf17288d04df2ccdb8c9389b4c13fe1ee4b04bad2108aaa35c"
+      },
+      {
+        "_path": "bin/lz4c",
+        "path_type": "hardlink",
+        "sha256": "993bd446dcd623dbbdc8fd34230f88dbb013b10e17d8fac518882eb787a425ce",
+        "size_in_bytes": 320608,
+        "sha256_in_prefix": "993bd446dcd623dbbdc8fd34230f88dbb013b10e17d8fac518882eb787a425ce"
+      },
+      {
+        "_path": "bin/lz4cat",
+        "path_type": "softlink",
+        "sha256": "638cbcd6d3e3abaf17288d04df2ccdb8c9389b4c13fe1ee4b04bad2108aaa35c",
+        "size_in_bytes": 3
+      },
+      {
+        "_path": "bin/unlz4",
+        "path_type": "softlink",
+        "sha256": "638cbcd6d3e3abaf17288d04df2ccdb8c9389b4c13fe1ee4b04bad2108aaa35c",
+        "size_in_bytes": 3
+      },
+      {
+        "_path": "etc/conda/test-files/lz4-c/0/test_shared_cmake/CMakeLists.txt",
+        "path_type": "hardlink",
+        "sha256": "b4c349bc6b520fd67143e1a4fa59126cc2db108597c5ee4954148f5419efae15",
+        "size_in_bytes": 232,
+        "sha256_in_prefix": "b4c349bc6b520fd67143e1a4fa59126cc2db108597c5ee4954148f5419efae15"
+      },
+      {
+        "_path": "include/lz4.h",
+        "path_type": "hardlink",
+        "sha256": "c204caad0638a12c9ce80831094ec8fffb34aa57e74307067b08fc9452fc2611",
+        "size_in_bytes": 44407,
+        "sha256_in_prefix": "c204caad0638a12c9ce80831094ec8fffb34aa57e74307067b08fc9452fc2611"
+      },
+      {
+        "_path": "include/lz4file.h",
+        "path_type": "hardlink",
+        "sha256": "214fe30cf9a46008210b8b4d183866b61c58d0815089834f49a2585d45fda6f4",
+        "size_in_bytes": 6866,
+        "sha256_in_prefix": "214fe30cf9a46008210b8b4d183866b61c58d0815089834f49a2585d45fda6f4"
+      },
+      {
+        "_path": "include/lz4frame.h",
+        "path_type": "hardlink",
+        "sha256": "a4ce7507ce93f7411bde3c9231d83a4b04bac41e74745384622993c442d99c25",
+        "size_in_bytes": 49346,
+        "sha256_in_prefix": "a4ce7507ce93f7411bde3c9231d83a4b04bac41e74745384622993c442d99c25"
+      },
+      {
+        "_path": "include/lz4hc.h",
+        "path_type": "hardlink",
+        "sha256": "8b55bd835048b399ab451dad77d40227fcbcce5d2db7b622a79d92f36dc563e1",
+        "size_in_bytes": 18667,
+        "sha256_in_prefix": "8b55bd835048b399ab451dad77d40227fcbcce5d2db7b622a79d92f36dc563e1"
+      },
+      {
+        "_path": "lib/cmake/lz4/lz4Config.cmake",
+        "path_type": "hardlink",
+        "sha256": "b87104bc1693dc413562e8a440c5663a6ed4780625fa3424f05fb7626f4c8a7a",
+        "size_in_bytes": 1409,
+        "sha256_in_prefix": "b87104bc1693dc413562e8a440c5663a6ed4780625fa3424f05fb7626f4c8a7a"
+      },
+      {
+        "_path": "lib/cmake/lz4/lz4ConfigVersion.cmake",
+        "path_type": "hardlink",
+        "sha256": "7b28faf542ccf6165588f8e9a2f846e98cee32aa8aac8f6b671bbab616f305cb",
+        "size_in_bytes": 2765,
+        "sha256_in_prefix": "7b28faf542ccf6165588f8e9a2f846e98cee32aa8aac8f6b671bbab616f305cb"
+      },
+      {
+        "_path": "lib/cmake/lz4/lz4Targets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "2e4a59e8b7ad29d28ce16899ad012011027bf72240ba1d23861cc1560fdfcda2",
+        "size_in_bytes": 864,
+        "sha256_in_prefix": "2e4a59e8b7ad29d28ce16899ad012011027bf72240ba1d23861cc1560fdfcda2"
+      },
+      {
+        "_path": "lib/cmake/lz4/lz4Targets.cmake",
+        "path_type": "hardlink",
+        "sha256": "749c2dcc6ef35425a1952d32076d4effc45564f40ed9fd25bc25f392168a72c9",
+        "size_in_bytes": 4291,
+        "sha256_in_prefix": "749c2dcc6ef35425a1952d32076d4effc45564f40ed9fd25bc25f392168a72c9"
+      },
+      {
+        "_path": "lib/liblz4.1.11.1.dylib",
+        "path_type": "hardlink",
+        "sha256": "d3363fef285a517b504db6462a5559e729ed73e6237284fe0d460605b42a90a5",
+        "size_in_bytes": 229200,
+        "sha256_in_prefix": "d3363fef285a517b504db6462a5559e729ed73e6237284fe0d460605b42a90a5"
+      },
+      {
+        "_path": "lib/liblz4.1.dylib",
+        "path_type": "softlink",
+        "sha256": "d3363fef285a517b504db6462a5559e729ed73e6237284fe0d460605b42a90a5",
+        "size_in_bytes": 19
+      },
+      {
+        "_path": "lib/liblz4.dylib",
+        "path_type": "softlink",
+        "sha256": "d3363fef285a517b504db6462a5559e729ed73e6237284fe0d460605b42a90a5",
+        "size_in_bytes": 14
+      },
+      {
+        "_path": "lib/pkgconfig/liblz4.pc",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_lz4-c_ha89b795_1794357677/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placeho",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "6f261281ba714e94de0ed62ce49baee3dc7a15a659a223647751f8cfc02d0aa8",
+        "size_in_bytes": 663,
+        "sha256_in_prefix": "38b1668b3806ca58a7ffbbd21d4dede3882938a1ab4f1a7e541201b0eeed67db"
+      },
+      {
+        "_path": "share/man/man1/lz4.1",
+        "path_type": "hardlink",
+        "sha256": "cb07a4f8006466484608636ff327f04ece12b8789e7d657890d0b958ae5cb11f",
+        "size_in_bytes": 13915,
+        "sha256_in_prefix": "cb07a4f8006466484608636ff327f04ece12b8789e7d657890d0b958ae5cb11f"
+      },
+      {
+        "_path": "share/man/man1/lz4cat.1",
+        "path_type": "hardlink",
+        "sha256": "13b4bbca11af14a9658eaea8534d69a3857bdaf85797787e876927323890628a",
+        "size_in_bytes": 15,
+        "sha256_in_prefix": "13b4bbca11af14a9658eaea8534d69a3857bdaf85797787e876927323890628a"
+      },
+      {
+        "_path": "share/man/man1/unlz4.1",
+        "path_type": "hardlink",
+        "sha256": "13b4bbca11af14a9658eaea8534d69a3857bdaf85797787e876927323890628a",
+        "size_in_bytes": 15,
+        "sha256_in_prefix": "13b4bbca11af14a9658eaea8534d69a3857bdaf85797787e876927323890628a"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/lz4-c-1.11.1-ha89b795_0",
+    "type": 1
+  }
+}

@@ -1,0 +1,598 @@
+{
+  "name": "watchdog",
+  "version": "7.1.1",
+  "build": "py315h829fc9d_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "watchdog-7.1.1-py315h829fc9d_0.conda",
+  "md5": "ab1b60b01372d44ad4db72493599ab22",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/watchdog-7.1.1-py315h829fc9d_0.conda",
+  "sha256": "312853ba92419460e49845bad41537f0f36c56fdc2d6d4bc3a36e3bacf042d15",
+  "depends": [
+    "python",
+    "pyyaml >=3.10",
+    "__osx >=11.0",
+    "python_abi 3.15.* *_cp315"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1795359151000,
+  "size": 243492,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/watchdog-7.1.1-py315h829fc9d_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/watchdog-7.1.1-py315h829fc9d_0",
+  "files": [
+    "bin/watchmedo",
+    "lib/python3.15/site-packages/_watchdog_fsevents.cpython-315-darwin.so",
+    "lib/python3.15/site-packages/watchdog/__init__.py",
+    "lib/python3.15/site-packages/watchdog/__main__.py",
+    "lib/python3.15/site-packages/watchdog/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/__pycache__/__main__.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/__pycache__/events.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/__pycache__/version.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/__pycache__/watchmedo.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/events.py",
+    "lib/python3.15/site-packages/watchdog/observers/__init__.py",
+    "lib/python3.15/site-packages/watchdog/observers/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/observers/__pycache__/api.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/observers/__pycache__/fsevents.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/observers/__pycache__/fsevents2.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/observers/__pycache__/inotify.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/observers/__pycache__/inotify_c.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/observers/__pycache__/inotify_move_event_grouper.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/observers/__pycache__/kqueue.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/observers/__pycache__/polling.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/observers/__pycache__/read_directory_changes.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/observers/__pycache__/winapi.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/observers/api.py",
+    "lib/python3.15/site-packages/watchdog/observers/fsevents.py",
+    "lib/python3.15/site-packages/watchdog/observers/fsevents2.py",
+    "lib/python3.15/site-packages/watchdog/observers/inotify.py",
+    "lib/python3.15/site-packages/watchdog/observers/inotify_c.py",
+    "lib/python3.15/site-packages/watchdog/observers/inotify_move_event_grouper.py",
+    "lib/python3.15/site-packages/watchdog/observers/kqueue.py",
+    "lib/python3.15/site-packages/watchdog/observers/polling.py",
+    "lib/python3.15/site-packages/watchdog/observers/read_directory_changes.py",
+    "lib/python3.15/site-packages/watchdog/observers/winapi.py",
+    "lib/python3.15/site-packages/watchdog/py.typed",
+    "lib/python3.15/site-packages/watchdog/tricks/__init__.py",
+    "lib/python3.15/site-packages/watchdog/tricks/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/utils/__init__.py",
+    "lib/python3.15/site-packages/watchdog/utils/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/utils/__pycache__/backwards_compat.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/utils/__pycache__/bricks.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/utils/__pycache__/delayed_queue.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/utils/__pycache__/dirsnapshot.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/utils/__pycache__/echo.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/utils/__pycache__/event_debouncer.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/utils/__pycache__/patterns.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/utils/__pycache__/platform.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/utils/__pycache__/process_watcher.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/utils/__pycache__/statx.cpython-315.pyc",
+    "lib/python3.15/site-packages/watchdog/utils/backwards_compat.py",
+    "lib/python3.15/site-packages/watchdog/utils/bricks.py",
+    "lib/python3.15/site-packages/watchdog/utils/delayed_queue.py",
+    "lib/python3.15/site-packages/watchdog/utils/dirsnapshot.py",
+    "lib/python3.15/site-packages/watchdog/utils/echo.py",
+    "lib/python3.15/site-packages/watchdog/utils/event_debouncer.py",
+    "lib/python3.15/site-packages/watchdog/utils/patterns.py",
+    "lib/python3.15/site-packages/watchdog/utils/platform.py",
+    "lib/python3.15/site-packages/watchdog/utils/process_watcher.py",
+    "lib/python3.15/site-packages/watchdog/utils/statx.py",
+    "lib/python3.15/site-packages/watchdog/version.py",
+    "lib/python3.15/site-packages/watchdog/watchmedo.py",
+    "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/INSTALLER",
+    "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/METADATA",
+    "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/RECORD",
+    "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/REQUESTED",
+    "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/WHEEL",
+    "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/direct_url.json",
+    "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/entry_points.txt",
+    "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/licenses/AUTHORS",
+    "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/licenses/COPYING",
+    "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/licenses/LICENSE",
+    "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/top_level.txt"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/watchmedo",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_watchdog_h829fc9d_1795359151/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "843a70e7ed0a133c90569fa7ca7613940eebffbca81ce9274d1c75b765b014fd",
+        "size_in_bytes": 502,
+        "sha256_in_prefix": "1daf3a1b69c4f96e105f20263dbfba702b61625e75e79c6558d065b82ce2269f"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/_watchdog_fsevents.cpython-315-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "2532557f3a7ca22643b533364a344f9d5b31aee39329d8821488ab96a7bef5fe",
+        "size_in_bytes": 75440,
+        "sha256_in_prefix": "2532557f3a7ca22643b533364a344f9d5b31aee39329d8821488ab96a7bef5fe"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "969abb41e3896b03e1b122e09e2207b10f0c974fcbdb4750ad4e343f09f6fb4b",
+        "size_in_bytes": 163,
+        "sha256_in_prefix": "969abb41e3896b03e1b122e09e2207b10f0c974fcbdb4750ad4e343f09f6fb4b"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "b5fae7a93246a7fc5ef0c5dac625e2ccaffd3db5b099338390aa442fa2253b52",
+        "size_in_bytes": 409,
+        "sha256_in_prefix": "b5fae7a93246a7fc5ef0c5dac625e2ccaffd3db5b099338390aa442fa2253b52"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/__pycache__/__main__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "0ed1b959eaa5b45a7dbdeac489327615edf1df66aa4444b3f46b49aabe6ffad3",
+        "size_in_bytes": 654,
+        "sha256_in_prefix": "0ed1b959eaa5b45a7dbdeac489327615edf1df66aa4444b3f46b49aabe6ffad3"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/__pycache__/events.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "54fda5eb6b4ddccea5e5a4ff33e67cc66d0138b92042298755de44b7d2235a6c",
+        "size_in_bytes": 43304,
+        "sha256_in_prefix": "54fda5eb6b4ddccea5e5a4ff33e67cc66d0138b92042298755de44b7d2235a6c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/__pycache__/version.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "ac0dd60c2993e0e12db3ea27acc09705e2b0e00f86264d071a351efa0c1a8e9d",
+        "size_in_bytes": 649,
+        "sha256_in_prefix": "ac0dd60c2993e0e12db3ea27acc09705e2b0e00f86264d071a351efa0c1a8e9d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/__pycache__/watchmedo.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "d89a8408dfce186211306c98f425ce877b59562e316afd5c1c18d1becdde27da",
+        "size_in_bytes": 31025,
+        "sha256_in_prefix": "d89a8408dfce186211306c98f425ce877b59562e316afd5c1c18d1becdde27da"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/events.py",
+        "path_type": "hardlink",
+        "sha256": "37400f5dc1c3fa926584ee93d922ba40f9a36fbb2f44ebd6fa5f534d27ca385a",
+        "size_in_bytes": 25640,
+        "sha256_in_prefix": "37400f5dc1c3fa926584ee93d922ba40f9a36fbb2f44ebd6fa5f534d27ca385a"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c7ba66a07a17e6a988493560cdf94e5872d49e4b6ca86caf3450cbecfc041c0a",
+        "size_in_bytes": 3297,
+        "sha256_in_prefix": "c7ba66a07a17e6a988493560cdf94e5872d49e4b6ca86caf3450cbecfc041c0a"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "9e9f1afa12cbdcd6b80327a69722b46a5cc3f4e25f78d5c825e70d65770e273c",
+        "size_in_bytes": 4882,
+        "sha256_in_prefix": "9e9f1afa12cbdcd6b80327a69722b46a5cc3f4e25f78d5c825e70d65770e273c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/__pycache__/api.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "491b6180e8b914bcb7aabcabfe3446629642812d88fa18b323a107bc2b058671",
+        "size_in_bytes": 31976,
+        "sha256_in_prefix": "491b6180e8b914bcb7aabcabfe3446629642812d88fa18b323a107bc2b058671"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/__pycache__/fsevents.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "86be1c8ca06433f8253249aaca78fba4e05d61538e8f8ca31bcd5669db6d2e84",
+        "size_in_bytes": 23941,
+        "sha256_in_prefix": "86be1c8ca06433f8253249aaca78fba4e05d61538e8f8ca31bcd5669db6d2e84"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/__pycache__/fsevents2.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "d1c31f41c269c52d98d56500b175b00fcceaeb784ab611d7c702c3ab59893a4e",
+        "size_in_bytes": 16435,
+        "sha256_in_prefix": "d1c31f41c269c52d98d56500b175b00fcceaeb784ab611d7c702c3ab59893a4e"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/__pycache__/inotify.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "3dc7776bfb6247de27ccd9636d82dcc52da4901465ec4ce108951eb4d8093339",
+        "size_in_bytes": 56476,
+        "sha256_in_prefix": "3dc7776bfb6247de27ccd9636d82dcc52da4901465ec4ce108951eb4d8093339"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/__pycache__/inotify_c.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "de454bdd7764f3464e12f221da82442f332c7b59028239a21491b3358c8adbce",
+        "size_in_bytes": 43318,
+        "sha256_in_prefix": "de454bdd7764f3464e12f221da82442f332c7b59028239a21491b3358c8adbce"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/__pycache__/inotify_move_event_grouper.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "dcc2e81daa6715be70b5ca73595ad1c7d0b398ff34bbe0ff75e9bcb2872c1263",
+        "size_in_bytes": 11907,
+        "sha256_in_prefix": "dcc2e81daa6715be70b5ca73595ad1c7d0b398ff34bbe0ff75e9bcb2872c1263"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/__pycache__/kqueue.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "a7c96d571c4d97b3531365c41a7bd1018cb9f9f513ce565da0529b24063ec0d7",
+        "size_in_bytes": 40215,
+        "sha256_in_prefix": "a7c96d571c4d97b3531365c41a7bd1018cb9f9f513ce565da0529b24063ec0d7"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/__pycache__/polling.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "2b6d44adb27a6a29c2e09d2fd8dc3dcb966e620c1d1e01dd9ae13cd48758ff42",
+        "size_in_bytes": 10644,
+        "sha256_in_prefix": "2b6d44adb27a6a29c2e09d2fd8dc3dcb966e620c1d1e01dd9ae13cd48758ff42"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/__pycache__/read_directory_changes.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "c4324e7d4882ce23576fdd9c7ba7ed8ba6babd19311a34bc9a0efc66a6e10ce3",
+        "size_in_bytes": 10424,
+        "sha256_in_prefix": "c4324e7d4882ce23576fdd9c7ba7ed8ba6babd19311a34bc9a0efc66a6e10ce3"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/__pycache__/winapi.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "494dc6df7a5943249610b42d9a95b0252a9e4e045a42898677148a0e43290880",
+        "size_in_bytes": 31991,
+        "sha256_in_prefix": "494dc6df7a5943249610b42d9a95b0252a9e4e045a42898677148a0e43290880"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/api.py",
+        "path_type": "hardlink",
+        "sha256": "deef31dfc90288af36e62d1b3895f48fae007e33ccb79f9c7bbd9b1a6cc020d3",
+        "size_in_bytes": 18478,
+        "sha256_in_prefix": "deef31dfc90288af36e62d1b3895f48fae007e33ccb79f9c7bbd9b1a6cc020d3"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/fsevents.py",
+        "path_type": "hardlink",
+        "sha256": "f602ec3a805c91073edf22eb988fb4d81c2ad6acd73f7a81e406a06eba1a85fb",
+        "size_in_bytes": 17076,
+        "sha256_in_prefix": "f602ec3a805c91073edf22eb988fb4d81c2ad6acd73f7a81e406a06eba1a85fb"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/fsevents2.py",
+        "path_type": "hardlink",
+        "sha256": "1204b582646fee701c61d841e20b4363d61ce751d757cd1e72eb56ab0fc28622",
+        "size_in_bytes": 9716,
+        "sha256_in_prefix": "1204b582646fee701c61d841e20b4363d61ce751d757cd1e72eb56ab0fc28622"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/inotify.py",
+        "path_type": "hardlink",
+        "sha256": "2454f3fcaaa4621d4638643a3cfb3cae62c2420dc0fb643486e982046187c06e",
+        "size_in_bytes": 39615,
+        "sha256_in_prefix": "2454f3fcaaa4621d4638643a3cfb3cae62c2420dc0fb643486e982046187c06e"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/inotify_c.py",
+        "path_type": "hardlink",
+        "sha256": "be84b9bda0ec45ceaf0be751ab028d27e6012fe040478607868bd9682689dc76",
+        "size_in_bytes": 28455,
+        "sha256_in_prefix": "be84b9bda0ec45ceaf0be751ab028d27e6012fe040478607868bd9682689dc76"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/inotify_move_event_grouper.py",
+        "path_type": "hardlink",
+        "sha256": "fcf104fdcbd9b4045c45f5fa84438dc76dc42b7b6db9844abe35ef852fa2bbe2",
+        "size_in_bytes": 5407,
+        "sha256_in_prefix": "fcf104fdcbd9b4045c45f5fa84438dc76dc42b7b6db9844abe35ef852fa2bbe2"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/kqueue.py",
+        "path_type": "hardlink",
+        "sha256": "107f4abad1495403b3748ebdcdb4fd275f56f307330d76ea5618fd75e9a08773",
+        "size_in_bytes": 27208,
+        "sha256_in_prefix": "107f4abad1495403b3748ebdcdb4fd275f56f307330d76ea5618fd75e9a08773"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/polling.py",
+        "path_type": "hardlink",
+        "sha256": "4343dac2aaac21c2223a3c27130c07fa37f9e76616e280ffaf8111a026196a80",
+        "size_in_bytes": 7526,
+        "sha256_in_prefix": "4343dac2aaac21c2223a3c27130c07fa37f9e76616e280ffaf8111a026196a80"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/read_directory_changes.py",
+        "path_type": "hardlink",
+        "sha256": "0d490794b331b2a794c8b1eac43213db43b8c4a9d46392e72c5907f8f07ea6e3",
+        "size_in_bytes": 6710,
+        "sha256_in_prefix": "0d490794b331b2a794c8b1eac43213db43b8c4a9d46392e72c5907f8f07ea6e3"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/observers/winapi.py",
+        "path_type": "hardlink",
+        "sha256": "d4e05f3b1627d231b46e2fa83662744093756f9e53e96228bc17a9e59e8bb2b3",
+        "size_in_bytes": 28094,
+        "sha256_in_prefix": "d4e05f3b1627d231b46e2fa83662744093756f9e53e96228bc17a9e59e8bb2b3"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/tricks/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "ba6f0eb39e02765ce60ab7539f4d65ca7785bb0a8cd9bb7d24b3fd9225eb657d",
+        "size_in_bytes": 13253,
+        "sha256_in_prefix": "ba6f0eb39e02765ce60ab7539f4d65ca7785bb0a8cd9bb7d24b3fd9225eb657d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/tricks/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "57781f93daeb3822276462eb777551ff94a23fc77ea93f3c2a96105aca518b7d",
+        "size_in_bytes": 18908,
+        "sha256_in_prefix": "57781f93daeb3822276462eb777551ff94a23fc77ea93f3c2a96105aca518b7d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "37b5e0b86889ffe1d4151311f1e1a6ed9ed0a0d95be9d57729e9c907f03e553f",
+        "size_in_bytes": 5777,
+        "sha256_in_prefix": "37b5e0b86889ffe1d4151311f1e1a6ed9ed0a0d95be9d57729e9c907f03e553f"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "efc131b66c96688c05a82141ea0445e4262cd6726583de207fd7246558cec212",
+        "size_in_bytes": 10938,
+        "sha256_in_prefix": "efc131b66c96688c05a82141ea0445e4262cd6726583de207fd7246558cec212"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/__pycache__/backwards_compat.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "5abc406327319192b7392753e30dc4ea07f0f395f0395034a7a0f825a9e1eae9",
+        "size_in_bytes": 6177,
+        "sha256_in_prefix": "5abc406327319192b7392753e30dc4ea07f0f395f0395034a7a0f825a9e1eae9"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/__pycache__/bricks.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "b438734c86fb08bdf89d6d08bbe54ccb1e2319088d91324e2da24f4efb684772",
+        "size_in_bytes": 6779,
+        "sha256_in_prefix": "b438734c86fb08bdf89d6d08bbe54ccb1e2319088d91324e2da24f4efb684772"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/__pycache__/delayed_queue.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "2870796037e608d5b896b673945e1c4c16975387df71bce220351677ec5a1a91",
+        "size_in_bytes": 7828,
+        "sha256_in_prefix": "2870796037e608d5b896b673945e1c4c16975387df71bce220351677ec5a1a91"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/__pycache__/dirsnapshot.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "71b5a7af150dbfdd2e169fa172f21b7878ae8f2611f1b267e57208d0bb98f85a",
+        "size_in_bytes": 36007,
+        "sha256_in_prefix": "71b5a7af150dbfdd2e169fa172f21b7878ae8f2611f1b267e57208d0bb98f85a"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/__pycache__/echo.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "7c56082e6cbd5036aa56109f0343a2d5ae871556209d8b336f55c7033010b331",
+        "size_in_bytes": 3940,
+        "sha256_in_prefix": "7c56082e6cbd5036aa56109f0343a2d5ae871556209d8b336f55c7033010b331"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/__pycache__/event_debouncer.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "4b4cf433f2e49379f49ffae75853681ded58405f4b969306998e43df1861fa24",
+        "size_in_bytes": 7294,
+        "sha256_in_prefix": "4b4cf433f2e49379f49ffae75853681ded58405f4b969306998e43df1861fa24"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/__pycache__/patterns.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "cdc861cc903f5423ec6ad1d5178eb8cf13d8563c31e2feafe40107d1a3609fa3",
+        "size_in_bytes": 7448,
+        "sha256_in_prefix": "cdc861cc903f5423ec6ad1d5178eb8cf13d8563c31e2feafe40107d1a3609fa3"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/__pycache__/platform.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "b2973856a860cd38fc055a676cb0641858c41de2ab374238b61c210f24a9dfcc",
+        "size_in_bytes": 3148,
+        "sha256_in_prefix": "b2973856a860cd38fc055a676cb0641858c41de2ab374238b61c210f24a9dfcc"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/__pycache__/process_watcher.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "81aadcab08a704a0403d5e8d4eb6d5d11e0c5111521df4706355f28f2386f831",
+        "size_in_bytes": 2536,
+        "sha256_in_prefix": "81aadcab08a704a0403d5e8d4eb6d5d11e0c5111521df4706355f28f2386f831"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/__pycache__/statx.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "258aaa17762b2050ea5275f12411e49c02995609235e3e73e41fa179a720b567",
+        "size_in_bytes": 7491,
+        "sha256_in_prefix": "258aaa17762b2050ea5275f12411e49c02995609235e3e73e41fa179a720b567"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/backwards_compat.py",
+        "path_type": "hardlink",
+        "sha256": "58a8945357c5759d15c110fdf237bf580b683e92564a2eaeb95e6302faa54412",
+        "size_in_bytes": 5286,
+        "sha256_in_prefix": "58a8945357c5759d15c110fdf237bf580b683e92564a2eaeb95e6302faa54412"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/bricks.py",
+        "path_type": "hardlink",
+        "sha256": "dc997289cd77cf82d4d0a83963ef3e9bfa233722c20f4eef2668f7a3057cbb0e",
+        "size_in_bytes": 4529,
+        "sha256_in_prefix": "dc997289cd77cf82d4d0a83963ef3e9bfa233722c20f4eef2668f7a3057cbb0e"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/delayed_queue.py",
+        "path_type": "hardlink",
+        "sha256": "85a924aee5b6c3813e4e01e5803db23e928ad25d65d91d373cf5fc1ace0ae81e",
+        "size_in_bytes": 3787,
+        "sha256_in_prefix": "85a924aee5b6c3813e4e01e5803db23e928ad25d65d91d373cf5fc1ace0ae81e"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/dirsnapshot.py",
+        "path_type": "hardlink",
+        "sha256": "d43cabe90e875007af2137779adb8a29929e960f30051bce65e7b2ccf4c3e3df",
+        "size_in_bytes": 22007,
+        "sha256_in_prefix": "d43cabe90e875007af2137779adb8a29929e960f30051bce65e7b2ccf4c3e3df"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/echo.py",
+        "path_type": "hardlink",
+        "sha256": "a08ad5559475155b4f12ae3413f375476607ce4514baf0436b56d957ab135144",
+        "size_in_bytes": 2269,
+        "sha256_in_prefix": "a08ad5559475155b4f12ae3413f375476607ce4514baf0436b56d957ab135144"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/event_debouncer.py",
+        "path_type": "hardlink",
+        "sha256": "f54946eb8fe1e6c0aa52e92a69a3d3cd2afd0dc5f83a518c851eff9dd268851c",
+        "size_in_bytes": 4414,
+        "sha256_in_prefix": "f54946eb8fe1e6c0aa52e92a69a3d3cd2afd0dc5f83a518c851eff9dd268851c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/patterns.py",
+        "path_type": "hardlink",
+        "sha256": "45171db0549716e216e3e6072a51331da96cc65dc81a533e7d71606b3751b1b9",
+        "size_in_bytes": 5578,
+        "sha256_in_prefix": "45171db0549716e216e3e6072a51331da96cc65dc81a533e7d71606b3751b1b9"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/platform.py",
+        "path_type": "hardlink",
+        "sha256": "b15392c3f09064ee1893589491cfa23fe6388ef9bcde326e3c02e3a1b91e8a7c",
+        "size_in_bytes": 1138,
+        "sha256_in_prefix": "b15392c3f09064ee1893589491cfa23fe6388ef9bcde326e3c02e3a1b91e8a7c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/process_watcher.py",
+        "path_type": "hardlink",
+        "sha256": "a1d9664292d8664ecad15395a651b1b1c5acdba4f5757568dc7525fdf72084b0",
+        "size_in_bytes": 934,
+        "sha256_in_prefix": "a1d9664292d8664ecad15395a651b1b1c5acdba4f5757568dc7525fdf72084b0"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/utils/statx.py",
+        "path_type": "hardlink",
+        "sha256": "e7e93594916791345525ff6594ad8a3af276f2ace57f5eb54be4e99e96663af2",
+        "size_in_bytes": 5905,
+        "sha256_in_prefix": "e7e93594916791345525ff6594ad8a3af276f2ace57f5eb54be4e99e96663af2"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/version.py",
+        "path_type": "hardlink",
+        "sha256": "86010f1b6c3c48d589adba08cee0273d7e56a3bc27c1e3cf9005a7f740f63c61",
+        "size_in_bytes": 349,
+        "sha256_in_prefix": "86010f1b6c3c48d589adba08cee0273d7e56a3bc27c1e3cf9005a7f740f63c61"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog/watchmedo.py",
+        "path_type": "hardlink",
+        "sha256": "476e2fdb63a3328bdda018628d0253e750eaba69075bc029d04c6aa7133588b2",
+        "size_in_bytes": 26293,
+        "sha256_in_prefix": "476e2fdb63a3328bdda018628d0253e750eaba69075bc029d04c6aa7133588b2"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "f96d72e98e45da68e77ae7e865466ce36ab81cc623007eeb58b394ec9ca1887c",
+        "size_in_bytes": 69459,
+        "sha256_in_prefix": "f96d72e98e45da68e77ae7e865466ce36ab81cc623007eeb58b394ec9ca1887c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "f5c1842de046349951fb07a72ed569f6e41a177e60b8961e7635fecf4356f483",
+        "size_in_bytes": 5237,
+        "sha256_in_prefix": "f5c1842de046349951fb07a72ed569f6e41a177e60b8961e7635fecf4356f483"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "3aafafe85b6bf79ba1166d6be6f01b2576dac5a4987f30752b778a704687a3fe",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "3aafafe85b6bf79ba1166d6be6f01b2576dac5a4987f30752b778a704687a3fe"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "ae1bf886d60d145fe84f3629671e775912fb635febaa9ad4c4d86f9e2c240d5f",
+        "size_in_bytes": 120,
+        "sha256_in_prefix": "ae1bf886d60d145fe84f3629671e775912fb635febaa9ad4c4d86f9e2c240d5f"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "aadfce7b65396657f3ecb340dcf1e2a67dffd7395f453a7d764df04d2dc8bdbf",
+        "size_in_bytes": 66,
+        "sha256_in_prefix": "aadfce7b65396657f3ecb340dcf1e2a67dffd7395f453a7d764df04d2dc8bdbf"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/licenses/AUTHORS",
+        "path_type": "hardlink",
+        "sha256": "f3a6812b4b91e5c1c9e4218d159a82965bf4d27c845dc2b174947062bdd9c8fb",
+        "size_in_bytes": 2683,
+        "sha256_in_prefix": "f3a6812b4b91e5c1c9e4218d159a82965bf4d27c845dc2b174947062bdd9c8fb"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/licenses/COPYING",
+        "path_type": "hardlink",
+        "sha256": "8dfd87df299f156db7dd6387dd025f914568419b10db3e074d224e67d7621d2d",
+        "size_in_bytes": 703,
+        "sha256_in_prefix": "8dfd87df299f156db7dd6387dd025f914568419b10db3e074d224e67d7621d2d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size_in_bytes": 11358,
+        "sha256_in_prefix": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/watchdog-7.1.1.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "2583fb4afa9258199d30372707068c778f0d82bf55d2df146cdbe6010f4b4dd7",
+        "size_in_bytes": 28,
+        "sha256_in_prefix": "2583fb4afa9258199d30372707068c778f0d82bf55d2df146cdbe6010f4b4dd7"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/watchdog-7.1.1-py315h829fc9d_0",
+    "type": 1
+  }
+}

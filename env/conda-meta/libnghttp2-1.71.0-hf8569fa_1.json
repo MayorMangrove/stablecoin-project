@@ -1,0 +1,104 @@
+{
+  "name": "libnghttp2",
+  "version": "1.71.0",
+  "build": "hf8569fa_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libnghttp2-1.71.0-hf8569fa_1.conda",
+  "md5": "26f391931579352521a39f6ee5304a8a",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libnghttp2-1.71.0-hf8569fa_1.conda",
+  "sha256": "1178c79df33baede13fba0d83754513fa88dc73c311fbbc40d41ded4e2e3e3b0",
+  "depends": [
+    "libev >=4.33,<5.0a0",
+    "__osx >=11.0",
+    "libcxx >=22",
+    "libev >=4.33,<4.34.0a0",
+    "libzlib >=1.3.2,<2.0a0",
+    "c-ares >=1.34.9,<2.0a0",
+    "openssl >=3.5.10,<4.0a0"
+  ],
+  "constrains": [],
+  "license": "MIT",
+  "timestamp": 1796611096000,
+  "size": 660403,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/libnghttp2-1.71.0-hf8569fa_1.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/libnghttp2-1.71.0-hf8569fa_1",
+  "files": [
+    "bin/nghttp",
+    "bin/nghttpd",
+    "bin/nghttpx",
+    "include/nghttp2/nghttp2.h",
+    "include/nghttp2/nghttp2ver.h",
+    "lib/libnghttp2.14.dylib",
+    "lib/libnghttp2.dylib",
+    "lib/pkgconfig/libnghttp2.pc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/nghttp",
+        "path_type": "hardlink",
+        "sha256": "c50d6860180c21f3a0890876e03e81846087c9778671dd5e9a92872414b593f3",
+        "size_in_bytes": 473824,
+        "sha256_in_prefix": "c50d6860180c21f3a0890876e03e81846087c9778671dd5e9a92872414b593f3"
+      },
+      {
+        "_path": "bin/nghttpd",
+        "path_type": "hardlink",
+        "sha256": "22ba6b03da55052e1e83767d28b44fdc20b2f1a21bd889ae5d96f13177b9df83",
+        "size_in_bytes": 459024,
+        "sha256_in_prefix": "22ba6b03da55052e1e83767d28b44fdc20b2f1a21bd889ae5d96f13177b9df83"
+      },
+      {
+        "_path": "bin/nghttpx",
+        "path_type": "hardlink",
+        "sha256": "dbe4ad16a40954473856dc2ab16af7a3a60ad4ab895b3969d8f319b9349085d7",
+        "size_in_bytes": 1353904,
+        "sha256_in_prefix": "dbe4ad16a40954473856dc2ab16af7a3a60ad4ab895b3969d8f319b9349085d7"
+      },
+      {
+        "_path": "include/nghttp2/nghttp2.h",
+        "path_type": "hardlink",
+        "sha256": "5793bb37d7e191a75a168e02a6db21ab05e32a875c151db4d1a56bb7443e71c7",
+        "size_in_bytes": 243408,
+        "sha256_in_prefix": "5793bb37d7e191a75a168e02a6db21ab05e32a875c151db4d1a56bb7443e71c7"
+      },
+      {
+        "_path": "include/nghttp2/nghttp2ver.h",
+        "path_type": "hardlink",
+        "sha256": "ab64e33684784106427a6c0bd1b0afa5aee3a6b349f77f75337fda139d7d2662",
+        "size_in_bytes": 1605,
+        "sha256_in_prefix": "ab64e33684784106427a6c0bd1b0afa5aee3a6b349f77f75337fda139d7d2662"
+      },
+      {
+        "_path": "lib/libnghttp2.14.dylib",
+        "path_type": "hardlink",
+        "sha256": "78d55279e7262385c7c6e7e7eb0d15ac054bcb76bc423b9f63bcfa3138fb208e",
+        "size_in_bytes": 212416,
+        "sha256_in_prefix": "78d55279e7262385c7c6e7e7eb0d15ac054bcb76bc423b9f63bcfa3138fb208e"
+      },
+      {
+        "_path": "lib/libnghttp2.dylib",
+        "path_type": "softlink",
+        "sha256": "78d55279e7262385c7c6e7e7eb0d15ac054bcb76bc423b9f63bcfa3138fb208e",
+        "size_in_bytes": 19
+      },
+      {
+        "_path": "lib/pkgconfig/libnghttp2.pc",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_nghttp2_1796611096/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_plac",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "ef10a9c4750e427916d56e275e1dcbe5ebbf0315c15dcd8a923227799bfd38c2",
+        "size_in_bytes": 1633,
+        "sha256_in_prefix": "a6a57289ab217e29fa917ea80a88ac188c0ed0d7f636227bace655034a9b03c0"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/libnghttp2-1.71.0-hf8569fa_1",
+    "type": 1
+  }
+}

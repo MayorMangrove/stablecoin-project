@@ -1,0 +1,226 @@
+{
+  "name": "python-multipart",
+  "version": "0.0.36",
+  "build": "pyh5ded981_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "python-multipart-0.0.36-pyh5ded981_0.conda",
+  "md5": "f568b3f9b9f2e7bcc4a356eb1cf2562c",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/python-multipart-0.0.36-pyh5ded981_0.conda",
+  "sha256": "437438de15ce1e2b006d33bb33f1794c1bf640bbe3bddae04242a83108cb265b",
+  "depends": [
+    "python >=3.11",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "Apache-2.0",
+  "package_type": "noarch_python",
+  "timestamp": 1797582869000,
+  "size": 40591,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/python-multipart-0.0.36-pyh5ded981_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/python-multipart-0.0.36-pyh5ded981_0",
+  "files": [
+    "lib/python3.15/site-packages/multipart/__init__.py",
+    "lib/python3.15/site-packages/multipart/decoders.py",
+    "lib/python3.15/site-packages/multipart/exceptions.py",
+    "lib/python3.15/site-packages/multipart/multipart.py",
+    "lib/python3.15/site-packages/python_multipart/__init__.py",
+    "lib/python3.15/site-packages/python_multipart/_version.py",
+    "lib/python3.15/site-packages/python_multipart/decoders.py",
+    "lib/python3.15/site-packages/python_multipart/exceptions.py",
+    "lib/python3.15/site-packages/python_multipart/multipart.py",
+    "lib/python3.15/site-packages/python_multipart/py.typed",
+    "lib/python3.15/site-packages/python_multipart-0.0.36.dist-info/INSTALLER",
+    "lib/python3.15/site-packages/python_multipart-0.0.36.dist-info/METADATA",
+    "lib/python3.15/site-packages/python_multipart-0.0.36.dist-info/RECORD",
+    "lib/python3.15/site-packages/python_multipart-0.0.36.dist-info/REQUESTED",
+    "lib/python3.15/site-packages/python_multipart-0.0.36.dist-info/WHEEL",
+    "lib/python3.15/site-packages/python_multipart-0.0.36.dist-info/direct_url.json",
+    "lib/python3.15/site-packages/python_multipart-0.0.36.dist-info/licenses/LICENSE.txt",
+    "lib/python3.15/site-packages/multipart/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/multipart/__pycache__/decoders.cpython-315.pyc",
+    "lib/python3.15/site-packages/multipart/__pycache__/exceptions.cpython-315.pyc",
+    "lib/python3.15/site-packages/multipart/__pycache__/multipart.cpython-315.pyc",
+    "lib/python3.15/site-packages/python_multipart/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/python_multipart/__pycache__/_version.cpython-315.pyc",
+    "lib/python3.15/site-packages/python_multipart/__pycache__/decoders.cpython-315.pyc",
+    "lib/python3.15/site-packages/python_multipart/__pycache__/exceptions.cpython-315.pyc",
+    "lib/python3.15/site-packages/python_multipart/__pycache__/multipart.cpython-315.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/multipart/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "81b63b5bd35476c1596afa7e88a42ba0de05c689df66ace89242d6e41de39d9d",
+        "size_in_bytes": 1474,
+        "sha256_in_prefix": "81b63b5bd35476c1596afa7e88a42ba0de05c689df66ace89242d6e41de39d9d"
+      },
+      {
+        "_path": "site-packages/multipart/decoders.py",
+        "path_type": "hardlink",
+        "sha256": "5ef900c1353d5053e25e4734864be8bc77f45ba1f7bcafb689e5a585abf4da14",
+        "size_in_bytes": 40,
+        "sha256_in_prefix": "5ef900c1353d5053e25e4734864be8bc77f45ba1f7bcafb689e5a585abf4da14"
+      },
+      {
+        "_path": "site-packages/multipart/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "e83fd7fac7a23a63009487a21a53c652cf3ebe972f20625e4327053036f57fb0",
+        "size_in_bytes": 42,
+        "sha256_in_prefix": "e83fd7fac7a23a63009487a21a53c652cf3ebe972f20625e4327053036f57fb0"
+      },
+      {
+        "_path": "site-packages/multipart/multipart.py",
+        "path_type": "hardlink",
+        "sha256": "f1f0c7d788ff54c6eb721ff9f309738badd7340446bfcd2439903237bd9a1bb0",
+        "size_in_bytes": 41,
+        "sha256_in_prefix": "f1f0c7d788ff54c6eb721ff9f309738badd7340446bfcd2439903237bd9a1bb0"
+      },
+      {
+        "_path": "site-packages/python_multipart/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "3e5703b32f3e61b8e019dc444f5c3fef2cdedbbb4c47adee6ff07c8bd4fb1d29",
+        "size_in_bytes": 962,
+        "sha256_in_prefix": "3e5703b32f3e61b8e019dc444f5c3fef2cdedbbb4c47adee6ff07c8bd4fb1d29"
+      },
+      {
+        "_path": "site-packages/python_multipart/_version.py",
+        "path_type": "hardlink",
+        "sha256": "539d0130c7d6b222c46e9aebd6a0cf54bfa37f59898acee9a947d63c31f6fbab",
+        "size_in_bytes": 172,
+        "sha256_in_prefix": "539d0130c7d6b222c46e9aebd6a0cf54bfa37f59898acee9a947d63c31f6fbab"
+      },
+      {
+        "_path": "site-packages/python_multipart/decoders.py",
+        "path_type": "hardlink",
+        "sha256": "e40553258705796c004d5d09c7f0cbc00f323461786b207cf22afa571a966efd",
+        "size_in_bytes": 6793,
+        "sha256_in_prefix": "e40553258705796c004d5d09c7f0cbc00f323461786b207cf22afa571a966efd"
+      },
+      {
+        "_path": "site-packages/python_multipart/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "53494d063851e1d408f7bcd5d36690a542d06c38e32eac9693dd21e4dac2c560",
+        "size_in_bytes": 954,
+        "sha256_in_prefix": "53494d063851e1d408f7bcd5d36690a542d06c38e32eac9693dd21e4dac2c560"
+      },
+      {
+        "_path": "site-packages/python_multipart/multipart.py",
+        "path_type": "hardlink",
+        "sha256": "c40f918d2bace626d653fa0320aaaba3e1572fab680434b68d2d92051e74cc24",
+        "size_in_bytes": 85441,
+        "sha256_in_prefix": "c40f918d2bace626d653fa0320aaaba3e1572fab680434b68d2d92051e74cc24"
+      },
+      {
+        "_path": "site-packages/python_multipart/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/python_multipart-0.0.36.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/python_multipart-0.0.36.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "fa0e0eb7e63591ce8d43c75afa1990e5c70d52c2ba17dde0e8b437e9fe8be51c",
+        "size_in_bytes": 6498,
+        "sha256_in_prefix": "fa0e0eb7e63591ce8d43c75afa1990e5c70d52c2ba17dde0e8b437e9fe8be51c"
+      },
+      {
+        "_path": "site-packages/python_multipart-0.0.36.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "697a150c12136d46fda6f3f7f9e8b3782f6b320e8df5f8a6247758743b823447",
+        "size_in_bytes": 1969,
+        "sha256_in_prefix": "697a150c12136d46fda6f3f7f9e8b3782f6b320e8df5f8a6247758743b823447"
+      },
+      {
+        "_path": "site-packages/python_multipart-0.0.36.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/python_multipart-0.0.36.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c",
+        "size_in_bytes": 87,
+        "sha256_in_prefix": "da266b2640c891e0e1d24f528a428ca85b913feb9aea66f822bd40b04478044c"
+      },
+      {
+        "_path": "site-packages/python_multipart-0.0.36.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "ac3c79f9f3b11272d4359ebcabd72d33109f93b8b3762bad39c2f54c09a61f51",
+        "size_in_bytes": 136,
+        "sha256_in_prefix": "ac3c79f9f3b11272d4359ebcabd72d33109f93b8b3762bad39c2f54c09a61f51"
+      },
+      {
+        "_path": "site-packages/python_multipart-0.0.36.dist-info/licenses/LICENSE.txt",
+        "path_type": "hardlink",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size_in_bytes": 11358,
+        "sha256_in_prefix": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/multipart/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1355
+      },
+      {
+        "_path": "lib/python3.15/site-packages/multipart/__pycache__/decoders.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 197
+      },
+      {
+        "_path": "lib/python3.15/site-packages/multipart/__pycache__/exceptions.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 201
+      },
+      {
+        "_path": "lib/python3.15/site-packages/multipart/__pycache__/multipart.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 199
+      },
+      {
+        "_path": "lib/python3.15/site-packages/python_multipart/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 436
+      },
+      {
+        "_path": "lib/python3.15/site-packages/python_multipart/__pycache__/_version.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 204
+      },
+      {
+        "_path": "lib/python3.15/site-packages/python_multipart/__pycache__/decoders.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10352
+      },
+      {
+        "_path": "lib/python3.15/site-packages/python_multipart/__pycache__/exceptions.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2392
+      },
+      {
+        "_path": "lib/python3.15/site-packages/python_multipart/__pycache__/multipart.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 89024
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/python-multipart-0.0.36-pyh5ded981_0",
+    "type": 1
+  }
+}

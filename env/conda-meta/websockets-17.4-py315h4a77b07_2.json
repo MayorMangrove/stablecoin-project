@@ -1,0 +1,1517 @@
+{
+  "name": "websockets",
+  "version": "17.4",
+  "build": "py315h4a77b07_2",
+  "build_number": 2,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "websockets-17.4-py315h4a77b07_2.conda",
+  "md5": "a6448c18aada56f0c28f702c54f9710c",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/websockets-17.4-py315h4a77b07_2.conda",
+  "sha256": "4a061a99070f0dabd46d44f4e3bbfa1f2300b68c71382758bb5099518d4962b7",
+  "depends": [
+    "python",
+    "__osx >=11.0",
+    "python_abi 3.15.* *_cp315"
+  ],
+  "constrains": [],
+  "license": "BSD-3-Clause",
+  "timestamp": 1796087530000,
+  "size": 444534,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/websockets-17.4-py315h4a77b07_2.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/websockets-17.4-py315h4a77b07_2",
+  "files": [
+    "bin/websockets",
+    "etc/conda/test-files/websockets/1/src/tests/__init__.py",
+    "etc/conda/test-files/websockets/1/src/tests/asyncio/__init__.py",
+    "etc/conda/test-files/websockets/1/src/tests/asyncio/connection.py",
+    "etc/conda/test-files/websockets/1/src/tests/asyncio/server.py",
+    "etc/conda/test-files/websockets/1/src/tests/asyncio/test_client.py",
+    "etc/conda/test-files/websockets/1/src/tests/asyncio/test_connection.py",
+    "etc/conda/test-files/websockets/1/src/tests/asyncio/test_messages.py",
+    "etc/conda/test-files/websockets/1/src/tests/asyncio/test_router.py",
+    "etc/conda/test-files/websockets/1/src/tests/asyncio/test_server.py",
+    "etc/conda/test-files/websockets/1/src/tests/asyncio/utils.py",
+    "etc/conda/test-files/websockets/1/src/tests/extensions/__init__.py",
+    "etc/conda/test-files/websockets/1/src/tests/extensions/test_base.py",
+    "etc/conda/test-files/websockets/1/src/tests/extensions/test_permessage_deflate.py",
+    "etc/conda/test-files/websockets/1/src/tests/extensions/utils.py",
+    "etc/conda/test-files/websockets/1/src/tests/legacy/__init__.py",
+    "etc/conda/test-files/websockets/1/src/tests/legacy/test_auth.py",
+    "etc/conda/test-files/websockets/1/src/tests/legacy/test_client_server.py",
+    "etc/conda/test-files/websockets/1/src/tests/legacy/test_exceptions.py",
+    "etc/conda/test-files/websockets/1/src/tests/legacy/test_framing.py",
+    "etc/conda/test-files/websockets/1/src/tests/legacy/test_handshake.py",
+    "etc/conda/test-files/websockets/1/src/tests/legacy/test_http.py",
+    "etc/conda/test-files/websockets/1/src/tests/legacy/test_protocol.py",
+    "etc/conda/test-files/websockets/1/src/tests/legacy/utils.py",
+    "etc/conda/test-files/websockets/1/src/tests/maxi_cov.py",
+    "etc/conda/test-files/websockets/1/src/tests/protocol.py",
+    "etc/conda/test-files/websockets/1/src/tests/proxy.py",
+    "etc/conda/test-files/websockets/1/src/tests/requirements.txt",
+    "etc/conda/test-files/websockets/1/src/tests/sync/__init__.py",
+    "etc/conda/test-files/websockets/1/src/tests/sync/connection.py",
+    "etc/conda/test-files/websockets/1/src/tests/sync/server.py",
+    "etc/conda/test-files/websockets/1/src/tests/sync/test_client.py",
+    "etc/conda/test-files/websockets/1/src/tests/sync/test_connection.py",
+    "etc/conda/test-files/websockets/1/src/tests/sync/test_messages.py",
+    "etc/conda/test-files/websockets/1/src/tests/sync/test_router.py",
+    "etc/conda/test-files/websockets/1/src/tests/sync/test_server.py",
+    "etc/conda/test-files/websockets/1/src/tests/sync/test_utils.py",
+    "etc/conda/test-files/websockets/1/src/tests/sync/utils.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_auth.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_cli.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_client.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_connection.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_datastructures.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_exceptions.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_exports.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_frames.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_headers.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_http11.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_imports.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_localhost.cnf",
+    "etc/conda/test-files/websockets/1/src/tests/test_localhost.pem",
+    "etc/conda/test-files/websockets/1/src/tests/test_protocol.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_proxy.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_server.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_streams.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_uri.py",
+    "etc/conda/test-files/websockets/1/src/tests/test_utils.py",
+    "etc/conda/test-files/websockets/1/src/tests/trio/__init__.py",
+    "etc/conda/test-files/websockets/1/src/tests/trio/connection.py",
+    "etc/conda/test-files/websockets/1/src/tests/trio/server.py",
+    "etc/conda/test-files/websockets/1/src/tests/trio/test_client.py",
+    "etc/conda/test-files/websockets/1/src/tests/trio/test_connection.py",
+    "etc/conda/test-files/websockets/1/src/tests/trio/test_messages.py",
+    "etc/conda/test-files/websockets/1/src/tests/trio/test_router.py",
+    "etc/conda/test-files/websockets/1/src/tests/trio/test_server.py",
+    "etc/conda/test-files/websockets/1/src/tests/trio/test_utils.py",
+    "etc/conda/test-files/websockets/1/src/tests/trio/utils.py",
+    "etc/conda/test-files/websockets/1/src/tests/utils.py",
+    "lib/python3.15/site-packages/websockets/__init__.py",
+    "lib/python3.15/site-packages/websockets/__main__.py",
+    "lib/python3.15/site-packages/websockets/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/__main__.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/auth.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/cli.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/client.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/connection.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/datastructures.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/exceptions.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/frames.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/headers.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/http11.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/imports.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/protocol.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/proxy.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/server.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/streams.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/typing.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/uri.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/__pycache__/version.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/asyncio/__init__.py",
+    "lib/python3.15/site-packages/websockets/asyncio/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/asyncio/__pycache__/client.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/asyncio/__pycache__/connection.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/asyncio/__pycache__/messages.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/asyncio/__pycache__/router.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/asyncio/__pycache__/server.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/asyncio/client.py",
+    "lib/python3.15/site-packages/websockets/asyncio/connection.py",
+    "lib/python3.15/site-packages/websockets/asyncio/messages.py",
+    "lib/python3.15/site-packages/websockets/asyncio/router.py",
+    "lib/python3.15/site-packages/websockets/asyncio/server.py",
+    "lib/python3.15/site-packages/websockets/auth.py",
+    "lib/python3.15/site-packages/websockets/cli.py",
+    "lib/python3.15/site-packages/websockets/client.py",
+    "lib/python3.15/site-packages/websockets/connection.py",
+    "lib/python3.15/site-packages/websockets/datastructures.py",
+    "lib/python3.15/site-packages/websockets/exceptions.py",
+    "lib/python3.15/site-packages/websockets/extensions/__init__.py",
+    "lib/python3.15/site-packages/websockets/extensions/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/extensions/__pycache__/base.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/extensions/__pycache__/permessage_deflate.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/extensions/base.py",
+    "lib/python3.15/site-packages/websockets/extensions/permessage_deflate.py",
+    "lib/python3.15/site-packages/websockets/frames.py",
+    "lib/python3.15/site-packages/websockets/headers.py",
+    "lib/python3.15/site-packages/websockets/http11.py",
+    "lib/python3.15/site-packages/websockets/imports.py",
+    "lib/python3.15/site-packages/websockets/legacy/__init__.py",
+    "lib/python3.15/site-packages/websockets/legacy/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/legacy/__pycache__/auth.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/legacy/__pycache__/client.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/legacy/__pycache__/exceptions.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/legacy/__pycache__/framing.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/legacy/__pycache__/handshake.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/legacy/__pycache__/http.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/legacy/__pycache__/protocol.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/legacy/__pycache__/server.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/legacy/auth.py",
+    "lib/python3.15/site-packages/websockets/legacy/client.py",
+    "lib/python3.15/site-packages/websockets/legacy/exceptions.py",
+    "lib/python3.15/site-packages/websockets/legacy/framing.py",
+    "lib/python3.15/site-packages/websockets/legacy/handshake.py",
+    "lib/python3.15/site-packages/websockets/legacy/http.py",
+    "lib/python3.15/site-packages/websockets/legacy/protocol.py",
+    "lib/python3.15/site-packages/websockets/legacy/server.py",
+    "lib/python3.15/site-packages/websockets/protocol.py",
+    "lib/python3.15/site-packages/websockets/proxy.py",
+    "lib/python3.15/site-packages/websockets/py.typed",
+    "lib/python3.15/site-packages/websockets/server.py",
+    "lib/python3.15/site-packages/websockets/speedups.c",
+    "lib/python3.15/site-packages/websockets/speedups.cpython-315-darwin.so",
+    "lib/python3.15/site-packages/websockets/speedups.pyi",
+    "lib/python3.15/site-packages/websockets/streams.py",
+    "lib/python3.15/site-packages/websockets/sync/__init__.py",
+    "lib/python3.15/site-packages/websockets/sync/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/sync/__pycache__/client.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/sync/__pycache__/connection.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/sync/__pycache__/messages.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/sync/__pycache__/router.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/sync/__pycache__/server.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/sync/__pycache__/utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/sync/client.py",
+    "lib/python3.15/site-packages/websockets/sync/connection.py",
+    "lib/python3.15/site-packages/websockets/sync/messages.py",
+    "lib/python3.15/site-packages/websockets/sync/router.py",
+    "lib/python3.15/site-packages/websockets/sync/server.py",
+    "lib/python3.15/site-packages/websockets/sync/utils.py",
+    "lib/python3.15/site-packages/websockets/trio/__init__.py",
+    "lib/python3.15/site-packages/websockets/trio/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/trio/__pycache__/client.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/trio/__pycache__/connection.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/trio/__pycache__/messages.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/trio/__pycache__/router.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/trio/__pycache__/server.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/trio/__pycache__/utils.cpython-315.pyc",
+    "lib/python3.15/site-packages/websockets/trio/client.py",
+    "lib/python3.15/site-packages/websockets/trio/connection.py",
+    "lib/python3.15/site-packages/websockets/trio/messages.py",
+    "lib/python3.15/site-packages/websockets/trio/router.py",
+    "lib/python3.15/site-packages/websockets/trio/server.py",
+    "lib/python3.15/site-packages/websockets/trio/utils.py",
+    "lib/python3.15/site-packages/websockets/typing.py",
+    "lib/python3.15/site-packages/websockets/uri.py",
+    "lib/python3.15/site-packages/websockets/utils.py",
+    "lib/python3.15/site-packages/websockets/version.py",
+    "lib/python3.15/site-packages/websockets-17.4.dist-info/INSTALLER",
+    "lib/python3.15/site-packages/websockets-17.4.dist-info/METADATA",
+    "lib/python3.15/site-packages/websockets-17.4.dist-info/RECORD",
+    "lib/python3.15/site-packages/websockets-17.4.dist-info/REQUESTED",
+    "lib/python3.15/site-packages/websockets-17.4.dist-info/WHEEL",
+    "lib/python3.15/site-packages/websockets-17.4.dist-info/direct_url.json",
+    "lib/python3.15/site-packages/websockets-17.4.dist-info/entry_points.txt",
+    "lib/python3.15/site-packages/websockets-17.4.dist-info/licenses/LICENSE",
+    "lib/python3.15/site-packages/websockets-17.4.dist-info/top_level.txt"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "bin/websockets",
+        "prefix_placeholder": "/Users/runner/miniforge3/conda-bld/bld/rattler-build_websockets_h4a77b07_1796087530/host_env_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_placehold_pl",
+        "file_mode": "text",
+        "path_type": "hardlink",
+        "sha256": "72d8a1e25cab183b3f42a18b845b1c36060b08aa7ffb07c109e067b4343a83da",
+        "size_in_bytes": 411,
+        "sha256_in_prefix": "beba528933bee1314306a92a278428db50feac30c2cc61b51e37598cd87522c6"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "b2e98cf4ae1c49da0e002f3d3350237fa823732e5439f06862c06a4ee16f927d",
+        "size_in_bytes": 609,
+        "sha256_in_prefix": "b2e98cf4ae1c49da0e002f3d3350237fa823732e5439f06862c06a4ee16f927d"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/asyncio/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/asyncio/connection.py",
+        "path_type": "hardlink",
+        "sha256": "5df990b7614b125a59db08558e5f1e13d709251d87f80212442d6f6578fa835a",
+        "size_in_bytes": 3348,
+        "sha256_in_prefix": "5df990b7614b125a59db08558e5f1e13d709251d87f80212442d6f6578fa835a"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/asyncio/server.py",
+        "path_type": "hardlink",
+        "sha256": "bf898c19c3daf6a734db532847efc90c717b7a1368e4b476647079e6fb0e084a",
+        "size_in_bytes": 1415,
+        "sha256_in_prefix": "bf898c19c3daf6a734db532847efc90c717b7a1368e4b476647079e6fb0e084a"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/asyncio/test_client.py",
+        "path_type": "hardlink",
+        "sha256": "a8ea108005c776b978bca393ae51066a7cf4fd36134039131204e9ca968e11c6",
+        "size_in_bytes": 51746,
+        "sha256_in_prefix": "a8ea108005c776b978bca393ae51066a7cf4fd36134039131204e9ca968e11c6"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/asyncio/test_connection.py",
+        "path_type": "hardlink",
+        "sha256": "a856beee64779da7bbc9fd3413cd30f10a38b463bdc8c0c14a53292afb4a7665",
+        "size_in_bytes": 64297,
+        "sha256_in_prefix": "a856beee64779da7bbc9fd3413cd30f10a38b463bdc8c0c14a53292afb4a7665"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/asyncio/test_messages.py",
+        "path_type": "hardlink",
+        "sha256": "25bc78bd723bd55961438de0b3da5e25100554e8d621220074357cdd861096ff",
+        "size_in_bytes": 27140,
+        "sha256_in_prefix": "25bc78bd723bd55961438de0b3da5e25100554e8d621220074357cdd861096ff"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/asyncio/test_router.py",
+        "path_type": "hardlink",
+        "sha256": "4b05aceee895140f7f83c5a578fd4f2c0c0f3425b7a3bb7f65fbb3167dd042a7",
+        "size_in_bytes": 8305,
+        "sha256_in_prefix": "4b05aceee895140f7f83c5a578fd4f2c0c0f3425b7a3bb7f65fbb3167dd042a7"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/asyncio/test_server.py",
+        "path_type": "hardlink",
+        "sha256": "d372c25d12425ba60662a11156b463afb8f9a3a3541e6ff9e52491fe0da12efc",
+        "size_in_bytes": 42715,
+        "sha256_in_prefix": "d372c25d12425ba60662a11156b463afb8f9a3a3541e6ff9e52491fe0da12efc"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/asyncio/utils.py",
+        "path_type": "hardlink",
+        "sha256": "c6fb4469e2b6a9c0c3418f68934dad5a707a4aa0155840f878192f4db5baaa4c",
+        "size_in_bytes": 909,
+        "sha256_in_prefix": "c6fb4469e2b6a9c0c3418f68934dad5a707a4aa0155840f878192f4db5baaa4c"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/extensions/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/extensions/test_base.py",
+        "path_type": "hardlink",
+        "sha256": "a3a00a8deb5dd03388c3847d7457f2c433e85aa0d2a4625e415fc4110a80230e",
+        "size_in_bytes": 995,
+        "sha256_in_prefix": "a3a00a8deb5dd03388c3847d7457f2c433e85aa0d2a4625e415fc4110a80230e"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/extensions/test_permessage_deflate.py",
+        "path_type": "hardlink",
+        "sha256": "cae6471ad3b1b9e8cb1956552871b7bebd134d006e47d862c960af05332c05a5",
+        "size_in_bytes": 36312,
+        "sha256_in_prefix": "cae6471ad3b1b9e8cb1956552871b7bebd134d006e47d862c960af05332c05a5"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/extensions/utils.py",
+        "path_type": "hardlink",
+        "sha256": "20fd5617615cb4dc2512eb0773acf765bcdfcd462f7dde6cf58bb98c53a6f816",
+        "size_in_bytes": 2549,
+        "sha256_in_prefix": "20fd5617615cb4dc2512eb0773acf765bcdfcd462f7dde6cf58bb98c53a6f816"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/legacy/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "008e1331c1a7bf8be3f1559e72f776c91312de8db820d7928d355d79fb901950",
+        "size_in_bytes": 259,
+        "sha256_in_prefix": "008e1331c1a7bf8be3f1559e72f776c91312de8db820d7928d355d79fb901950"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/legacy/test_auth.py",
+        "path_type": "hardlink",
+        "sha256": "3cf56369be506d82adaf1e084825cc6aedfad20ea79d02dc033178858f4cf669",
+        "size_in_bytes": 8223,
+        "sha256_in_prefix": "3cf56369be506d82adaf1e084825cc6aedfad20ea79d02dc033178858f4cf669"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/legacy/test_client_server.py",
+        "path_type": "hardlink",
+        "sha256": "4c4e4a7809cb70bb4b3386e0385bc4bd6151f5fe861c85f44716614bb7e32beb",
+        "size_in_bytes": 62235,
+        "sha256_in_prefix": "4c4e4a7809cb70bb4b3386e0385bc4bd6151f5fe861c85f44716614bb7e32beb"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/legacy/test_exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "9f0b0c7c23431c8939bd83e10e07fe7666d0d9a2efd793eb046780a00aaa025f",
+        "size_in_bytes": 757,
+        "sha256_in_prefix": "9f0b0c7c23431c8939bd83e10e07fe7666d0d9a2efd793eb046780a00aaa025f"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/legacy/test_framing.py",
+        "path_type": "hardlink",
+        "sha256": "dd0759bcec3cb569c5b2d73b7c6ead365c276e362a6efff5c37cd8dc998c373c",
+        "size_in_bytes": 9097,
+        "sha256_in_prefix": "dd0759bcec3cb569c5b2d73b7c6ead365c276e362a6efff5c37cd8dc998c373c"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/legacy/test_handshake.py",
+        "path_type": "hardlink",
+        "sha256": "7d1ea0897011e6e8a9c87adc6489b9854004e55a922648aa7ceb58151bda5cba",
+        "size_in_bytes": 6887,
+        "sha256_in_prefix": "7d1ea0897011e6e8a9c87adc6489b9854004e55a922648aa7ceb58151bda5cba"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/legacy/test_http.py",
+        "path_type": "hardlink",
+        "sha256": "f8d8f717b635c7f57e18a63464d5de6c72f493f63de9b66e1ec2c7e6e4d688f0",
+        "size_in_bytes": 6945,
+        "sha256_in_prefix": "f8d8f717b635c7f57e18a63464d5de6c72f493f63de9b66e1ec2c7e6e4d688f0"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/legacy/test_protocol.py",
+        "path_type": "hardlink",
+        "sha256": "b6a35c1210e83a3564426149991a9499e1b9102a50a3577c5d7ca71cce3aee85",
+        "size_in_bytes": 66224,
+        "sha256_in_prefix": "b6a35c1210e83a3564426149991a9499e1b9102a50a3577c5d7ca71cce3aee85"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/legacy/utils.py",
+        "path_type": "hardlink",
+        "sha256": "eaef0cb3542754ea2d85ecf007d2b42e74f05992f39802e94b8a80edcac14ec4",
+        "size_in_bytes": 1989,
+        "sha256_in_prefix": "eaef0cb3542754ea2d85ecf007d2b42e74f05992f39802e94b8a80edcac14ec4"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/maxi_cov.py",
+        "path_type": "hardlink",
+        "sha256": "6b597d4b0f56cfe87a69feeacabbac7edc72c13907b680e142f71baf7bfa0777",
+        "size_in_bytes": 4775,
+        "sha256_in_prefix": "6b597d4b0f56cfe87a69feeacabbac7edc72c13907b680e142f71baf7bfa0777"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/protocol.py",
+        "path_type": "hardlink",
+        "sha256": "f8e48cfa7f4109d2ea8bce7952eb3a14a3ace4e15fd16eb2830b68f454acbcbc",
+        "size_in_bytes": 767,
+        "sha256_in_prefix": "f8e48cfa7f4109d2ea8bce7952eb3a14a3ace4e15fd16eb2830b68f454acbcbc"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/proxy.py",
+        "path_type": "hardlink",
+        "sha256": "e06a4d18eca578d608200fba730e039045b704cb7a5635d183f7378c6d6dedfb",
+        "size_in_bytes": 4804,
+        "sha256_in_prefix": "e06a4d18eca578d608200fba730e039045b704cb7a5635d183f7378c6d6dedfb"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/requirements.txt",
+        "path_type": "hardlink",
+        "sha256": "1d59cc9317cc3fcfd4ed9e0e576bb77ad5d7d079191cd86cc12aa91a36f68be8",
+        "size_in_bytes": 44,
+        "sha256_in_prefix": "1d59cc9317cc3fcfd4ed9e0e576bb77ad5d7d079191cd86cc12aa91a36f68be8"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/sync/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/sync/connection.py",
+        "path_type": "hardlink",
+        "sha256": "695c5483054d934952991e048c7d20f8ca7e9aa7b68ff32e82408f06eef90177",
+        "size_in_bytes": 2923,
+        "sha256_in_prefix": "695c5483054d934952991e048c7d20f8ca7e9aa7b68ff32e82408f06eef90177"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/sync/server.py",
+        "path_type": "hardlink",
+        "sha256": "63a0bfc2f9791a09f3835e059f8dd10e612148fde6181b6fe37f7ad54cdb04cf",
+        "size_in_bytes": 2477,
+        "sha256_in_prefix": "63a0bfc2f9791a09f3835e059f8dd10e612148fde6181b6fe37f7ad54cdb04cf"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/sync/test_client.py",
+        "path_type": "hardlink",
+        "sha256": "b2698f02f16ba8fba64b30c64a2687bbf41f7ca4d7f051cb9e4ac1dc9e12d221",
+        "size_in_bytes": 52431,
+        "sha256_in_prefix": "b2698f02f16ba8fba64b30c64a2687bbf41f7ca4d7f051cb9e4ac1dc9e12d221"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/sync/test_connection.py",
+        "path_type": "hardlink",
+        "sha256": "43e55e7a70492a8b502fca8cc68fb6e0d6843c899fa2a216e67d1e5b4a357899",
+        "size_in_bytes": 51954,
+        "sha256_in_prefix": "43e55e7a70492a8b502fca8cc68fb6e0d6843c899fa2a216e67d1e5b4a357899"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/sync/test_messages.py",
+        "path_type": "hardlink",
+        "sha256": "201cfe813ce410bb2aa3454b09a926e00276ac0a3c2a2a45fb4c933731695da8",
+        "size_in_bytes": 23940,
+        "sha256_in_prefix": "201cfe813ce410bb2aa3454b09a926e00276ac0a3c2a2a45fb4c933731695da8"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/sync/test_router.py",
+        "path_type": "hardlink",
+        "sha256": "de5b68e44067a3d9853c7ac8e6512519176b91d8b3cf3af70353dfe6d4fcbe19",
+        "size_in_bytes": 6460,
+        "sha256_in_prefix": "de5b68e44067a3d9853c7ac8e6512519176b91d8b3cf3af70353dfe6d4fcbe19"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/sync/test_server.py",
+        "path_type": "hardlink",
+        "sha256": "2fd88fc79bb8946a173207e95d33406e83cb5ab207a808535b07dcd057b5bd1b",
+        "size_in_bytes": 32282,
+        "sha256_in_prefix": "2fd88fc79bb8946a173207e95d33406e83cb5ab207a808535b07dcd057b5bd1b"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/sync/test_utils.py",
+        "path_type": "hardlink",
+        "sha256": "6a5330222268a54b68fff9fa04c4edec9f88970a8fb42c3c7d0837fafb5b6087",
+        "size_in_bytes": 1115,
+        "sha256_in_prefix": "6a5330222268a54b68fff9fa04c4edec9f88970a8fb42c3c7d0837fafb5b6087"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/sync/utils.py",
+        "path_type": "hardlink",
+        "sha256": "1f5828f29d36d9cd3e0eeeac1565011fae25e82d0dfcc7db2d029f2a1cdc1470",
+        "size_in_bytes": 706,
+        "sha256_in_prefix": "1f5828f29d36d9cd3e0eeeac1565011fae25e82d0dfcc7db2d029f2a1cdc1470"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_auth.py",
+        "path_type": "hardlink",
+        "sha256": "ca0b39375fafe14874a8482732ce64c3e02a30a972ac6a18b3c0bb5ed74a1ce7",
+        "size_in_bytes": 571,
+        "sha256_in_prefix": "ca0b39375fafe14874a8482732ce64c3e02a30a972ac6a18b3c0bb5ed74a1ce7"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_cli.py",
+        "path_type": "hardlink",
+        "sha256": "00ad2f750768d04d40a783f3f090510a331eb218a4c3a4ddbcc2bb59d3289bb3",
+        "size_in_bytes": 5527,
+        "sha256_in_prefix": "00ad2f750768d04d40a783f3f090510a331eb218a4c3a4ddbcc2bb59d3289bb3"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_client.py",
+        "path_type": "hardlink",
+        "sha256": "74f67b4e054ad88c9cfcb2ef48d942fa615c0ab8d0297d1849238342382a3b31",
+        "size_in_bytes": 27075,
+        "sha256_in_prefix": "74f67b4e054ad88c9cfcb2ef48d942fa615c0ab8d0297d1849238342382a3b31"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_connection.py",
+        "path_type": "hardlink",
+        "sha256": "3dd1a996adf728841521907cf0735d8660100deeb72553748cd479fe35336cd0",
+        "size_in_bytes": 519,
+        "sha256_in_prefix": "3dd1a996adf728841521907cf0735d8660100deeb72553748cd479fe35336cd0"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_datastructures.py",
+        "path_type": "hardlink",
+        "sha256": "cafe27e583cffccb25cc4e1bedd61c4187e904055297bbf29ce294e94685b66c",
+        "size_in_bytes": 8317,
+        "sha256_in_prefix": "cafe27e583cffccb25cc4e1bedd61c4187e904055297bbf29ce294e94685b66c"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "989d1f7032d457875b06fc1b15146aed5cfabc2f52361bd00ce137e6efb1db8b",
+        "size_in_bytes": 9601,
+        "sha256_in_prefix": "989d1f7032d457875b06fc1b15146aed5cfabc2f52361bd00ce137e6efb1db8b"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_exports.py",
+        "path_type": "hardlink",
+        "sha256": "99e5ae34ef621dc5ee0e33ec171a97c8b05fa456f8d61b0daf20f55c1feedfc7",
+        "size_in_bytes": 1230,
+        "sha256_in_prefix": "99e5ae34ef621dc5ee0e33ec171a97c8b05fa456f8d61b0daf20f55c1feedfc7"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_frames.py",
+        "path_type": "hardlink",
+        "sha256": "393cd25e276719af6b07503e123a76bdc5e83216111529b7b9041ea5ed746e7d",
+        "size_in_bytes": 16272,
+        "sha256_in_prefix": "393cd25e276719af6b07503e123a76bdc5e83216111529b7b9041ea5ed746e7d"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_headers.py",
+        "path_type": "hardlink",
+        "sha256": "62ab476c8ca2ef71cecfec222f67f3999adc40e8aa58828bc67ab84b81211a0b",
+        "size_in_bytes": 9452,
+        "sha256_in_prefix": "62ab476c8ca2ef71cecfec222f67f3999adc40e8aa58828bc67ab84b81211a0b"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_http11.py",
+        "path_type": "hardlink",
+        "sha256": "bf58daa8a44de442d653526dbf642d5edab097a8da6477cab8699708d39f821b",
+        "size_in_bytes": 18904,
+        "sha256_in_prefix": "bf58daa8a44de442d653526dbf642d5edab097a8da6477cab8699708d39f821b"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_imports.py",
+        "path_type": "hardlink",
+        "sha256": "2b539bcc62aed20d0638bcef8d67f4f75d159544da27c93ad6be2eac5ecce2cb",
+        "size_in_bytes": 1717,
+        "sha256_in_prefix": "2b539bcc62aed20d0638bcef8d67f4f75d159544da27c93ad6be2eac5ecce2cb"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_localhost.cnf",
+        "path_type": "hardlink",
+        "sha256": "0835886b2d512f5b93b2bf3b9e93b5efb97c06ddb33d991aab93a19f91fe149b",
+        "size_in_bytes": 298,
+        "sha256_in_prefix": "0835886b2d512f5b93b2bf3b9e93b5efb97c06ddb33d991aab93a19f91fe149b"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_localhost.pem",
+        "path_type": "hardlink",
+        "sha256": "4ecefa0bc9ba680172b978982b93e1aac612d69aefbbe077d2ff8143fc2b5ea7",
+        "size_in_bytes": 2989,
+        "sha256_in_prefix": "4ecefa0bc9ba680172b978982b93e1aac612d69aefbbe077d2ff8143fc2b5ea7"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_protocol.py",
+        "path_type": "hardlink",
+        "sha256": "630d9d526f09ea8c2f23c88945ae7f8ea634e3c633049f6057ca36919b404763",
+        "size_in_bytes": 74644,
+        "sha256_in_prefix": "630d9d526f09ea8c2f23c88945ae7f8ea634e3c633049f6057ca36919b404763"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_proxy.py",
+        "path_type": "hardlink",
+        "sha256": "0e324dde7253153e84ffd6936aec03577824c8f1e75af5f1f7332463a19fe5ff",
+        "size_in_bytes": 6568,
+        "sha256_in_prefix": "0e324dde7253153e84ffd6936aec03577824c8f1e75af5f1f7332463a19fe5ff"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_server.py",
+        "path_type": "hardlink",
+        "sha256": "291204a38eb4e25007e7c14921b2b07dc1cb484362bdca03c27b72ab45f16bc0",
+        "size_in_bytes": 41696,
+        "sha256_in_prefix": "291204a38eb4e25007e7c14921b2b07dc1cb484362bdca03c27b72ab45f16bc0"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_streams.py",
+        "path_type": "hardlink",
+        "sha256": "daf3731665a8c811079b8f828d3bfdd6724bde2cb7ede673b545850a730eb774",
+        "size_in_bytes": 7203,
+        "sha256_in_prefix": "daf3731665a8c811079b8f828d3bfdd6724bde2cb7ede673b545850a730eb774"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_uri.py",
+        "path_type": "hardlink",
+        "sha256": "95d33da44805d6bf119310f9f8a87a02148989d3c2c8803d2189fc7a352e76ca",
+        "size_in_bytes": 2645,
+        "sha256_in_prefix": "95d33da44805d6bf119310f9f8a87a02148989d3c2c8803d2189fc7a352e76ca"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/test_utils.py",
+        "path_type": "hardlink",
+        "sha256": "7e1ee5d5f9a4c783c79af367b8c99909c39497ca00ce0dab38d339db4aba871a",
+        "size_in_bytes": 4837,
+        "sha256_in_prefix": "7e1ee5d5f9a4c783c79af367b8c99909c39497ca00ce0dab38d339db4aba871a"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/trio/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/trio/connection.py",
+        "path_type": "hardlink",
+        "sha256": "3ec7ede2155ed88edc17565a54e749206f15ba25942e7217ad52e6c09cce116c",
+        "size_in_bytes": 3161,
+        "sha256_in_prefix": "3ec7ede2155ed88edc17565a54e749206f15ba25942e7217ad52e6c09cce116c"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/trio/server.py",
+        "path_type": "hardlink",
+        "sha256": "c31ab40fd38d6ebb0761ecb8809e4e58b1aae5108186738510a10c0b6ecb08a6",
+        "size_in_bytes": 2355,
+        "sha256_in_prefix": "c31ab40fd38d6ebb0761ecb8809e4e58b1aae5108186738510a10c0b6ecb08a6"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/trio/test_client.py",
+        "path_type": "hardlink",
+        "sha256": "a2e7d7047457dc3b5f4888567daa6e1b5cb78de2b1dcd04c4abfa0b2d6a81407",
+        "size_in_bytes": 48825,
+        "sha256_in_prefix": "a2e7d7047457dc3b5f4888567daa6e1b5cb78de2b1dcd04c4abfa0b2d6a81407"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/trio/test_connection.py",
+        "path_type": "hardlink",
+        "sha256": "1439f850458304c216156c02306040e05a46af1c9aa2c7e0bbbba8bd0c4b6d89",
+        "size_in_bytes": 62732,
+        "sha256_in_prefix": "1439f850458304c216156c02306040e05a46af1c9aa2c7e0bbbba8bd0c4b6d89"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/trio/test_messages.py",
+        "path_type": "hardlink",
+        "sha256": "8cc5802c226ba61fae88e7ff0a1fea6820fcab84e25497e657bf9e83e7cc81ce",
+        "size_in_bytes": 26162,
+        "sha256_in_prefix": "8cc5802c226ba61fae88e7ff0a1fea6820fcab84e25497e657bf9e83e7cc81ce"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/trio/test_router.py",
+        "path_type": "hardlink",
+        "sha256": "ead17795c029744f0563aa9a57810e5dc9d87b02838d864bce14e23147e7a931",
+        "size_in_bytes": 7144,
+        "sha256_in_prefix": "ead17795c029744f0563aa9a57810e5dc9d87b02838d864bce14e23147e7a931"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/trio/test_server.py",
+        "path_type": "hardlink",
+        "sha256": "b17a00beca0290026cc9bb364d2d6f6508b926dac78a43989506d8d3bda23899",
+        "size_in_bytes": 35929,
+        "sha256_in_prefix": "b17a00beca0290026cc9bb364d2d6f6508b926dac78a43989506d8d3bda23899"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/trio/test_utils.py",
+        "path_type": "hardlink",
+        "sha256": "629b7c37d795f5eea0e525acef6c36df12c472d077b294560880539797964f07",
+        "size_in_bytes": 1123,
+        "sha256_in_prefix": "629b7c37d795f5eea0e525acef6c36df12c472d077b294560880539797964f07"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/trio/utils.py",
+        "path_type": "hardlink",
+        "sha256": "f4696a36b7f3852b3082ff8675c9a58fc29fa40105fc433d70fd7d2990498b38",
+        "size_in_bytes": 2136,
+        "sha256_in_prefix": "f4696a36b7f3852b3082ff8675c9a58fc29fa40105fc433d70fd7d2990498b38"
+      },
+      {
+        "_path": "etc/conda/test-files/websockets/1/src/tests/utils.py",
+        "path_type": "hardlink",
+        "sha256": "924cb4b838d1b13c9709d89b45b07c0fd784aa3e985c78a35a22d64b5967d3b1",
+        "size_in_bytes": 4772,
+        "sha256_in_prefix": "924cb4b838d1b13c9709d89b45b07c0fd784aa3e985c78a35a22d64b5967d3b1"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "96901d1c200b5df20d9b2443b4ee68a51b69155ca13fbbab9b18a4ca3e3fbad1",
+        "size_in_bytes": 7547,
+        "sha256_in_prefix": "96901d1c200b5df20d9b2443b4ee68a51b69155ca13fbbab9b18a4ca3e3fbad1"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__main__.py",
+        "path_type": "hardlink",
+        "sha256": "c2ee4ddb093c9af060cafaf68219907f8a6b7b301ed3f8bea75db7555adec987",
+        "size_in_bytes": 62,
+        "sha256_in_prefix": "c2ee4ddb093c9af060cafaf68219907f8a6b7b301ed3f8bea75db7555adec987"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "46b890dbdaf13daf5c387988366d07b5c72288af1d7883d26b01ad5bed5f69b6",
+        "size_in_bytes": 5786,
+        "sha256_in_prefix": "46b890dbdaf13daf5c387988366d07b5c72288af1d7883d26b01ad5bed5f69b6"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/__main__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "817981f2fcbf6925d9124e2944ebc3011b2b1e8238426a47bc5b1e3426d3480d",
+        "size_in_bytes": 517,
+        "sha256_in_prefix": "817981f2fcbf6925d9124e2944ebc3011b2b1e8238426a47bc5b1e3426d3480d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/auth.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "dbd93195e4012b4ef944e0703050a4fd106140703e9d19573c0b2699499e6eed",
+        "size_in_bytes": 1045,
+        "sha256_in_prefix": "dbd93195e4012b4ef944e0703050a4fd106140703e9d19573c0b2699499e6eed"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/cli.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "17c8cc6ce48c8452e90a580cb78d5b2690aac574e6302365799858781878dbb6",
+        "size_in_bytes": 10636,
+        "sha256_in_prefix": "17c8cc6ce48c8452e90a580cb78d5b2690aac574e6302365799858781878dbb6"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/client.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "409166fc80fead8b984861e7ef0ecec0bd2585b17f323cafafc0f2176d229458",
+        "size_in_bytes": 20748,
+        "sha256_in_prefix": "409166fc80fead8b984861e7ef0ecec0bd2585b17f323cafafc0f2176d229458"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/connection.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "6efa448b2edb73426bec5cfae532e43c1342398b486381baa2065845b3f0bedb",
+        "size_in_bytes": 772,
+        "sha256_in_prefix": "6efa448b2edb73426bec5cfae532e43c1342398b486381baa2065845b3f0bedb"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/datastructures.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "fa2232698e7d9d43f899b0d4a3a49d9e21e02ecfc5f02ce73298512e7dbfb70e",
+        "size_in_bytes": 14371,
+        "sha256_in_prefix": "fa2232698e7d9d43f899b0d4a3a49d9e21e02ecfc5f02ce73298512e7dbfb70e"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/exceptions.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "30189b989cad3c8aa2ec48e41a48bde1be20c4af9ad6f44dd8d25a4f4b27b727",
+        "size_in_bytes": 26956,
+        "sha256_in_prefix": "30189b989cad3c8aa2ec48e41a48bde1be20c4af9ad6f44dd8d25a4f4b27b727"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/frames.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "7df0314028f7d05c1ce8316ec4e66729e7bbb03e74af334fb08a5fb87768e259",
+        "size_in_bytes": 21766,
+        "sha256_in_prefix": "7df0314028f7d05c1ce8316ec4e66729e7bbb03e74af334fb08a5fb87768e259"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/headers.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "adc492db75d588e59dbe21672afe7f26410587bc5068ccd618f396917252ab61",
+        "size_in_bytes": 22137,
+        "sha256_in_prefix": "adc492db75d588e59dbe21672afe7f26410587bc5068ccd618f396917252ab61"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/http11.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "f5b7b650c421113cdc9e4f9e82ca0f1019b3568527ae3a9ac1d72b6516511630",
+        "size_in_bytes": 19261,
+        "sha256_in_prefix": "f5b7b650c421113cdc9e4f9e82ca0f1019b3568527ae3a9ac1d72b6516511630"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/imports.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "64264117ab6dcb85fe329f0e067e0038ee37201b4e7f8b78c686fc3f508fe068",
+        "size_in_bytes": 4354,
+        "sha256_in_prefix": "64264117ab6dcb85fe329f0e067e0038ee37201b4e7f8b78c686fc3f508fe068"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/protocol.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "93c32651533207672d83809fc9ca521f2748e441471d4879e736fb2f08f5242c",
+        "size_in_bytes": 29560,
+        "sha256_in_prefix": "93c32651533207672d83809fc9ca521f2748e441471d4879e736fb2f08f5242c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/proxy.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "02ac281cc75f7b80fd44e15fecb4d0734064c9f410720d31f912f2e1c126ef87",
+        "size_in_bytes": 6756,
+        "sha256_in_prefix": "02ac281cc75f7b80fd44e15fecb4d0734064c9f410720d31f912f2e1c126ef87"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/server.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "c4d23b3682ec82f8db0b6e26dcadc0e3f7ce2ebea30601377791574c8b7fac13",
+        "size_in_bytes": 27880,
+        "sha256_in_prefix": "c4d23b3682ec82f8db0b6e26dcadc0e3f7ce2ebea30601377791574c8b7fac13"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/streams.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "7e147c16e819a705e66f51fb8cbac40133beff558934a21ee60a1044bc24a2ea",
+        "size_in_bytes": 7139,
+        "sha256_in_prefix": "7e147c16e819a705e66f51fb8cbac40133beff558934a21ee60a1044bc24a2ea"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/typing.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "b6db4bc9e69f591bae1dfd20ef9ba6a2b5f6b313f1af9a8378bbf6901b19297c",
+        "size_in_bytes": 1706,
+        "sha256_in_prefix": "b6db4bc9e69f591bae1dfd20ef9ba6a2b5f6b313f1af9a8378bbf6901b19297c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/uri.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "d946119378c0f66429cc114029ae6aa394b4e4a99884697837808a4af4c134fc",
+        "size_in_bytes": 4950,
+        "sha256_in_prefix": "d946119378c0f66429cc114029ae6aa394b4e4a99884697837808a4af4c134fc"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/utils.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "e3e6f358d9899ac014a9668af463ea0eeb1c95374f8a7785033d4eae804f23aa",
+        "size_in_bytes": 4176,
+        "sha256_in_prefix": "e3e6f358d9899ac014a9668af463ea0eeb1c95374f8a7785033d4eae804f23aa"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/__pycache__/version.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "1c72630fbb296b24348d7900ae9ee3e60e58b3a9903f1d2e39ed9d1cf17ab443",
+        "size_in_bytes": 3603,
+        "sha256_in_prefix": "1c72630fbb296b24348d7900ae9ee3e60e58b3a9903f1d2e39ed9d1cf17ab443"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/asyncio/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/asyncio/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "297bc6a0b61fe1bdcd0a55a3bfdb726e6182037ca58903b64e713b8a6c32137b",
+        "size_in_bytes": 419,
+        "sha256_in_prefix": "297bc6a0b61fe1bdcd0a55a3bfdb726e6182037ca58903b64e713b8a6c32137b"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/asyncio/__pycache__/client.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "240613b27851a8c1da8167b1e232f13dd9a498aa7ce3fc28a71797300bbf9531",
+        "size_in_bytes": 37350,
+        "sha256_in_prefix": "240613b27851a8c1da8167b1e232f13dd9a498aa7ce3fc28a71797300bbf9531"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/asyncio/__pycache__/connection.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "833476b672f3d146c4c554bafe45ac6f2f01a2ba17ecab28d3f228b424ae52d3",
+        "size_in_bytes": 60781,
+        "sha256_in_prefix": "833476b672f3d146c4c554bafe45ac6f2f01a2ba17ecab28d3f228b424ae52d3"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/asyncio/__pycache__/messages.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "591a04358e0a783697c5c607e5eb51e597223faee4770f05d53732c13d39676c",
+        "size_in_bytes": 17134,
+        "sha256_in_prefix": "591a04358e0a783697c5c607e5eb51e597223faee4770f05d53732c13d39676c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/asyncio/__pycache__/router.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "a1801d97957e146fabc77dc7e42ac32ed583cb7d2dc8d82f867af09856027bc9",
+        "size_in_bytes": 10875,
+        "sha256_in_prefix": "a1801d97957e146fabc77dc7e42ac32ed583cb7d2dc8d82f867af09856027bc9"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/asyncio/__pycache__/server.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "2ff09753427ff61a78958dd1d50372625f35d14d279db5a1fcf333f24a69cb12",
+        "size_in_bytes": 43072,
+        "sha256_in_prefix": "2ff09753427ff61a78958dd1d50372625f35d14d279db5a1fcf333f24a69cb12"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/asyncio/client.py",
+        "path_type": "hardlink",
+        "sha256": "581192ec6ae3781ac4968b6ec38e64502ff1acfe38f72ba2a7d4c2066d7216b1",
+        "size_in_bytes": 30666,
+        "sha256_in_prefix": "581192ec6ae3781ac4968b6ec38e64502ff1acfe38f72ba2a7d4c2066d7216b1"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/asyncio/connection.py",
+        "path_type": "hardlink",
+        "sha256": "115ae298e176d5fe06132fee86147ccd98466ff0c7956e2305166ac8e3dcb06e",
+        "size_in_bytes": 49819,
+        "sha256_in_prefix": "115ae298e176d5fe06132fee86147ccd98466ff0c7956e2305166ac8e3dcb06e"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/asyncio/messages.py",
+        "path_type": "hardlink",
+        "sha256": "ab9bc4bd8b8c9dbd45ffc56fd8fa6b9bc979d73dd4727329e417858ad1bfa6e6",
+        "size_in_bytes": 11414,
+        "sha256_in_prefix": "ab9bc4bd8b8c9dbd45ffc56fd8fa6b9bc979d73dd4727329e417858ad1bfa6e6"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/asyncio/router.py",
+        "path_type": "hardlink",
+        "sha256": "2453543482e4001e4ff5fb7a3cba2035a66aea9f765b3d7dbc89717f1d434e58",
+        "size_in_bytes": 7783,
+        "sha256_in_prefix": "2453543482e4001e4ff5fb7a3cba2035a66aea9f765b3d7dbc89717f1d434e58"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/asyncio/server.py",
+        "path_type": "hardlink",
+        "sha256": "df978af9c191841999655480f71d062bc4c6b92e0095ba3d5b6503ec7aff46d2",
+        "size_in_bytes": 34547,
+        "sha256_in_prefix": "df978af9c191841999655480f71d062bc4c6b92e0095ba3d5b6503ec7aff46d2"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/auth.py",
+        "path_type": "hardlink",
+        "sha256": "53f2709a7e7d65143a11e7293af322cd0086fd96c0be051fd6293b85a6510b77",
+        "size_in_bytes": 568,
+        "sha256_in_prefix": "53f2709a7e7d65143a11e7293af322cd0086fd96c0be051fd6293b85a6510b77"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/cli.py",
+        "path_type": "hardlink",
+        "sha256": "7d87f462aad6231fe224303e45675cce1e6f8cef69e99c59be613beb56d4420d",
+        "size_in_bytes": 6892,
+        "sha256_in_prefix": "7d87f462aad6231fe224303e45675cce1e6f8cef69e99c59be613beb56d4420d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/client.py",
+        "path_type": "hardlink",
+        "sha256": "eaf4e66220a92297bc794adc98494e63ea0aae21fa394c72a7e846a535af3cc7",
+        "size_in_bytes": 16140,
+        "sha256_in_prefix": "eaf4e66220a92297bc794adc98494e63ea0aae21fa394c72a7e846a535af3cc7"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/connection.py",
+        "path_type": "hardlink",
+        "sha256": "38b88c56435ddb9ffceac07c43b0ab0b00685f2f6703438281d80b440f16511f",
+        "size_in_bytes": 323,
+        "sha256_in_prefix": "38b88c56435ddb9ffceac07c43b0ab0b00685f2f6703438281d80b440f16511f"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/datastructures.py",
+        "path_type": "hardlink",
+        "sha256": "5c64efbe015d6527af355fd3ebe2e8f83c66d951f125c80a9789750cd43a7d4f",
+        "size_in_bytes": 7238,
+        "sha256_in_prefix": "5c64efbe015d6527af355fd3ebe2e8f83c66d951f125c80a9789750cd43a7d4f"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "18783b89d7eb01220a2236152ab86321fa6ddb1deed351e2b6d22ef35e33124e",
+        "size_in_bytes": 14623,
+        "sha256_in_prefix": "18783b89d7eb01220a2236152ab86321fa6ddb1deed351e2b6d22ef35e33124e"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/extensions/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "42466cc5a255965552a75ba1743e6e3c689b75bc7fd3dd46ad555f4b92d7729c",
+        "size_in_bytes": 98,
+        "sha256_in_prefix": "42466cc5a255965552a75ba1743e6e3c689b75bc7fd3dd46ad555f4b92d7729c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/extensions/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "80aeaf58c464ba900a39718f2ba5d78e91ca250d6d2048c4a841e3a714f14dc6",
+        "size_in_bytes": 533,
+        "sha256_in_prefix": "80aeaf58c464ba900a39718f2ba5d78e91ca250d6d2048c4a841e3a714f14dc6"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/extensions/__pycache__/base.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "7a83f17947f1a9653db2e425e8703068d59dfb96ddf4154a6490dde387d89e66",
+        "size_in_bytes": 4829,
+        "sha256_in_prefix": "7a83f17947f1a9653db2e425e8703068d59dfb96ddf4154a6490dde387d89e66"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/extensions/__pycache__/permessage_deflate.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "3f1f1916996566a097fd87bf2038c9fb0b97be26adafc6f088ad7718b9dff587",
+        "size_in_bytes": 23255,
+        "sha256_in_prefix": "3f1f1916996566a097fd87bf2038c9fb0b97be26adafc6f088ad7718b9dff587"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/extensions/base.py",
+        "path_type": "hardlink",
+        "sha256": "24d7f2939e370bb56e3c7d103a86e2a8aa06af38c920b8deeaccf920bbce3e5e",
+        "size_in_bytes": 2903,
+        "sha256_in_prefix": "24d7f2939e370bb56e3c7d103a86e2a8aa06af38c920b8deeaccf920bbce3e5e"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/extensions/permessage_deflate.py",
+        "path_type": "hardlink",
+        "sha256": "d97d5fdd3e47b8e4176d89e61d7f8c937ab5b76d67f94fc585f8d2ea81c189bc",
+        "size_in_bytes": 26569,
+        "sha256_in_prefix": "d97d5fdd3e47b8e4176d89e61d7f8c937ab5b76d67f94fc585f8d2ea81c189bc"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/frames.py",
+        "path_type": "hardlink",
+        "sha256": "62cb106e8c23dbadf19bb5e74006a18dc4650381ddcb5592058b61b1fc7c10fb",
+        "size_in_bytes": 17486,
+        "sha256_in_prefix": "62cb106e8c23dbadf19bb5e74006a18dc4650381ddcb5592058b61b1fc7c10fb"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/headers.py",
+        "path_type": "hardlink",
+        "sha256": "c7f645f6743ec5190c351e78072373cf1f06b11812ac97e8093a7b7f165c9912",
+        "size_in_bytes": 16300,
+        "sha256_in_prefix": "c7f645f6743ec5190c351e78072373cf1f06b11812ac97e8093a7b7f165c9912"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/http11.py",
+        "path_type": "hardlink",
+        "sha256": "da6463e1f27f1e37b2c517d4b607f94ed917c29fcc874a1640b38e6496249d07",
+        "size_in_bytes": 18636,
+        "sha256_in_prefix": "da6463e1f27f1e37b2c517d4b607f94ed917c29fcc874a1640b38e6496249d07"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/imports.py",
+        "path_type": "hardlink",
+        "sha256": "4ff07d4d4987a1c78a310f8f36985d410007d97771031c1240d790120a882e41",
+        "size_in_bytes": 2795,
+        "sha256_in_prefix": "4ff07d4d4987a1c78a310f8f36985d410007d97771031c1240d790120a882e41"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "c10e7344810d1944bfe5e28d017f42444ef1d53c0a6a92a29ab40515637d4b1b",
+        "size_in_bytes": 276,
+        "sha256_in_prefix": "c10e7344810d1944bfe5e28d017f42444ef1d53c0a6a92a29ab40515637d4b1b"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "54c17c992312949d32ba797043081293738e9c7ec88abb61fa7c5a5ce2b24143",
+        "size_in_bytes": 701,
+        "sha256_in_prefix": "54c17c992312949d32ba797043081293738e9c7ec88abb61fa7c5a5ce2b24143"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/__pycache__/auth.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "116c16c5fde481d05e16256e7a64e132e826fa7e15bb88b64bbe484d65f2c1f4",
+        "size_in_bytes": 9168,
+        "sha256_in_prefix": "116c16c5fde481d05e16256e7a64e132e826fa7e15bb88b64bbe484d65f2c1f4"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/__pycache__/client.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "efbea86b2c71fb7db52cedbb2b8831048e6c1ee1b2e36c31106f8db53d16ce0d",
+        "size_in_bytes": 31039,
+        "sha256_in_prefix": "efbea86b2c71fb7db52cedbb2b8831048e6c1ee1b2e36c31106f8db53d16ce0d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/__pycache__/exceptions.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "e3456e17ecfe48be78fe06495480c46a014487255fbcfa420d89daa7425f8006",
+        "size_in_bytes": 4688,
+        "sha256_in_prefix": "e3456e17ecfe48be78fe06495480c46a014487255fbcfa420d89daa7425f8006"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/__pycache__/framing.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "d79887ca4ab3caac55d08de28353722d47325052610c43b52127a0f9904e6e6e",
+        "size_in_bytes": 9874,
+        "sha256_in_prefix": "d79887ca4ab3caac55d08de28353722d47325052610c43b52127a0f9904e6e6e"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/__pycache__/handshake.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "2b7288450e250ba87ee6edda4e69b861f7b414ff9b3d5398e301d5389e719f8b",
+        "size_in_bytes": 7437,
+        "sha256_in_prefix": "2b7288450e250ba87ee6edda4e69b861f7b414ff9b3d5398e301d5389e719f8b"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/__pycache__/http.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "67df74b18be8d5b1e99c1cea334a8379515fc4afc19ea76b8de527b757d310d7",
+        "size_in_bytes": 8778,
+        "sha256_in_prefix": "67df74b18be8d5b1e99c1cea334a8379515fc4afc19ea76b8de527b757d310d7"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/__pycache__/protocol.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "af4d3bfad3ed14182d28a09ca26ed6f92aafe9a700c1b03c87058cadd70d41d2",
+        "size_in_bytes": 72407,
+        "sha256_in_prefix": "af4d3bfad3ed14182d28a09ca26ed6f92aafe9a700c1b03c87058cadd70d41d2"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/__pycache__/server.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "17f96aef6582850ea197f0822b7e19467a13af2dffc2c82d0838860d09cc722d",
+        "size_in_bytes": 51562,
+        "sha256_in_prefix": "17f96aef6582850ea197f0822b7e19467a13af2dffc2c82d0838860d09cc722d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/auth.py",
+        "path_type": "hardlink",
+        "sha256": "0dc41c09279578ff7725c1fcbc5584d072092fe5fe7f6dcb6740ec2696afd52a",
+        "size_in_bytes": 6531,
+        "sha256_in_prefix": "0dc41c09279578ff7725c1fcbc5584d072092fe5fe7f6dcb6740ec2696afd52a"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/client.py",
+        "path_type": "hardlink",
+        "sha256": "e6826ead47333dd7578bc45d7b97c0da10f7578a67bfffd9eb8a514573fa1c1b",
+        "size_in_bytes": 27226,
+        "sha256_in_prefix": "e6826ead47333dd7578bc45d7b97c0da10f7578a67bfffd9eb8a514573fa1c1b"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/exceptions.py",
+        "path_type": "hardlink",
+        "sha256": "562123a684f4f5fcf1fd9a9fd1a3460d5b510cd8d768ec3481d0ad6b72e48c57",
+        "size_in_bytes": 1924,
+        "sha256_in_prefix": "562123a684f4f5fcf1fd9a9fd1a3460d5b510cd8d768ec3481d0ad6b72e48c57"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/framing.py",
+        "path_type": "hardlink",
+        "sha256": "6f4c0cc7cdd74c85d56683bad299770226ca1db4250dbeeb040ca114491a3029",
+        "size_in_bytes": 6374,
+        "sha256_in_prefix": "6f4c0cc7cdd74c85d56683bad299770226ca1db4250dbeeb040ca114491a3029"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/handshake.py",
+        "path_type": "hardlink",
+        "sha256": "d8dcebe40376c6f0c2e4474d3fe901de539cac069436562e8fffa1aff8efee93",
+        "size_in_bytes": 5285,
+        "sha256_in_prefix": "d8dcebe40376c6f0c2e4474d3fe901de539cac069436562e8fffa1aff8efee93"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/http.py",
+        "path_type": "hardlink",
+        "sha256": "e51bb9a87d5dc09f440c0879f82089688eca021ae4e63edf554ffadf2e4a7de2",
+        "size_in_bytes": 7151,
+        "sha256_in_prefix": "e51bb9a87d5dc09f440c0879f82089688eca021ae4e63edf554ffadf2e4a7de2"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/protocol.py",
+        "path_type": "hardlink",
+        "sha256": "544de39900bdd9e18df03beb8976e65bfa126b45cbb1bcad7c2d804ae4f61b74",
+        "size_in_bytes": 64016,
+        "sha256_in_prefix": "544de39900bdd9e18df03beb8976e65bfa126b45cbb1bcad7c2d804ae4f61b74"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/legacy/server.py",
+        "path_type": "hardlink",
+        "sha256": "8529389c54ec23778c45bbb925c2388177a2f546f0d3b452ad28ed2f878cda07",
+        "size_in_bytes": 44835,
+        "sha256_in_prefix": "8529389c54ec23778c45bbb925c2388177a2f546f0d3b452ad28ed2f878cda07"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/protocol.py",
+        "path_type": "hardlink",
+        "sha256": "356dcca7cf7a459bccc7c6bfda3a67135eff3c609506b6cd137cf32f4f8cbc5e",
+        "size_in_bytes": 27286,
+        "sha256_in_prefix": "356dcca7cf7a459bccc7c6bfda3a67135eff3c609506b6cd137cf32f4f8cbc5e"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/proxy.py",
+        "path_type": "hardlink",
+        "sha256": "83276f75aa0972dc7219166e91dd6f2a29aec65e046214f579ef5a3c7aa39193",
+        "size_in_bytes": 4904,
+        "sha256_in_prefix": "83276f75aa0972dc7219166e91dd6f2a29aec65e046214f579ef5a3c7aa39193"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/server.py",
+        "path_type": "hardlink",
+        "sha256": "ee41092f540414ef294c1f74c0fe1f51b9336060dc6e44daee34ef762499b509",
+        "size_in_bytes": 24679,
+        "sha256_in_prefix": "ee41092f540414ef294c1f74c0fe1f51b9336060dc6e44daee34ef762499b509"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/speedups.c",
+        "path_type": "hardlink",
+        "sha256": "bbf767711e0cdfc117e877bf7f36f54d8e83dc791eebb669a072cb85967486f4",
+        "size_in_bytes": 5920,
+        "sha256_in_prefix": "bbf767711e0cdfc117e877bf7f36f54d8e83dc791eebb669a072cb85967486f4"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/speedups.cpython-315-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "9f8d86ac04bfcd0609ef04842834778a47c282dbedf65505788fa401b0499dbe",
+        "size_in_bytes": 69056,
+        "sha256_in_prefix": "9f8d86ac04bfcd0609ef04842834778a47c282dbedf65505788fa401b0499dbe"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/speedups.pyi",
+        "path_type": "hardlink",
+        "sha256": "ba78ef04d83eb96e1cef3fbd396e16892cd993f407d9b2c472360032ea128012",
+        "size_in_bytes": 102,
+        "sha256_in_prefix": "ba78ef04d83eb96e1cef3fbd396e16892cd993f407d9b2c472360032ea128012"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/streams.py",
+        "path_type": "hardlink",
+        "sha256": "ac9ac33522fd872dc42587353c51e3631e2b75dd6f10b0ae6b40b074588737ff",
+        "size_in_bytes": 4610,
+        "sha256_in_prefix": "ac9ac33522fd872dc42587353c51e3631e2b75dd6f10b0ae6b40b074588737ff"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/sync/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/sync/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "86667766ac51b28b0da9efa3c4e569275b7fded06e32e0ae0217d11096f9e2ed",
+        "size_in_bytes": 416,
+        "sha256_in_prefix": "86667766ac51b28b0da9efa3c4e569275b7fded06e32e0ae0217d11096f9e2ed"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/sync/__pycache__/client.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "1a04a74ebc0b1db928fde95246ad7a92388fa7db95761dbd603030ff8986d69d",
+        "size_in_bytes": 47274,
+        "sha256_in_prefix": "1a04a74ebc0b1db928fde95246ad7a92388fa7db95761dbd603030ff8986d69d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/sync/__pycache__/connection.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "416300eccb78fa7ada6c11f4c282352d986c9114dfd9f6856465730b4693a3d5",
+        "size_in_bytes": 55782,
+        "sha256_in_prefix": "416300eccb78fa7ada6c11f4c282352d986c9114dfd9f6856465730b4693a3d5"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/sync/__pycache__/messages.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "faf4473c7d964bf6184dbdd383b4b244f235c1549b75205f466dc5d4e4c93a5b",
+        "size_in_bytes": 16945,
+        "sha256_in_prefix": "faf4473c7d964bf6184dbdd383b4b244f235c1549b75205f466dc5d4e4c93a5b"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/sync/__pycache__/router.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "a1d93ddb93a0dfdf38b3a537fa517903fe0cc44bb1db6c0d41b7edc853bd0061",
+        "size_in_bytes": 10377,
+        "sha256_in_prefix": "a1d93ddb93a0dfdf38b3a537fa517903fe0cc44bb1db6c0d41b7edc853bd0061"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/sync/__pycache__/server.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "4a87b893258092256a13f364d198b35b4428fb30e1f848abd62dcb74948be03d",
+        "size_in_bytes": 40565,
+        "sha256_in_prefix": "4a87b893258092256a13f364d198b35b4428fb30e1f848abd62dcb74948be03d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/sync/__pycache__/utils.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "80587f3ab5a596406c73b3e09339c17b6711b6af9187b0d7b638eba17e3e8b59",
+        "size_in_bytes": 2257,
+        "sha256_in_prefix": "80587f3ab5a596406c73b3e09339c17b6711b6af9187b0d7b638eba17e3e8b59"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/sync/client.py",
+        "path_type": "hardlink",
+        "sha256": "0265d98a4c558359b7f727e5d4ebe6f4a637c5a4dfcd7797350dfacaf60c1ea4",
+        "size_in_bytes": 39972,
+        "sha256_in_prefix": "0265d98a4c558359b7f727e5d4ebe6f4a637c5a4dfcd7797350dfacaf60c1ea4"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/sync/connection.py",
+        "path_type": "hardlink",
+        "sha256": "c03a5e12fc879efc34f0c6fa4747915eaae71767649d46ae283ae2cf1156a878",
+        "size_in_bytes": 50085,
+        "sha256_in_prefix": "c03a5e12fc879efc34f0c6fa4747915eaae71767649d46ae283ae2cf1156a878"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/sync/messages.py",
+        "path_type": "hardlink",
+        "sha256": "ddbcb6a00489bb571fe518aec06afd5d880a1e7db54d40ef548e18897fa6416d",
+        "size_in_bytes": 13034,
+        "sha256_in_prefix": "ddbcb6a00489bb571fe518aec06afd5d880a1e7db54d40ef548e18897fa6416d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/sync/router.py",
+        "path_type": "hardlink",
+        "sha256": "c0e180bc66cac17caa98d1050425993f77da1efcbfd8c28deced977842fc9c62",
+        "size_in_bytes": 7212,
+        "sha256_in_prefix": "c0e180bc66cac17caa98d1050425993f77da1efcbfd8c28deced977842fc9c62"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/sync/server.py",
+        "path_type": "hardlink",
+        "sha256": "fb98217246d4384723942292cd55668f1ccf9e990f48b6f2e97c52926ea09f23",
+        "size_in_bytes": 34995,
+        "sha256_in_prefix": "fb98217246d4384723942292cd55668f1ccf9e990f48b6f2e97c52926ea09f23"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/sync/utils.py",
+        "path_type": "hardlink",
+        "sha256": "4ed5be9dc605bc99a2496da03bcea7804d8156c9e705d2fee07f3c91634361b8",
+        "size_in_bytes": 1107,
+        "sha256_in_prefix": "4ed5be9dc605bc99a2496da03bcea7804d8156c9e705d2fee07f3c91634361b8"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/trio/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/trio/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "b2c733b151b92bfb22115067008f7f87bf5730f54607923addff0965d733c21e",
+        "size_in_bytes": 416,
+        "sha256_in_prefix": "b2c733b151b92bfb22115067008f7f87bf5730f54607923addff0965d733c21e"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/trio/__pycache__/client.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "819efeaeb34f59441eea661a2a6c09b217f182198c2d12d1848630c0499f7662",
+        "size_in_bytes": 35960,
+        "sha256_in_prefix": "819efeaeb34f59441eea661a2a6c09b217f182198c2d12d1848630c0499f7662"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/trio/__pycache__/connection.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "1fb0277640d874e9523d73d3d70ee48fd0de688731049ce073da4616ade7dcf8",
+        "size_in_bytes": 61700,
+        "sha256_in_prefix": "1fb0277640d874e9523d73d3d70ee48fd0de688731049ce073da4616ade7dcf8"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/trio/__pycache__/messages.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "d6389fd52d27f42f57a2d1ae5d725bdf0d54abce736c41a54285cc190069bba7",
+        "size_in_bytes": 14006,
+        "sha256_in_prefix": "d6389fd52d27f42f57a2d1ae5d725bdf0d54abce736c41a54285cc190069bba7"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/trio/__pycache__/router.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "0fe46df8ee5c38f1349b943d61b8c80bc1ec610f69f3fe5bcba574b01f0d3356",
+        "size_in_bytes": 10021,
+        "sha256_in_prefix": "0fe46df8ee5c38f1349b943d61b8c80bc1ec610f69f3fe5bcba574b01f0d3356"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/trio/__pycache__/server.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "5ca35a05684c54a14386ca8619e29dc51d3dd029d7bfb18745a148c546190753",
+        "size_in_bytes": 29083,
+        "sha256_in_prefix": "5ca35a05684c54a14386ca8619e29dc51d3dd029d7bfb18745a148c546190753"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/trio/__pycache__/utils.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "0a47d7764f9807867b807d7c6f3c2c2c8f20b59854eb45b36979a07b733b86cb",
+        "size_in_bytes": 2550,
+        "sha256_in_prefix": "0a47d7764f9807867b807d7c6f3c2c2c8f20b59854eb45b36979a07b733b86cb"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/trio/client.py",
+        "path_type": "hardlink",
+        "sha256": "951e2e225679024d6027c09b720f371b7a773db90ed3400c2500ae9f9d8505b6",
+        "size_in_bytes": 30256,
+        "sha256_in_prefix": "951e2e225679024d6027c09b720f371b7a773db90ed3400c2500ae9f9d8505b6"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/trio/connection.py",
+        "path_type": "hardlink",
+        "sha256": "d0034e74663729fb87f77a678b77517e0010a6666dcdb6417215e2481512ef6e",
+        "size_in_bytes": 49482,
+        "sha256_in_prefix": "d0034e74663729fb87f77a678b77517e0010a6666dcdb6417215e2481512ef6e"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/trio/messages.py",
+        "path_type": "hardlink",
+        "sha256": "94ef1e56330c8b734e95988302fde66fd1eeef86d9577667d5b18811d819fa80",
+        "size_in_bytes": 11035,
+        "sha256_in_prefix": "94ef1e56330c8b734e95988302fde66fd1eeef86d9577667d5b18811d819fa80"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/trio/router.py",
+        "path_type": "hardlink",
+        "sha256": "a992fdfb8e268bd48e393194dc22c13ee68237369f406a99f9f265f61569bfeb",
+        "size_in_bytes": 7196,
+        "sha256_in_prefix": "a992fdfb8e268bd48e393194dc22c13ee68237369f406a99f9f265f61569bfeb"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/trio/server.py",
+        "path_type": "hardlink",
+        "sha256": "0275d2a1425c780c854caa937060db6a3ac406ddaf9033289305af5925d4bb7f",
+        "size_in_bytes": 25934,
+        "sha256_in_prefix": "0275d2a1425c780c854caa937060db6a3ac406ddaf9033289305af5925d4bb7f"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/trio/utils.py",
+        "path_type": "hardlink",
+        "sha256": "035d8d6143ce8d06a21aeb1a938de85b33c8702c618a429390024b5ed649bdc6",
+        "size_in_bytes": 956,
+        "sha256_in_prefix": "035d8d6143ce8d06a21aeb1a938de85b33c8702c618a429390024b5ed649bdc6"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/typing.py",
+        "path_type": "hardlink",
+        "sha256": "72ef3d9ff5d05e7a3f83da8fa459a12db6f39c4f8c2956b3500a30b36bb926a5",
+        "size_in_bytes": 1840,
+        "sha256_in_prefix": "72ef3d9ff5d05e7a3f83da8fa459a12db6f39c4f8c2956b3500a30b36bb926a5"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/uri.py",
+        "path_type": "hardlink",
+        "sha256": "4cd1600ef343a207c44b0fbbf17f140e487da49174dda7be76e8eda7113c04eb",
+        "size_in_bytes": 3068,
+        "sha256_in_prefix": "4cd1600ef343a207c44b0fbbf17f140e487da49174dda7be76e8eda7113c04eb"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/utils.py",
+        "path_type": "hardlink",
+        "sha256": "59db6c876a908872eb5d40449e9dcb6ad30b253663076084adb78e16fadd5ef1",
+        "size_in_bytes": 2022,
+        "sha256_in_prefix": "59db6c876a908872eb5d40449e9dcb6ad30b253663076084adb78e16fadd5ef1"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets/version.py",
+        "path_type": "hardlink",
+        "sha256": "7a71c96a059a913dd8e0b3d1e8b8ec9366c80f879b20677f306339d967391c4c",
+        "size_in_bytes": 3202,
+        "sha256_in_prefix": "7a71c96a059a913dd8e0b3d1e8b8ec9366c80f879b20677f306339d967391c4c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets-17.4.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets-17.4.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "09b83a3c9da174e7f309c9052c45c06907b8011be1f22bdf58b4a1e26221d669",
+        "size_in_bytes": 6336,
+        "sha256_in_prefix": "09b83a3c9da174e7f309c9052c45c06907b8011be1f22bdf58b4a1e26221d669"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets-17.4.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "2ef29c1e1184595350df480122ae162f7ed0d60ec059ab5a035b6e2f165be7af",
+        "size_in_bytes": 8354,
+        "sha256_in_prefix": "2ef29c1e1184595350df480122ae162f7ed0d60ec059ab5a035b6e2f165be7af"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets-17.4.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets-17.4.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "3aafafe85b6bf79ba1166d6be6f01b2576dac5a4987f30752b778a704687a3fe",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "3aafafe85b6bf79ba1166d6be6f01b2576dac5a4987f30752b778a704687a3fe"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets-17.4.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "10834930336bbb300e618ea7f9cebaf07de2cff8c1e4aed495ded55c3cf1b5fe",
+        "size_in_bytes": 127,
+        "sha256_in_prefix": "10834930336bbb300e618ea7f9cebaf07de2cff8c1e4aed495ded55c3cf1b5fe"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets-17.4.dist-info/entry_points.txt",
+        "path_type": "hardlink",
+        "sha256": "0e7867e1d9b912c23864c02c1e574617a0b005766b1979d1edc9cadbe5d1ef36",
+        "size_in_bytes": 51,
+        "sha256_in_prefix": "0e7867e1d9b912c23864c02c1e574617a0b005766b1979d1edc9cadbe5d1ef36"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets-17.4.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "3d6a0c050d8bec52fabad502e45fb25bd02bcadbd70dea34d447b6a0ff4e6da8",
+        "size_in_bytes": 1514,
+        "sha256_in_prefix": "3d6a0c050d8bec52fabad502e45fb25bd02bcadbd70dea34d447b6a0ff4e6da8"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/websockets-17.4.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "08ca5d2a49712acbd980283296dc5458e1e26d95d9d6e60856971af71b10f079",
+        "size_in_bytes": 11,
+        "sha256_in_prefix": "08ca5d2a49712acbd980283296dc5458e1e26d95d9d6e60856971af71b10f079"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/websockets-17.4-py315h4a77b07_2",
+    "type": 1
+  }
+}

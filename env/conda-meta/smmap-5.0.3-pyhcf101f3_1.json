@@ -1,0 +1,248 @@
+{
+  "name": "smmap",
+  "version": "5.0.3",
+  "build": "pyhcf101f3_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "smmap-5.0.3-pyhcf101f3_1.conda",
+  "md5": "b899f1195be56d8215ed1973a8f409c3",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/smmap-5.0.3-pyhcf101f3_1.conda",
+  "sha256": "bc86861086db65c9b56dd6a1605755f41a9875b94fc3b69e137f686700d91aa1",
+  "depends": [
+    "python >=3.10",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "BSD-3-Clause",
+  "package_type": "noarch_python",
+  "timestamp": 1781021238000,
+  "size": 27262,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/smmap-5.0.3-pyhcf101f3_1.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/smmap-5.0.3-pyhcf101f3_1",
+  "files": [
+    "lib/python3.15/site-packages/smmap/__init__.py",
+    "lib/python3.15/site-packages/smmap/buf.py",
+    "lib/python3.15/site-packages/smmap/mman.py",
+    "lib/python3.15/site-packages/smmap/test/__init__.py",
+    "lib/python3.15/site-packages/smmap/test/lib.py",
+    "lib/python3.15/site-packages/smmap/test/test_buf.py",
+    "lib/python3.15/site-packages/smmap/test/test_mman.py",
+    "lib/python3.15/site-packages/smmap/test/test_tutorial.py",
+    "lib/python3.15/site-packages/smmap/test/test_util.py",
+    "lib/python3.15/site-packages/smmap/util.py",
+    "lib/python3.15/site-packages/smmap-5.0.3.dist-info/INSTALLER",
+    "lib/python3.15/site-packages/smmap-5.0.3.dist-info/METADATA",
+    "lib/python3.15/site-packages/smmap-5.0.3.dist-info/RECORD",
+    "lib/python3.15/site-packages/smmap-5.0.3.dist-info/REQUESTED",
+    "lib/python3.15/site-packages/smmap-5.0.3.dist-info/WHEEL",
+    "lib/python3.15/site-packages/smmap-5.0.3.dist-info/direct_url.json",
+    "lib/python3.15/site-packages/smmap-5.0.3.dist-info/licenses/LICENSE",
+    "lib/python3.15/site-packages/smmap-5.0.3.dist-info/top_level.txt",
+    "lib/python3.15/site-packages/smmap-5.0.3.dist-info/zip-safe",
+    "lib/python3.15/site-packages/smmap/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/smmap/__pycache__/buf.cpython-315.pyc",
+    "lib/python3.15/site-packages/smmap/__pycache__/mman.cpython-315.pyc",
+    "lib/python3.15/site-packages/smmap/test/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/smmap/test/__pycache__/lib.cpython-315.pyc",
+    "lib/python3.15/site-packages/smmap/test/__pycache__/test_buf.cpython-315.pyc",
+    "lib/python3.15/site-packages/smmap/test/__pycache__/test_mman.cpython-315.pyc",
+    "lib/python3.15/site-packages/smmap/test/__pycache__/test_tutorial.cpython-315.pyc",
+    "lib/python3.15/site-packages/smmap/test/__pycache__/test_util.cpython-315.pyc",
+    "lib/python3.15/site-packages/smmap/__pycache__/util.cpython-315.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/smmap/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f717c3cd07e4a2de781096b3f9f5350408ec4ce2ce557a52ceccdf2fa2d5e2e5",
+        "size_in_bytes": 343,
+        "sha256_in_prefix": "f717c3cd07e4a2de781096b3f9f5350408ec4ce2ce557a52ceccdf2fa2d5e2e5"
+      },
+      {
+        "_path": "site-packages/smmap/buf.py",
+        "path_type": "hardlink",
+        "sha256": "c0496775435ae0d8e19deb3a258988fd7a78cf06a8862acb76bede551f5760d5",
+        "size_in_bytes": 5762,
+        "sha256_in_prefix": "c0496775435ae0d8e19deb3a258988fd7a78cf06a8862acb76bede551f5760d5"
+      },
+      {
+        "_path": "site-packages/smmap/mman.py",
+        "path_type": "hardlink",
+        "sha256": "1d8c68865959aa93d8e0a81117f0ff94da787f1d1a919f8d428b2eb4b0eb43ad",
+        "size_in_bytes": 24022,
+        "sha256_in_prefix": "1d8c68865959aa93d8e0a81117f0ff94da787f1d1a919f8d428b2eb4b0eb43ad"
+      },
+      {
+        "_path": "site-packages/smmap/test/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/smmap/test/lib.py",
+        "path_type": "hardlink",
+        "sha256": "8d8213e2b29c907c36b3bfa5e65c32b1fb758eaaf00c5923b7234b28da6efe3d",
+        "size_in_bytes": 1489,
+        "sha256_in_prefix": "8d8213e2b29c907c36b3bfa5e65c32b1fb758eaaf00c5923b7234b28da6efe3d"
+      },
+      {
+        "_path": "site-packages/smmap/test/test_buf.py",
+        "path_type": "hardlink",
+        "sha256": "04283d15bbac6a489836ce4c50da094a2cae4cfe4770c625eb91f3be963d48da",
+        "size_in_bytes": 5439,
+        "sha256_in_prefix": "04283d15bbac6a489836ce4c50da094a2cae4cfe4770c625eb91f3be963d48da"
+      },
+      {
+        "_path": "site-packages/smmap/test/test_mman.py",
+        "path_type": "hardlink",
+        "sha256": "a3770f83989dc98269ab7db35e00f2d6ab43d74440fdef3cfb5ccf6015a2e0cb",
+        "size_in_bytes": 10822,
+        "sha256_in_prefix": "a3770f83989dc98269ab7db35e00f2d6ab43d74440fdef3cfb5ccf6015a2e0cb"
+      },
+      {
+        "_path": "site-packages/smmap/test/test_tutorial.py",
+        "path_type": "hardlink",
+        "sha256": "6700a98426ca00662dfdf9ff0a2389f655b0a56c29a84e3ecc1529faffadf5e3",
+        "size_in_bytes": 3174,
+        "sha256_in_prefix": "6700a98426ca00662dfdf9ff0a2389f655b0a56c29a84e3ecc1529faffadf5e3"
+      },
+      {
+        "_path": "site-packages/smmap/test/test_util.py",
+        "path_type": "hardlink",
+        "sha256": "de12725bd2a6ee4ed74a0c71b433a41bc7956a0937948ccfe07da94744b67b08",
+        "size_in_bytes": 3468,
+        "sha256_in_prefix": "de12725bd2a6ee4ed74a0c71b433a41bc7956a0937948ccfe07da94744b67b08"
+      },
+      {
+        "_path": "site-packages/smmap/util.py",
+        "path_type": "hardlink",
+        "sha256": "fd297749dd8a59d77ee679a151e80531f4fa2f58f9046721453e33e774a86ee8",
+        "size_in_bytes": 7476,
+        "sha256_in_prefix": "fd297749dd8a59d77ee679a151e80531f4fa2f58f9046721453e33e774a86ee8"
+      },
+      {
+        "_path": "site-packages/smmap-5.0.3.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/smmap-5.0.3.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "761d62d78dbca38efb80f17b95a5aef5224d8288aedf980ca99c453db95047b9",
+        "size_in_bytes": 4588,
+        "sha256_in_prefix": "761d62d78dbca38efb80f17b95a5aef5224d8288aedf980ca99c453db95047b9"
+      },
+      {
+        "_path": "site-packages/smmap-5.0.3.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "d01a30128025f4a3f768a979aff69de2c5fdee21457f7fad47a1e793772a9f3b",
+        "size_in_bytes": 1986,
+        "sha256_in_prefix": "d01a30128025f4a3f768a979aff69de2c5fdee21457f7fad47a1e793772a9f3b"
+      },
+      {
+        "_path": "site-packages/smmap-5.0.3.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/smmap-5.0.3.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "69e6228a0d35958183cc1812f07c565ce837b95eb51bd8a33acba9fa4f68d6c9",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "69e6228a0d35958183cc1812f07c565ce837b95eb51bd8a33acba9fa4f68d6c9"
+      },
+      {
+        "_path": "site-packages/smmap-5.0.3.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "cd2f94b235ef78b2d4cc58836a7d75898e94e49c130618b9231e486aa97bb7f2",
+        "size_in_bytes": 116,
+        "sha256_in_prefix": "cd2f94b235ef78b2d4cc58836a7d75898e94e49c130618b9231e486aa97bb7f2"
+      },
+      {
+        "_path": "site-packages/smmap-5.0.3.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "88e9d93f708d110b328a834302dd1d5c6afbda530e7721d15d80b3511d86f235",
+        "size_in_bytes": 1519,
+        "sha256_in_prefix": "88e9d93f708d110b328a834302dd1d5c6afbda530e7721d15d80b3511d86f235"
+      },
+      {
+        "_path": "site-packages/smmap-5.0.3.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "8744e9d5475a44e0b2d9b8d63616b5305a70815821c44510b1a2c76d9b3de86c",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "8744e9d5475a44e0b2d9b8d63616b5305a70815821c44510b1a2c76d9b3de86c"
+      },
+      {
+        "_path": "site-packages/smmap-5.0.3.dist-info/zip-safe",
+        "path_type": "hardlink",
+        "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+        "size_in_bytes": 1,
+        "sha256_in_prefix": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/smmap/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 692
+      },
+      {
+        "_path": "lib/python3.15/site-packages/smmap/__pycache__/buf.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 7160
+      },
+      {
+        "_path": "lib/python3.15/site-packages/smmap/__pycache__/mman.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 25813
+      },
+      {
+        "_path": "lib/python3.15/site-packages/smmap/test/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 152
+      },
+      {
+        "_path": "lib/python3.15/site-packages/smmap/test/__pycache__/lib.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3032
+      },
+      {
+        "_path": "lib/python3.15/site-packages/smmap/test/__pycache__/test_buf.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6051
+      },
+      {
+        "_path": "lib/python3.15/site-packages/smmap/test/__pycache__/test_mman.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12180
+      },
+      {
+        "_path": "lib/python3.15/site-packages/smmap/test/__pycache__/test_tutorial.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3053
+      },
+      {
+        "_path": "lib/python3.15/site-packages/smmap/test/__pycache__/test_util.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6466
+      },
+      {
+        "_path": "lib/python3.15/site-packages/smmap/__pycache__/util.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 10769
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/smmap-5.0.3-pyhcf101f3_1",
+    "type": 1
+  }
+}

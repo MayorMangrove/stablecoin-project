@@ -1,0 +1,1 @@
+/Users/aaravkumar/Desktop/finance/stablecoin project/env/share/gdb/auto-load/replace_this_section_with_absolute_slashed_path_to_CONDA_PREFIX/lib/libarrow.2600.1.0.dylib-gdb.py

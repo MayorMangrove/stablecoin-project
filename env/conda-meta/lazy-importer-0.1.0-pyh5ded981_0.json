@@ -1,0 +1,190 @@
+{
+  "name": "lazy-importer",
+  "version": "0.1.0",
+  "build": "pyh5ded981_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "lazy-importer-0.1.0-pyh5ded981_0.conda",
+  "md5": "05d6acc9def14812494e00904d79639d",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/lazy-importer-0.1.0-pyh5ded981_0.conda",
+  "sha256": "cb9ec600b91232c3025d1660454cd923596f04a656fd8717cc9da1e0caf4053e",
+  "depends": [
+    "python >=3.11",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "Apache-2.0",
+  "package_type": "noarch_python",
+  "timestamp": 1797358257000,
+  "size": 27814,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/lazy-importer-0.1.0-pyh5ded981_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/lazy-importer-0.1.0-pyh5ded981_0",
+  "files": [
+    "etc/conda/test-files/lazy-importer/1/tests/conftest.py",
+    "etc/conda/test-files/lazy-importer/1/tests/test_fallback.py",
+    "etc/conda/test-files/lazy-importer/1/tests/test_imports.py",
+    "etc/conda/test-files/lazy-importer/1/tests/test_native.py",
+    "etc/conda/test-files/lazy-importer/1/tests/test_runtime.py",
+    "etc/conda/test-files/lazy-importer/1/tests/test_selection.py",
+    "lib/python3.15/site-packages/lazy_importer/__init__.py",
+    "lib/python3.15/site-packages/lazy_importer/_imports.py",
+    "lib/python3.15/site-packages/lazy_importer/_native.py",
+    "lib/python3.15/site-packages/lazy_importer/py.typed",
+    "lib/python3.15/site-packages/lazy_importer-0.1.0.dist-info/INSTALLER",
+    "lib/python3.15/site-packages/lazy_importer-0.1.0.dist-info/METADATA",
+    "lib/python3.15/site-packages/lazy_importer-0.1.0.dist-info/RECORD",
+    "lib/python3.15/site-packages/lazy_importer-0.1.0.dist-info/REQUESTED",
+    "lib/python3.15/site-packages/lazy_importer-0.1.0.dist-info/WHEEL",
+    "lib/python3.15/site-packages/lazy_importer-0.1.0.dist-info/direct_url.json",
+    "lib/python3.15/site-packages/lazy_importer-0.1.0.dist-info/licenses/LICENSE",
+    "lib/python3.15/site-packages/lazy_importer/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/lazy_importer/__pycache__/_imports.cpython-315.pyc",
+    "lib/python3.15/site-packages/lazy_importer/__pycache__/_native.cpython-315.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "etc/conda/test-files/lazy-importer/1/tests/conftest.py",
+        "path_type": "hardlink",
+        "sha256": "faa0faaba26dcff630375ef103200ca611cbf90837e408b4cbd16ece0c93e7ad",
+        "size_in_bytes": 2283,
+        "sha256_in_prefix": "faa0faaba26dcff630375ef103200ca611cbf90837e408b4cbd16ece0c93e7ad"
+      },
+      {
+        "_path": "etc/conda/test-files/lazy-importer/1/tests/test_fallback.py",
+        "path_type": "hardlink",
+        "sha256": "2625c0aa3e95eb30ec20bff35cd9f01ac6adfc944e2eabc85b2c3af901bbc539",
+        "size_in_bytes": 7910,
+        "sha256_in_prefix": "2625c0aa3e95eb30ec20bff35cd9f01ac6adfc944e2eabc85b2c3af901bbc539"
+      },
+      {
+        "_path": "etc/conda/test-files/lazy-importer/1/tests/test_imports.py",
+        "path_type": "hardlink",
+        "sha256": "ab0c3f03726a8bbfcbd118b0f8e305ac44f08db501514dfd2396e8843c3aaa52",
+        "size_in_bytes": 15487,
+        "sha256_in_prefix": "ab0c3f03726a8bbfcbd118b0f8e305ac44f08db501514dfd2396e8843c3aaa52"
+      },
+      {
+        "_path": "etc/conda/test-files/lazy-importer/1/tests/test_native.py",
+        "path_type": "hardlink",
+        "sha256": "908dc871131ce7ca89e2f6b315320fbe3e314e1b467166c8037e10b7561fcd02",
+        "size_in_bytes": 2151,
+        "sha256_in_prefix": "908dc871131ce7ca89e2f6b315320fbe3e314e1b467166c8037e10b7561fcd02"
+      },
+      {
+        "_path": "etc/conda/test-files/lazy-importer/1/tests/test_runtime.py",
+        "path_type": "hardlink",
+        "sha256": "fffcd20bb28d9f1a0728436b0b6f152e543b3ba1a56280057312fdf4effa391b",
+        "size_in_bytes": 1011,
+        "sha256_in_prefix": "fffcd20bb28d9f1a0728436b0b6f152e543b3ba1a56280057312fdf4effa391b"
+      },
+      {
+        "_path": "etc/conda/test-files/lazy-importer/1/tests/test_selection.py",
+        "path_type": "hardlink",
+        "sha256": "3cb54911df8ca6d564acb00a3456a525058a678d0796266b91ac4f7442a48592",
+        "size_in_bytes": 3743,
+        "sha256_in_prefix": "3cb54911df8ca6d564acb00a3456a525058a678d0796266b91ac4f7442a48592"
+      },
+      {
+        "_path": "site-packages/lazy_importer/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "87555964062f7f57d7cfe2f74e288ce526d68bebf7d309baea21c23a2bd74f06",
+        "size_in_bytes": 325,
+        "sha256_in_prefix": "87555964062f7f57d7cfe2f74e288ce526d68bebf7d309baea21c23a2bd74f06"
+      },
+      {
+        "_path": "site-packages/lazy_importer/_imports.py",
+        "path_type": "hardlink",
+        "sha256": "a1282a33f0cbb481eca30b9b660956c4dd8a5b44fbd172a81b66962a1ad0cfcb",
+        "size_in_bytes": 13328,
+        "sha256_in_prefix": "a1282a33f0cbb481eca30b9b660956c4dd8a5b44fbd172a81b66962a1ad0cfcb"
+      },
+      {
+        "_path": "site-packages/lazy_importer/_native.py",
+        "path_type": "hardlink",
+        "sha256": "860867ac5a7fbf3668c499cbfde00bbe91e880c06e903ceb449e48d99b796c57",
+        "size_in_bytes": 766,
+        "sha256_in_prefix": "860867ac5a7fbf3668c499cbfde00bbe91e880c06e903ceb449e48d99b796c57"
+      },
+      {
+        "_path": "site-packages/lazy_importer/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/lazy_importer-0.1.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/lazy_importer-0.1.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "d9cc010179802d54bbf5eb58545788edfa391d57736970a4a6573375f012bdf5",
+        "size_in_bytes": 7299,
+        "sha256_in_prefix": "d9cc010179802d54bbf5eb58545788edfa391d57736970a4a6573375f012bdf5"
+      },
+      {
+        "_path": "site-packages/lazy_importer-0.1.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "894f66897f09b0cf52ba7d33223231019d963a6a79e7fa8eb58ba8dedb46d2aa",
+        "size_in_bytes": 1107,
+        "sha256_in_prefix": "894f66897f09b0cf52ba7d33223231019d963a6a79e7fa8eb58ba8dedb46d2aa"
+      },
+      {
+        "_path": "site-packages/lazy_importer-0.1.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/lazy_importer-0.1.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db",
+        "size_in_bytes": 82,
+        "sha256_in_prefix": "1b68144734c4b66791f27add5d425f3620775585718a03d0f9b110ba3a4d88db"
+      },
+      {
+        "_path": "site-packages/lazy_importer-0.1.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "cc2a142181fc57ed6e38cb4830c6bb333bb89d15f837c11305cbee3df1c1e9b4",
+        "size_in_bytes": 133,
+        "sha256_in_prefix": "cc2a142181fc57ed6e38cb4830c6bb333bb89d15f837c11305cbee3df1c1e9b4"
+      },
+      {
+        "_path": "site-packages/lazy_importer-0.1.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "size_in_bytes": 11358,
+        "sha256_in_prefix": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/lazy_importer/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 432
+      },
+      {
+        "_path": "lib/python3.15/site-packages/lazy_importer/__pycache__/_imports.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 23297
+      },
+      {
+        "_path": "lib/python3.15/site-packages/lazy_importer/__pycache__/_native.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1508
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/lazy-importer-0.1.0-pyh5ded981_0",
+    "type": 1
+  }
+}

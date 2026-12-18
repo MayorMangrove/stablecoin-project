@@ -1,0 +1,969 @@
+{
+  "name": "protobuf",
+  "version": "7.35.1",
+  "build": "py315hcd5963c_7",
+  "build_number": 7,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "protobuf-7.35.1-py315hcd5963c_7.conda",
+  "md5": "e71f0ac63f964ebacaa6deed1ec409d5",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/protobuf-7.35.1-py315hcd5963c_7.conda",
+  "sha256": "f9f366d8d90d2d745250c508820351ef2f765dc21df32aa4ee4dfe6798da907d",
+  "depends": [
+    "python",
+    "__osx >=12.0",
+    "libcxx >=22",
+    "python_abi 3.15.* *_cp315",
+    "libzlib >=1.3.2,<2.0a0",
+    "libabseil >=20260817.0,<20260818.0a0",
+    "libabseil * cxx17*"
+  ],
+  "constrains": [
+    "libprotobuf 7.35.1.*"
+  ],
+  "license": "BSD-3-Clause",
+  "timestamp": 1796371207000,
+  "size": 491398,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/protobuf-7.35.1-py315hcd5963c_7.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/protobuf-7.35.1-py315hcd5963c_7",
+  "files": [
+    "lib/python3.15/site-packages/google/_upb/_message.cpython-315-darwin.so",
+    "lib/python3.15/site-packages/google/protobuf/__init__.py",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/any.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/any_pb2.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/api_pb2.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/descriptor.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/descriptor_database.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/descriptor_pb2.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/descriptor_pool.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/duration.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/duration_pb2.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/empty_pb2.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/field_mask_pb2.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/json_format.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/message.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/message_factory.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/proto.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/proto_builder.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/proto_json.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/proto_text.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/reflection.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/runtime_version.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/service_reflection.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/source_context_pb2.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/struct_pb2.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/symbol_database.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/text_encoding.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/text_format.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/timestamp.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/timestamp_pb2.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/type_pb2.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/unknown_fields.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/__pycache__/wrappers_pb2.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/any.py",
+    "lib/python3.15/site-packages/google/protobuf/any_pb2.py",
+    "lib/python3.15/site-packages/google/protobuf/api_pb2.py",
+    "lib/python3.15/site-packages/google/protobuf/compiler/__init__.py",
+    "lib/python3.15/site-packages/google/protobuf/compiler/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/compiler/__pycache__/plugin_pb2.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/compiler/plugin_pb2.py",
+    "lib/python3.15/site-packages/google/protobuf/descriptor.py",
+    "lib/python3.15/site-packages/google/protobuf/descriptor_database.py",
+    "lib/python3.15/site-packages/google/protobuf/descriptor_pb2.py",
+    "lib/python3.15/site-packages/google/protobuf/descriptor_pool.py",
+    "lib/python3.15/site-packages/google/protobuf/duration.py",
+    "lib/python3.15/site-packages/google/protobuf/duration_pb2.py",
+    "lib/python3.15/site-packages/google/protobuf/empty_pb2.py",
+    "lib/python3.15/site-packages/google/protobuf/field_mask_pb2.py",
+    "lib/python3.15/site-packages/google/protobuf/internal/__init__.py",
+    "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/api_implementation.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/builder.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/containers.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/decoder.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/encoder.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/enum_type_wrapper.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/extension_dict.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/field_mask.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/message_listener.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/python_edition_defaults.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/python_message.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/testing_refleaks.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/type_checkers.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/well_known_types.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/wire_format.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/internal/api_implementation.py",
+    "lib/python3.15/site-packages/google/protobuf/internal/builder.py",
+    "lib/python3.15/site-packages/google/protobuf/internal/containers.py",
+    "lib/python3.15/site-packages/google/protobuf/internal/decoder.py",
+    "lib/python3.15/site-packages/google/protobuf/internal/encoder.py",
+    "lib/python3.15/site-packages/google/protobuf/internal/enum_type_wrapper.py",
+    "lib/python3.15/site-packages/google/protobuf/internal/extension_dict.py",
+    "lib/python3.15/site-packages/google/protobuf/internal/field_mask.py",
+    "lib/python3.15/site-packages/google/protobuf/internal/message_listener.py",
+    "lib/python3.15/site-packages/google/protobuf/internal/python_edition_defaults.py",
+    "lib/python3.15/site-packages/google/protobuf/internal/python_message.py",
+    "lib/python3.15/site-packages/google/protobuf/internal/testing_refleaks.py",
+    "lib/python3.15/site-packages/google/protobuf/internal/type_checkers.py",
+    "lib/python3.15/site-packages/google/protobuf/internal/well_known_types.py",
+    "lib/python3.15/site-packages/google/protobuf/internal/wire_format.py",
+    "lib/python3.15/site-packages/google/protobuf/json_format.py",
+    "lib/python3.15/site-packages/google/protobuf/message.py",
+    "lib/python3.15/site-packages/google/protobuf/message_factory.py",
+    "lib/python3.15/site-packages/google/protobuf/proto.py",
+    "lib/python3.15/site-packages/google/protobuf/proto_builder.py",
+    "lib/python3.15/site-packages/google/protobuf/proto_json.py",
+    "lib/python3.15/site-packages/google/protobuf/proto_text.py",
+    "lib/python3.15/site-packages/google/protobuf/pyext/__init__.py",
+    "lib/python3.15/site-packages/google/protobuf/pyext/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/pyext/__pycache__/cpp_message.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/pyext/cpp_message.py",
+    "lib/python3.15/site-packages/google/protobuf/reflection.py",
+    "lib/python3.15/site-packages/google/protobuf/runtime_version.py",
+    "lib/python3.15/site-packages/google/protobuf/service_reflection.py",
+    "lib/python3.15/site-packages/google/protobuf/source_context_pb2.py",
+    "lib/python3.15/site-packages/google/protobuf/struct_pb2.py",
+    "lib/python3.15/site-packages/google/protobuf/symbol_database.py",
+    "lib/python3.15/site-packages/google/protobuf/testdata/__init__.py",
+    "lib/python3.15/site-packages/google/protobuf/testdata/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/text_encoding.py",
+    "lib/python3.15/site-packages/google/protobuf/text_format.py",
+    "lib/python3.15/site-packages/google/protobuf/timestamp.py",
+    "lib/python3.15/site-packages/google/protobuf/timestamp_pb2.py",
+    "lib/python3.15/site-packages/google/protobuf/type_pb2.py",
+    "lib/python3.15/site-packages/google/protobuf/unknown_fields.py",
+    "lib/python3.15/site-packages/google/protobuf/util/__init__.py",
+    "lib/python3.15/site-packages/google/protobuf/util/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/google/protobuf/wrappers_pb2.py",
+    "lib/python3.15/site-packages/protobuf-7.35.1.dist-info/INSTALLER",
+    "lib/python3.15/site-packages/protobuf-7.35.1.dist-info/LICENSE",
+    "lib/python3.15/site-packages/protobuf-7.35.1.dist-info/METADATA",
+    "lib/python3.15/site-packages/protobuf-7.35.1.dist-info/RECORD",
+    "lib/python3.15/site-packages/protobuf-7.35.1.dist-info/REQUESTED",
+    "lib/python3.15/site-packages/protobuf-7.35.1.dist-info/WHEEL",
+    "lib/python3.15/site-packages/protobuf-7.35.1.dist-info/direct_url.json"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "lib/python3.15/site-packages/google/_upb/_message.cpython-315-darwin.so",
+        "path_type": "hardlink",
+        "sha256": "e7e19919dc7fa3ede8804676ad6b61f97cb89b395cdd6119bd112d4145bf3765",
+        "size_in_bytes": 364112,
+        "sha256_in_prefix": "e7e19919dc7fa3ede8804676ad6b61f97cb89b395cdd6119bd112d4145bf3765"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "535cb9c1bc0288b75343196c4c44273b5accae905862e0bf469f5ba058938997",
+        "size_in_bytes": 346,
+        "sha256_in_prefix": "535cb9c1bc0288b75343196c4c44273b5accae905862e0bf469f5ba058938997"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "0c55bb041460d700370dcd0bf5be6f07546001db548a806a3c5a9467a46ba6fc",
+        "size_in_bytes": 444,
+        "sha256_in_prefix": "0c55bb041460d700370dcd0bf5be6f07546001db548a806a3c5a9467a46ba6fc"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/any.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "0649c32ebb67a3b3d9975c5eea9b08fd6727e31a157751f1716089aea5c2d28f",
+        "size_in_bytes": 3171,
+        "sha256_in_prefix": "0649c32ebb67a3b3d9975c5eea9b08fd6727e31a157751f1716089aea5c2d28f"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/any_pb2.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "1f07897a89f61ef21abc5e03b42f64b17bc10a6fdc0938b78cd2cc57cb4dbd8d",
+        "size_in_bytes": 2093,
+        "sha256_in_prefix": "1f07897a89f61ef21abc5e03b42f64b17bc10a6fdc0938b78cd2cc57cb4dbd8d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/api_pb2.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "40ae0651326f08d846b22a34b1570765022bfbf70732a7ad362efaaab9db82f7",
+        "size_in_bytes": 3593,
+        "sha256_in_prefix": "40ae0651326f08d846b22a34b1570765022bfbf70732a7ad362efaaab9db82f7"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/descriptor.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "2f19480be99746779478bcb8ad2cf09d7c591a78652ef119a80c53559d7f3546",
+        "size_in_bytes": 59140,
+        "sha256_in_prefix": "2f19480be99746779478bcb8ad2cf09d7c591a78652ef119a80c53559d7f3546"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/descriptor_database.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "3b4023449f18a1974091c31bdc51802388f55e02d12460e4cc7826fae27ce31f",
+        "size_in_bytes": 9815,
+        "sha256_in_prefix": "3b4023449f18a1974091c31bdc51802388f55e02d12460e4cc7826fae27ce31f"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/descriptor_pb2.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "16484bdeba2fa93ef3153e6be6b79a0a13908a00c8d16b8e72da5ff375398cbd",
+        "size_in_bytes": 366902,
+        "sha256_in_prefix": "16484bdeba2fa93ef3153e6be6b79a0a13908a00c8d16b8e72da5ff375398cbd"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/descriptor_pool.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "cb5e89650da33c96b9c85ad41aad20fcb0f07d37ddf4b1fc80a7f85d31839d69",
+        "size_in_bytes": 57518,
+        "sha256_in_prefix": "cb5e89650da33c96b9c85ad41aad20fcb0f07d37ddf4b1fc80a7f85d31839d69"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/duration.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "5054f7452e707f98e406c54169564911109d89a5d732c46c67915ef7bde29727",
+        "size_in_bytes": 6108,
+        "sha256_in_prefix": "5054f7452e707f98e406c54169564911109d89a5d732c46c67915ef7bde29727"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/duration_pb2.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "152b9987601890ad5be72e7473a09d367714801d4586b6752767e9bd1d7e8410",
+        "size_in_bytes": 2150,
+        "sha256_in_prefix": "152b9987601890ad5be72e7473a09d367714801d4586b6752767e9bd1d7e8410"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/empty_pb2.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "daace1ec602409b52c4ff8cdfdd9227d83481c720f0bec7d15bf10d26b4990d7",
+        "size_in_bytes": 2071,
+        "sha256_in_prefix": "daace1ec602409b52c4ff8cdfdd9227d83481c720f0bec7d15bf10d26b4990d7"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/field_mask_pb2.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "e7b941fba6c644fc5790db69626519fc244566815b409b2fe4237a8d1d348737",
+        "size_in_bytes": 2138,
+        "sha256_in_prefix": "e7b941fba6c644fc5790db69626519fc244566815b409b2fe4237a8d1d348737"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/json_format.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "b0b36c2512f02dfd45f2c8f3507f0121535138b22ad61ec9a9e290de107164e9",
+        "size_in_bytes": 45309,
+        "sha256_in_prefix": "b0b36c2512f02dfd45f2c8f3507f0121535138b22ad61ec9a9e290de107164e9"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/message.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "31839811e525b00a22965c03dbbbf8ae75eb2276d0648e92c6083cd412663860",
+        "size_in_bytes": 16013,
+        "sha256_in_prefix": "31839811e525b00a22965c03dbbbf8ae75eb2276d0648e92c6083cd412663860"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/message_factory.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "e08ce6b2c61fd79a7574e590678f6fa853fbac9bedd0e57984771fc1fe48a51a",
+        "size_in_bytes": 7196,
+        "sha256_in_prefix": "e08ce6b2c61fd79a7574e590678f6fa853fbac9bedd0e57984771fc1fe48a51a"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/proto.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "a31f9b52a015939cc716f85db1fb1bbd58d2b341ee296e415edfa3eeea18870c",
+        "size_in_bytes": 6776,
+        "sha256_in_prefix": "a31f9b52a015939cc716f85db1fb1bbd58d2b341ee296e415edfa3eeea18870c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/proto_builder.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "d62b0b1a574ea817b501d5067ad074c78c278dd8ddf3eec47fb2fbb0961c2f70",
+        "size_in_bytes": 4719,
+        "sha256_in_prefix": "d62b0b1a574ea817b501d5067ad074c78c278dd8ddf3eec47fb2fbb0961c2f70"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/proto_json.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "d62dd94f1a61f24a6f73a2aef14733707d2d64b074501e18b6ac72d0bbce73e8",
+        "size_in_bytes": 3588,
+        "sha256_in_prefix": "d62dd94f1a61f24a6f73a2aef14733707d2d64b074501e18b6ac72d0bbce73e8"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/proto_text.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "5ec9b8bf2d1f5c13c73393c1938eafcbea910384a5c21655ef2ad8a720f02473",
+        "size_in_bytes": 5184,
+        "sha256_in_prefix": "5ec9b8bf2d1f5c13c73393c1938eafcbea910384a5c21655ef2ad8a720f02473"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/reflection.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "4477619e9b445334f140e5830e87f3cf8ec8aa0a920246ab3bebd30872aba0b0",
+        "size_in_bytes": 1271,
+        "sha256_in_prefix": "4477619e9b445334f140e5830e87f3cf8ec8aa0a920246ab3bebd30872aba0b0"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/runtime_version.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "2b8595239e656b0f4b68111dbbe6515114764bb6b3a0abebe3ed963b7bfe6d3c",
+        "size_in_bytes": 3752,
+        "sha256_in_prefix": "2b8595239e656b0f4b68111dbbe6515114764bb6b3a0abebe3ed963b7bfe6d3c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/service_reflection.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "62b91f3ae61390cd8070e1c902a4a1a786d0cd445beca55aa117db4b0e85548a",
+        "size_in_bytes": 12637,
+        "sha256_in_prefix": "62b91f3ae61390cd8070e1c902a4a1a786d0cd445beca55aa117db4b0e85548a"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/source_context_pb2.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "a0e14b0127362e8fb06e241cde0e29950c5f5aea0af2a0c8930aac4a67d8d2f0",
+        "size_in_bytes": 2181,
+        "sha256_in_prefix": "a0e14b0127362e8fb06e241cde0e29950c5f5aea0af2a0c8930aac4a67d8d2f0"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/struct_pb2.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "fb1c3b4728c6ab706888801103b3a246e8cd488da906141e114a94ce44b73991",
+        "size_in_bytes": 3124,
+        "sha256_in_prefix": "fb1c3b4728c6ab706888801103b3a246e8cd488da906141e114a94ce44b73991"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/symbol_database.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "3f9cac4ea552728093301883ef7a863fd118c872fe671964afa996cbb72c27a8",
+        "size_in_bytes": 7556,
+        "sha256_in_prefix": "3f9cac4ea552728093301883ef7a863fd118c872fe671964afa996cbb72c27a8"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/text_encoding.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "ba8bf4c1d20281caab128aceeea775cc6e5813019acc434615029fcd1685eb9c",
+        "size_in_bytes": 4863,
+        "sha256_in_prefix": "ba8bf4c1d20281caab128aceeea775cc6e5813019acc434615029fcd1685eb9c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/text_format.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "4426efacf5d88af6643fee6d2f0b54764cf3cfc20a9a3dd9bef8bfe36bb3985b",
+        "size_in_bytes": 78848,
+        "sha256_in_prefix": "4426efacf5d88af6643fee6d2f0b54764cf3cfc20a9a3dd9bef8bfe36bb3985b"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/timestamp.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "b13c3bd7ac6c3255519e9567175f68c70ce91bf1f207bb04206264c99e6d9b27",
+        "size_in_bytes": 6767,
+        "sha256_in_prefix": "b13c3bd7ac6c3255519e9567175f68c70ce91bf1f207bb04206264c99e6d9b27"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/timestamp_pb2.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "96ff340a6e2274ff2741908f301b57025d8084bfd028795998f85e59f5870915",
+        "size_in_bytes": 2160,
+        "sha256_in_prefix": "96ff340a6e2274ff2741908f301b57025d8084bfd028795998f85e59f5870915"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/type_pb2.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "ef6e5d4593e9be1c69dc5c936f39dfd3309bf5bf98f22e23d9c74d08fa78f636",
+        "size_in_bytes": 4654,
+        "sha256_in_prefix": "ef6e5d4593e9be1c69dc5c936f39dfd3309bf5bf98f22e23d9c74d08fa78f636"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/unknown_fields.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "b5f201e176457438f44e38449fb89dd23170abd27591253075cfd2dcd74442b3",
+        "size_in_bytes": 4730,
+        "sha256_in_prefix": "b5f201e176457438f44e38449fb89dd23170abd27591253075cfd2dcd74442b3"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/__pycache__/wrappers_pb2.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "59dca94bd00684f28933b7dff2db559e6b72e7e05fe8e2c9582154e80f05805c",
+        "size_in_bytes": 3219,
+        "sha256_in_prefix": "59dca94bd00684f28933b7dff2db559e6b72e7e05fe8e2c9582154e80f05805c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/any.py",
+        "path_type": "hardlink",
+        "sha256": "dfb9e9a3c2322f58bd85e87b0f18a1fd129013604a16ebfb9bd3576d6c6849da",
+        "size_in_bytes": 1319,
+        "sha256_in_prefix": "dfb9e9a3c2322f58bd85e87b0f18a1fd129013604a16ebfb9bd3576d6c6849da"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/any_pb2.py",
+        "path_type": "hardlink",
+        "sha256": "a07c237e6caebf29cc7e5c010cc63b58959847ac3dda1cf5fbde02b3212a5ddf",
+        "size_in_bytes": 1725,
+        "sha256_in_prefix": "a07c237e6caebf29cc7e5c010cc63b58959847ac3dda1cf5fbde02b3212a5ddf"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/api_pb2.py",
+        "path_type": "hardlink",
+        "sha256": "60e3b2c046a38880dc44716ef8deee9f820d0438e2ec1f48b5501306121098aa",
+        "size_in_bytes": 3600,
+        "sha256_in_prefix": "60e3b2c046a38880dc44716ef8deee9f820d0438e2ec1f48b5501306121098aa"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/compiler/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/compiler/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "6b1771adc075ff17be0755f0101cb329f4ef64c01649141b76a4d727c2e8d93e",
+        "size_in_bytes": 425,
+        "sha256_in_prefix": "6b1771adc075ff17be0755f0101cb329f4ef64c01649141b76a4d727c2e8d93e"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/compiler/__pycache__/plugin_pb2.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "b4a062f2be549b5d15f1f553e06f292c6df6a5676b69bc49caff04856e5ae38b",
+        "size_in_bytes": 3632,
+        "sha256_in_prefix": "b4a062f2be549b5d15f1f553e06f292c6df6a5676b69bc49caff04856e5ae38b"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/compiler/plugin_pb2.py",
+        "path_type": "hardlink",
+        "sha256": "ceb7690b77442e28150bd5f2bc6a9bf994cf7d8fe1efb1965a9a0dd635d4fb5a",
+        "size_in_bytes": 3797,
+        "sha256_in_prefix": "ceb7690b77442e28150bd5f2bc6a9bf994cf7d8fe1efb1965a9a0dd635d4fb5a"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/descriptor.py",
+        "path_type": "hardlink",
+        "sha256": "921b69e61b20aa933414942734c9de5ec1bf45a39f799c98135c4c5ff9b8b112",
+        "size_in_bytes": 53140,
+        "sha256_in_prefix": "921b69e61b20aa933414942734c9de5ec1bf45a39f799c98135c4c5ff9b8b112"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/descriptor_database.py",
+        "path_type": "hardlink",
+        "sha256": "ac34174291ef0bd496d35d2db8f3892bfc393bc15655483016b7b4ca4211f319",
+        "size_in_bytes": 6541,
+        "sha256_in_prefix": "ac34174291ef0bd496d35d2db8f3892bfc393bc15655483016b7b4ca4211f319"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/descriptor_pb2.py",
+        "path_type": "hardlink",
+        "sha256": "b4c932fabcbe0d134e11fadd729de38392f3846b3655881a473d43f32c6021fa",
+        "size_in_bytes": 371594,
+        "sha256_in_prefix": "b4c932fabcbe0d134e11fadd729de38392f3846b3655881a473d43f32c6021fa"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/descriptor_pool.py",
+        "path_type": "hardlink",
+        "sha256": "e31928fcf2f03be388c3c65ab4dfb24a343194ac18b9f7eb366d183aa56e4e59",
+        "size_in_bytes": 48864,
+        "sha256_in_prefix": "e31928fcf2f03be388c3c65ab4dfb24a343194ac18b9f7eb366d183aa56e4e59"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/duration.py",
+        "path_type": "hardlink",
+        "sha256": "bd04f05728a2c869b75b2dcb5bca21037b641a4ad42a84e7fe9e12744054f1b3",
+        "size_in_bytes": 2672,
+        "sha256_in_prefix": "bd04f05728a2c869b75b2dcb5bca21037b641a4ad42a84e7fe9e12744054f1b3"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/duration_pb2.py",
+        "path_type": "hardlink",
+        "sha256": "6667f71664f2facd658df18f0d5ffb52b9886ebba28edd55da2ba9ff31f31b14",
+        "size_in_bytes": 1805,
+        "sha256_in_prefix": "6667f71664f2facd658df18f0d5ffb52b9886ebba28edd55da2ba9ff31f31b14"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/empty_pb2.py",
+        "path_type": "hardlink",
+        "sha256": "56dd4140b5a7ed6d84a80a1e6d96a105114b10733f4326d440939f15da3f2b83",
+        "size_in_bytes": 1669,
+        "sha256_in_prefix": "56dd4140b5a7ed6d84a80a1e6d96a105114b10733f4326d440939f15da3f2b83"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/field_mask_pb2.py",
+        "path_type": "hardlink",
+        "sha256": "f4b78790d4a44499ebe814c5202a6ba3a4897cfff2a41645e5fc43d8334ace3c",
+        "size_in_bytes": 1765,
+        "sha256_in_prefix": "f4b78790d4a44499ebe814c5202a6ba3a4897cfff2a41645e5fc43d8334ace3c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "f1dfe4d64b0d588baa3c310412d3a3802dd7c7c9005c3dbed3847b9b126549bb",
+        "size_in_bytes": 272,
+        "sha256_in_prefix": "f1dfe4d64b0d588baa3c310412d3a3802dd7c7c9005c3dbed3847b9b126549bb"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "6353a7c5caf3d1d32cf1735cd1f17943e184bf4cd525345f1ed6436cb6c32296",
+        "size_in_bytes": 425,
+        "sha256_in_prefix": "6353a7c5caf3d1d32cf1735cd1f17943e184bf4cd525345f1ed6436cb6c32296"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/api_implementation.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "f88c6c90a5e32741fb1c6fe7226b165eaaba399589b20cda5fbffaf485962222",
+        "size_in_bytes": 3542,
+        "sha256_in_prefix": "f88c6c90a5e32741fb1c6fe7226b165eaaba399589b20cda5fbffaf485962222"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/builder.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "0b2ae2f9a1906d2c7041bde01c3c018f171c0fb17ab37518fd481893182c7076",
+        "size_in_bytes": 5489,
+        "sha256_in_prefix": "0b2ae2f9a1906d2c7041bde01c3c018f171c0fb17ab37518fd481893182c7076"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/containers.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "f9293f4fe3ac1cec5308e145bc4b40165ea21f5f957e05cbf89ca898f62927ea",
+        "size_in_bytes": 47213,
+        "sha256_in_prefix": "f9293f4fe3ac1cec5308e145bc4b40165ea21f5f957e05cbf89ca898f62927ea"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/decoder.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "974e537af34578d0f820410b623b630e67f1fb0e4622895f525cc048a5d34a6c",
+        "size_in_bytes": 38018,
+        "sha256_in_prefix": "974e537af34578d0f820410b623b630e67f1fb0e4622895f525cc048a5d34a6c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/encoder.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "bbc6bbd66fe3108ad3707c6f411f79f1427c9727bf00c1391e30c36f3cd1d64f",
+        "size_in_bytes": 33942,
+        "sha256_in_prefix": "bbc6bbd66fe3108ad3707c6f411f79f1427c9727bf00c1391e30c36f3cd1d64f"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/enum_type_wrapper.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "b8ccbb0a4f16125f8675f82e01294e26923b6cbb75536acb8458ac16d7402b49",
+        "size_in_bytes": 5240,
+        "sha256_in_prefix": "b8ccbb0a4f16125f8675f82e01294e26923b6cbb75536acb8458ac16d7402b49"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/extension_dict.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "bdf0f244892710ff8615209fc6f9c5f74aff056c304faf83c8a3d082f8470b83",
+        "size_in_bytes": 9172,
+        "sha256_in_prefix": "bdf0f244892710ff8615209fc6f9c5f74aff056c304faf83c8a3d082f8470b83"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/field_mask.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "8c0f073f0e5c02c9fb9e4f0029d8ddb5326b06a0e088ec189776d5070a1e6a19",
+        "size_in_bytes": 15189,
+        "sha256_in_prefix": "8c0f073f0e5c02c9fb9e4f0029d8ddb5326b06a0e088ec189776d5070a1e6a19"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/message_listener.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "3f3fec53e862e893f1a138df11c89ff520e64ab5bc34adac65fdae9759dcdcc7",
+        "size_in_bytes": 2727,
+        "sha256_in_prefix": "3f3fec53e862e893f1a138df11c89ff520e64ab5bc34adac65fdae9759dcdcc7"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/python_edition_defaults.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "69e0d49ea089521f710a106c3738e79ab6350acbd2db985596940bc23ad8256b",
+        "size_in_bytes": 805,
+        "sha256_in_prefix": "69e0d49ea089521f710a106c3738e79ab6350acbd2db985596940bc23ad8256b"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/python_message.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "b433b23c4955c95087f12989378c61deed16ddb65bbee532b43219b83f86a0e6",
+        "size_in_bytes": 68302,
+        "sha256_in_prefix": "b433b23c4955c95087f12989378c61deed16ddb65bbee532b43219b83f86a0e6"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/testing_refleaks.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "97098757512f4ef22d022b21898d4ca983a7e2652641265da01c1805681a57db",
+        "size_in_bytes": 6029,
+        "sha256_in_prefix": "97098757512f4ef22d022b21898d4ca983a7e2652641265da01c1805681a57db"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/type_checkers.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "d1a9db7227ba0da187a40a71964e0cae45359997746848bd6e142c8d50bfb530",
+        "size_in_bytes": 21814,
+        "sha256_in_prefix": "d1a9db7227ba0da187a40a71964e0cae45359997746848bd6e142c8d50bfb530"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/well_known_types.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "252c6ba66b82be0f1b954900ad2a852e4b2d6ac5d0c2fb2c47e6709b8263f1c3",
+        "size_in_bytes": 35830,
+        "sha256_in_prefix": "252c6ba66b82be0f1b954900ad2a852e4b2d6ac5d0c2fb2c47e6709b8263f1c3"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/__pycache__/wire_format.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "2ec2fa5b2c2f28433218abc873c024559f341587a3cf19f41faca185b8b507d3",
+        "size_in_bytes": 8758,
+        "sha256_in_prefix": "2ec2fa5b2c2f28433218abc873c024559f341587a3cf19f41faca185b8b507d3"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/api_implementation.py",
+        "path_type": "hardlink",
+        "sha256": "110ec42264b12432e2337017a10c2eb83ecad0bcf9d34ef6092d6daedd9bceaa",
+        "size_in_bytes": 4669,
+        "sha256_in_prefix": "110ec42264b12432e2337017a10c2eb83ecad0bcf9d34ef6092d6daedd9bceaa"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/builder.py",
+        "path_type": "hardlink",
+        "sha256": "bf4555d175455ff4ffd22a6606ec7681187a5ddcbfad92965e05679471469c0a",
+        "size_in_bytes": 4159,
+        "sha256_in_prefix": "bf4555d175455ff4ffd22a6606ec7681187a5ddcbfad92965e05679471469c0a"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/containers.py",
+        "path_type": "hardlink",
+        "sha256": "c20625b850743674adbcbc58e01753362dd62cc8ae5522617931b33968a4af1c",
+        "size_in_bytes": 23453,
+        "sha256_in_prefix": "c20625b850743674adbcbc58e01753362dd62cc8ae5522617931b33968a4af1c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/decoder.py",
+        "path_type": "hardlink",
+        "sha256": "5760b9908cae06870d1eb43120408494fd5beab21c65b726aab2c82ec9f0180d",
+        "size_in_bytes": 38007,
+        "sha256_in_prefix": "5760b9908cae06870d1eb43120408494fd5beab21c65b726aab2c82ec9f0180d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/encoder.py",
+        "path_type": "hardlink",
+        "sha256": "56e8e9ddb535d1d2c16ac52745a199283f994cbabbcc4180f302a1ee654b47e8",
+        "size_in_bytes": 27297,
+        "sha256_in_prefix": "56e8e9ddb535d1d2c16ac52745a199283f994cbabbcc4180f302a1ee654b47e8"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/enum_type_wrapper.py",
+        "path_type": "hardlink",
+        "sha256": "3cd84af3b6bf34fd4921f147b981626e913884774761ac17c2a671304b6fb2fa",
+        "size_in_bytes": 3747,
+        "sha256_in_prefix": "3cd84af3b6bf34fd4921f147b981626e913884774761ac17c2a671304b6fb2fa"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/extension_dict.py",
+        "path_type": "hardlink",
+        "sha256": "e1a7f4877da3ab90702fbb81eb29b78a9773cf79131fbe5618c1cb1e5b86b0d0",
+        "size_in_bytes": 7141,
+        "sha256_in_prefix": "e1a7f4877da3ab90702fbb81eb29b78a9773cf79131fbe5618c1cb1e5b86b0d0"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/field_mask.py",
+        "path_type": "hardlink",
+        "sha256": "e54f99617037ec0a183fb8aa6096567f09c5be3cb308116d40e221c4889fccac",
+        "size_in_bytes": 11134,
+        "sha256_in_prefix": "e54f99617037ec0a183fb8aa6096567f09c5be3cb308116d40e221c4889fccac"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/message_listener.py",
+        "path_type": "hardlink",
+        "sha256": "ba1f2f894fccbd67437b82a5d780aba26295140cc130f94ccc5678bdec3f5097",
+        "size_in_bytes": 2008,
+        "sha256_in_prefix": "ba1f2f894fccbd67437b82a5d780aba26295140cc130f94ccc5678bdec3f5097"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/python_edition_defaults.py",
+        "path_type": "hardlink",
+        "sha256": "26e1f972cc8e26977545eac889e7e426bda276ae26694750adda6f4176fbc336",
+        "size_in_bytes": 617,
+        "sha256_in_prefix": "26e1f972cc8e26977545eac889e7e426bda276ae26694750adda6f4176fbc336"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/python_message.py",
+        "path_type": "hardlink",
+        "sha256": "c9fa30e6375d97c0209ae9beeab037f8c60a52f2789d340824a8c827692056b9",
+        "size_in_bytes": 58037,
+        "sha256_in_prefix": "c9fa30e6375d97c0209ae9beeab037f8c60a52f2789d340824a8c827692056b9"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/testing_refleaks.py",
+        "path_type": "hardlink",
+        "sha256": "5678ad2c14e7ca759c6b23ecbc795270c64273366ceef7f4ff1f1cb0f141c418",
+        "size_in_bytes": 4495,
+        "sha256_in_prefix": "5678ad2c14e7ca759c6b23ecbc795270c64273366ceef7f4ff1f1cb0f141c418"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/type_checkers.py",
+        "path_type": "hardlink",
+        "sha256": "a42416940e0b25032b2db824989ced037db6650f7326cc7c0ec8e591dcf58527",
+        "size_in_bytes": 16585,
+        "sha256_in_prefix": "a42416940e0b25032b2db824989ced037db6650f7326cc7c0ec8e591dcf58527"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/well_known_types.py",
+        "path_type": "hardlink",
+        "sha256": "2262fd61bccbe1db7c2620c456db09b9baeb911369d8e67cc81003ac9a6505cf",
+        "size_in_bytes": 23338,
+        "sha256_in_prefix": "2262fd61bccbe1db7c2620c456db09b9baeb911369d8e67cc81003ac9a6505cf"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/internal/wire_format.py",
+        "path_type": "hardlink",
+        "sha256": "11b01765d6f6de208e6c267136068cc7cf95445d948e0c8fac1093b55d74471f",
+        "size_in_bytes": 7087,
+        "sha256_in_prefix": "11b01765d6f6de208e6c267136068cc7cf95445d948e0c8fac1093b55d74471f"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/json_format.py",
+        "path_type": "hardlink",
+        "sha256": "6ccd8530198cb6addf052e7f2b3f17ee1461fb104eca6a2a95cb7fa3448aaaed",
+        "size_in_bytes": 38466,
+        "sha256_in_prefix": "6ccd8530198cb6addf052e7f2b3f17ee1461fb104eca6a2a95cb7fa3448aaaed"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/message.py",
+        "path_type": "hardlink",
+        "sha256": "21ec9013af2b8ff61c521cb6d174b90ebded536eff25867918b2c79be4db6c3e",
+        "size_in_bytes": 14917,
+        "sha256_in_prefix": "21ec9013af2b8ff61c521cb6d174b90ebded536eff25867918b2c79be4db6c3e"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/message_factory.py",
+        "path_type": "hardlink",
+        "sha256": "b842ea4625a8fb7a4126ea67413947b06266803277a781ea5f74fb778e8c32e8",
+        "size_in_bytes": 6607,
+        "sha256_in_prefix": "b842ea4625a8fb7a4126ea67413947b06266803277a781ea5f74fb778e8c32e8"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/proto.py",
+        "path_type": "hardlink",
+        "sha256": "72ea8cb6569c6ac8d335075fc8a893b9b10a5cd6a981d004727413bfae409a81",
+        "size_in_bytes": 4389,
+        "sha256_in_prefix": "72ea8cb6569c6ac8d335075fc8a893b9b10a5cd6a981d004727413bfae409a81"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/proto_builder.py",
+        "path_type": "hardlink",
+        "sha256": "a465362ffa4f11893295992bbc7302507d8f156bdcf7023e6b0c13ec5e62ef8d",
+        "size_in_bytes": 4203,
+        "sha256_in_prefix": "a465362ffa4f11893295992bbc7302507d8f156bdcf7023e6b0c13ec5e62ef8d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/proto_json.py",
+        "path_type": "hardlink",
+        "sha256": "4526fc9f4c580e43da32f3a4be36e356dbae8e2e180d676d695c1dea0cd9c232",
+        "size_in_bytes": 2947,
+        "sha256_in_prefix": "4526fc9f4c580e43da32f3a4be36e356dbae8e2e180d676d695c1dea0cd9c232"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/proto_text.py",
+        "path_type": "hardlink",
+        "sha256": "a21d97dc8de43180ae120d7b46c914568d9a39f635ce22df74d6fe3ab4ce2a6d",
+        "size_in_bytes": 4646,
+        "sha256_in_prefix": "a21d97dc8de43180ae120d7b46c914568d9a39f635ce22df74d6fe3ab4ce2a6d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/pyext/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/pyext/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "64ee0948209c2800e249e1aee3e60bda28b78eb7aefe7b7085e100d05d2775d0",
+        "size_in_bytes": 422,
+        "sha256_in_prefix": "64ee0948209c2800e249e1aee3e60bda28b78eb7aefe7b7085e100d05d2775d0"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/pyext/__pycache__/cpp_message.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "0a67185d5f769b57f47dd320692f7a8c2d7d2c39aa304b81e5266828dfc413a8",
+        "size_in_bytes": 1930,
+        "sha256_in_prefix": "0a67185d5f769b57f47dd320692f7a8c2d7d2c39aa304b81e5266828dfc413a8"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/pyext/cpp_message.py",
+        "path_type": "hardlink",
+        "sha256": "f2e4ab597f640f71cf4619edbd33dce1b8277d0d81cd7f453c2ef70a089f5c0c",
+        "size_in_bytes": 1715,
+        "sha256_in_prefix": "f2e4ab597f640f71cf4619edbd33dce1b8277d0d81cd7f453c2ef70a089f5c0c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/reflection.py",
+        "path_type": "hardlink",
+        "sha256": "80c55f5839a772411ba78bd347980aab61c3c116ff788e6b7f29593a81529844",
+        "size_in_bytes": 1241,
+        "sha256_in_prefix": "80c55f5839a772411ba78bd347980aab61c3c116ff788e6b7f29593a81529844"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/runtime_version.py",
+        "path_type": "hardlink",
+        "sha256": "230f6b992a024e412f02b0a2faaa8c335ff0d430107cee513353e224a0292de3",
+        "size_in_bytes": 3033,
+        "sha256_in_prefix": "230f6b992a024e412f02b0a2faaa8c335ff0d430107cee513353e224a0292de3"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/service_reflection.py",
+        "path_type": "hardlink",
+        "sha256": "5871251a73e0cb00ed9f75fcc4a54db1964e0a024e4f38290324ddfab9822865",
+        "size_in_bytes": 10058,
+        "sha256_in_prefix": "5871251a73e0cb00ed9f75fcc4a54db1964e0a024e4f38290324ddfab9822865"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/source_context_pb2.py",
+        "path_type": "hardlink",
+        "sha256": "68957c4f11f045590b42f114501ecc6e8f81bb7b370f5cfe1f56b8565576e632",
+        "size_in_bytes": 1791,
+        "sha256_in_prefix": "68957c4f11f045590b42f114501ecc6e8f81bb7b370f5cfe1f56b8565576e632"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/struct_pb2.py",
+        "path_type": "hardlink",
+        "sha256": "a9f1b33e3eef94995a7891721530f0801ac91c3b47a2650487772bce88cf6d47",
+        "size_in_bytes": 3061,
+        "sha256_in_prefix": "a9f1b33e3eef94995a7891721530f0801ac91c3b47a2650487772bce88cf6d47"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/symbol_database.py",
+        "path_type": "hardlink",
+        "sha256": "b34a44c6e63226f8b5ab4a43f36004a09b47d840d9daf019088aa36bce0229c7",
+        "size_in_bytes": 5752,
+        "sha256_in_prefix": "b34a44c6e63226f8b5ab4a43f36004a09b47d840d9daf019088aa36bce0229c7"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/testdata/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/testdata/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "c4a27cb896ce6b6e456cbdfb01863ffd35da529a50ba5662c6b1f85e99fdb8fd",
+        "size_in_bytes": 425,
+        "sha256_in_prefix": "c4a27cb896ce6b6e456cbdfb01863ffd35da529a50ba5662c6b1f85e99fdb8fd"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/text_encoding.py",
+        "path_type": "hardlink",
+        "sha256": "028d50e8e3fc8b8a7c543b6fa5ef2e5b50635fb69066f909820be115862b07bc",
+        "size_in_bytes": 3621,
+        "sha256_in_prefix": "028d50e8e3fc8b8a7c543b6fa5ef2e5b50635fb69066f909820be115862b07bc"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/text_format.py",
+        "path_type": "hardlink",
+        "sha256": "7a008a78a316a3f28a5c59c011723a892ee29fa511a9b267c6687c75a95e3106",
+        "size_in_bytes": 64853,
+        "sha256_in_prefix": "7a008a78a316a3f28a5c59c011723a892ee29fa511a9b267c6687c75a95e3106"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/timestamp.py",
+        "path_type": "hardlink",
+        "sha256": "b36dcb5aaea10e2148780b55527f0bc1f11ce5a44ced60304f3fe109a3959dd9",
+        "size_in_bytes": 3133,
+        "sha256_in_prefix": "b36dcb5aaea10e2148780b55527f0bc1f11ce5a44ced60304f3fe109a3959dd9"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/timestamp_pb2.py",
+        "path_type": "hardlink",
+        "sha256": "b706e5b6f44aae0c4e5f5c60c52e27a792a5b81e5059322966a76eb336e069bc",
+        "size_in_bytes": 1815,
+        "sha256_in_prefix": "b706e5b6f44aae0c4e5f5c60c52e27a792a5b81e5059322966a76eb336e069bc"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/type_pb2.py",
+        "path_type": "hardlink",
+        "sha256": "4009f7cc6c5e92c143d553fdcaf3474b022149246177ec34c3eef942bc1d3050",
+        "size_in_bytes": 5438,
+        "sha256_in_prefix": "4009f7cc6c5e92c143d553fdcaf3474b022149246177ec34c3eef942bc1d3050"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/unknown_fields.py",
+        "path_type": "hardlink",
+        "sha256": "af7089d9ee3f5d4ab8d5372007cc3a134c99c71cd24c240b1780bb38e1daf65a",
+        "size_in_bytes": 3065,
+        "sha256_in_prefix": "af7089d9ee3f5d4ab8d5372007cc3a134c99c71cd24c240b1780bb38e1daf65a"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/util/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/util/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "hardlink",
+        "sha256": "8a8931e013d38216dd4ec46372ddb81ea66d23c3520841688e11e378cbfeb2da",
+        "size_in_bytes": 421,
+        "sha256_in_prefix": "8a8931e013d38216dd4ec46372ddb81ea66d23c3520841688e11e378cbfeb2da"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/google/protobuf/wrappers_pb2.py",
+        "path_type": "hardlink",
+        "sha256": "937f5f04c7b3331b8cd3d8619dab62bf25f6f8d161261bfa18bcad8a3c3f6797",
+        "size_in_bytes": 3037,
+        "sha256_in_prefix": "937f5f04c7b3331b8cd3d8619dab62bf25f6f8d161261bfa18bcad8a3c3f6797"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/protobuf-7.35.1.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/protobuf-7.35.1.dist-info/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d",
+        "size_in_bytes": 1732,
+        "sha256_in_prefix": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/protobuf-7.35.1.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "1c58cfd7acd805c087ceb1f14c27cdba3c52d074e1d7b05dacf31fdf413c0a8c",
+        "size_in_bytes": 595,
+        "sha256_in_prefix": "1c58cfd7acd805c087ceb1f14c27cdba3c52d074e1d7b05dacf31fdf413c0a8c"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/protobuf-7.35.1.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "6c6644f1718e6e0453039974857a48a629e4af3fe14cc598cf94263d8e11eaf0",
+        "size_in_bytes": 9058,
+        "sha256_in_prefix": "6c6644f1718e6e0453039974857a48a629e4af3fe14cc598cf94263d8e11eaf0"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/protobuf-7.35.1.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/protobuf-7.35.1.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "11027607a914b034c820a69b9205da3e174ff96fc213cd2b29e36b993993394d",
+        "size_in_bytes": 109,
+        "sha256_in_prefix": "11027607a914b034c820a69b9205da3e174ff96fc213cd2b29e36b993993394d"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/protobuf-7.35.1.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "2a110adc29d96e51704d5bf92dd63433ed65f833bc709d3ad910699e1508517e",
+        "size_in_bytes": 367,
+        "sha256_in_prefix": "2a110adc29d96e51704d5bf92dd63433ed65f833bc709d3ad910699e1508517e"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/protobuf-7.35.1-py315hcd5963c_7",
+    "type": 1
+  }
+}

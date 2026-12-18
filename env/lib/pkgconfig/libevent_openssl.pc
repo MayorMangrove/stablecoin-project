@@ -1,0 +1,16 @@
+#libevent pkg-config source file
+
+prefix=/Users/aaravkumar/Desktop/finance/stablecoin project/env
+exec_prefix=/Users/aaravkumar/Desktop/finance/stablecoin project/env
+libdir=/Users/aaravkumar/Desktop/finance/stablecoin project/env/lib
+includedir=/Users/aaravkumar/Desktop/finance/stablecoin project/env/include
+
+Name: libevent_openssl
+Description: libevent_openssl adds openssl-based TLS support to libevent
+Version: 2.1.13
+Requires: libevent
+Conflicts:
+Libs: -L${libdir} -levent_openssl
+Libs.private:   -L/Users/aaravkumar/Desktop/finance/stablecoin project/env/lib/libssl.dylib -L/Users/aaravkumar/Desktop/finance/stablecoin project/env/lib/libcrypto.dylib
+Cflags: -I${includedir} 
+

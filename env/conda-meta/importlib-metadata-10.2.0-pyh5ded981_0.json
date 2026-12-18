@@ -1,0 +1,350 @@
+{
+  "name": "importlib-metadata",
+  "version": "10.2.0",
+  "build": "pyh5ded981_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "importlib-metadata-10.2.0-pyh5ded981_0.conda",
+  "md5": "77a7e23d5556d3d4c2e56e7bc19858b6",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/importlib-metadata-10.2.0-pyh5ded981_0.conda",
+  "sha256": "4670f36095cdff467bb855d0f63380aa70ce477dee7e658c325f607f5c361aa2",
+  "depends": [
+    "python >=3.11",
+    "zipp >=3.20",
+    "lazy-importer >=0.1",
+    "python"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "Apache-2.0",
+  "package_type": "noarch_python",
+  "timestamp": 1797404922000,
+  "size": 39335,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/importlib-metadata-10.2.0-pyh5ded981_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/importlib-metadata-10.2.0-pyh5ded981_0",
+  "files": [
+    "lib/python3.15/site-packages/importlib_metadata/__init__.py",
+    "lib/python3.15/site-packages/importlib_metadata/_adapters.py",
+    "lib/python3.15/site-packages/importlib_metadata/_collections.py",
+    "lib/python3.15/site-packages/importlib_metadata/_compat/__init__.py",
+    "lib/python3.15/site-packages/importlib_metadata/_compat/_functools.py",
+    "lib/python3.15/site-packages/importlib_metadata/_compat/localize.py",
+    "lib/python3.15/site-packages/importlib_metadata/_context.py",
+    "lib/python3.15/site-packages/importlib_metadata/_functools.py",
+    "lib/python3.15/site-packages/importlib_metadata/_itertools.py",
+    "lib/python3.15/site-packages/importlib_metadata/_meta.py",
+    "lib/python3.15/site-packages/importlib_metadata/_text.py",
+    "lib/python3.15/site-packages/importlib_metadata/compat/__init__.py",
+    "lib/python3.15/site-packages/importlib_metadata/compat/py311.py",
+    "lib/python3.15/site-packages/importlib_metadata/compat/py312.py",
+    "lib/python3.15/site-packages/importlib_metadata/compat/py314.py",
+    "lib/python3.15/site-packages/importlib_metadata/diagnose.py",
+    "lib/python3.15/site-packages/importlib_metadata/py.typed",
+    "lib/python3.15/site-packages/importlib_metadata-10.2.0.dist-info/INSTALLER",
+    "lib/python3.15/site-packages/importlib_metadata-10.2.0.dist-info/METADATA",
+    "lib/python3.15/site-packages/importlib_metadata-10.2.0.dist-info/RECORD",
+    "lib/python3.15/site-packages/importlib_metadata-10.2.0.dist-info/REQUESTED",
+    "lib/python3.15/site-packages/importlib_metadata-10.2.0.dist-info/WHEEL",
+    "lib/python3.15/site-packages/importlib_metadata-10.2.0.dist-info/direct_url.json",
+    "lib/python3.15/site-packages/importlib_metadata-10.2.0.dist-info/licenses/LICENSE",
+    "lib/python3.15/site-packages/importlib_metadata-10.2.0.dist-info/top_level.txt",
+    "lib/python3.15/site-packages/importlib_metadata-10.2.0.dist-info/uv_build.json",
+    "lib/python3.15/site-packages/importlib_metadata-10.2.0.dist-info/uv_cache.json",
+    "lib/python3.15/site-packages/importlib_metadata/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/importlib_metadata/__pycache__/_adapters.cpython-315.pyc",
+    "lib/python3.15/site-packages/importlib_metadata/__pycache__/_collections.cpython-315.pyc",
+    "lib/python3.15/site-packages/importlib_metadata/_compat/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/importlib_metadata/_compat/__pycache__/_functools.cpython-315.pyc",
+    "lib/python3.15/site-packages/importlib_metadata/_compat/__pycache__/localize.cpython-315.pyc",
+    "lib/python3.15/site-packages/importlib_metadata/__pycache__/_context.cpython-315.pyc",
+    "lib/python3.15/site-packages/importlib_metadata/__pycache__/_functools.cpython-315.pyc",
+    "lib/python3.15/site-packages/importlib_metadata/__pycache__/_itertools.cpython-315.pyc",
+    "lib/python3.15/site-packages/importlib_metadata/__pycache__/_meta.cpython-315.pyc",
+    "lib/python3.15/site-packages/importlib_metadata/__pycache__/_text.cpython-315.pyc",
+    "lib/python3.15/site-packages/importlib_metadata/compat/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/importlib_metadata/compat/__pycache__/py311.cpython-315.pyc",
+    "lib/python3.15/site-packages/importlib_metadata/compat/__pycache__/py312.cpython-315.pyc",
+    "lib/python3.15/site-packages/importlib_metadata/compat/__pycache__/py314.cpython-315.pyc",
+    "lib/python3.15/site-packages/importlib_metadata/__pycache__/diagnose.cpython-315.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/importlib_metadata/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "cbebacf5e3f52828648042326204bc5a6ead6145b6560b6afae66ae7a709d507",
+        "size_in_bytes": 42219,
+        "sha256_in_prefix": "cbebacf5e3f52828648042326204bc5a6ead6145b6560b6afae66ae7a709d507"
+      },
+      {
+        "_path": "site-packages/importlib_metadata/_adapters.py",
+        "path_type": "hardlink",
+        "sha256": "f31d4934c871ef127f1df4a4e6ea7bfae17aa279a5f1a40e47688bdec173be96",
+        "size_in_bytes": 3907,
+        "sha256_in_prefix": "f31d4934c871ef127f1df4a4e6ea7bfae17aa279a5f1a40e47688bdec173be96"
+      },
+      {
+        "_path": "site-packages/importlib_metadata/_collections.py",
+        "path_type": "hardlink",
+        "sha256": "0b1021ce5177835af0bbf7cc881e7726d450894161d11822329a0ebe62bfa1c8",
+        "size_in_bytes": 760,
+        "sha256_in_prefix": "0b1021ce5177835af0bbf7cc881e7726d450894161d11822329a0ebe62bfa1c8"
+      },
+      {
+        "_path": "site-packages/importlib_metadata/_compat/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "0cff0731dd61c15384fd9c9aed7ea5407246b3f588e2363a98d86bfa3d805244",
+        "size_in_bytes": 1661,
+        "sha256_in_prefix": "0cff0731dd61c15384fd9c9aed7ea5407246b3f588e2363a98d86bfa3d805244"
+      },
+      {
+        "_path": "site-packages/importlib_metadata/_compat/_functools.py",
+        "path_type": "hardlink",
+        "sha256": "3fb9854507b275ea3f334c8d64589c78c7ea1c3b8581305a5d20ee7f36d400fd",
+        "size_in_bytes": 1777,
+        "sha256_in_prefix": "3fb9854507b275ea3f334c8d64589c78c7ea1c3b8581305a5d20ee7f36d400fd"
+      },
+      {
+        "_path": "site-packages/importlib_metadata/_compat/localize.py",
+        "path_type": "hardlink",
+        "sha256": "633ac3183df52a7ece98c331f8cac71be49a01e03b68f57799bce540bd3cf40f",
+        "size_in_bytes": 3949,
+        "sha256_in_prefix": "633ac3183df52a7ece98c331f8cac71be49a01e03b68f57799bce540bd3cf40f"
+      },
+      {
+        "_path": "site-packages/importlib_metadata/_context.py",
+        "path_type": "hardlink",
+        "sha256": "f90c0a260f5ff19a908409c8e1f6f990470d8924346657257332e608e59efd29",
+        "size_in_bytes": 2672,
+        "sha256_in_prefix": "f90c0a260f5ff19a908409c8e1f6f990470d8924346657257332e608e59efd29"
+      },
+      {
+        "_path": "site-packages/importlib_metadata/_functools.py",
+        "path_type": "hardlink",
+        "sha256": "8553c3fb141917af095c08503b30eaa6c0fe81abf6f066b4a754ffc03ccbbb07",
+        "size_in_bytes": 3537,
+        "sha256_in_prefix": "8553c3fb141917af095c08503b30eaa6c0fe81abf6f066b4a754ffc03ccbbb07"
+      },
+      {
+        "_path": "site-packages/importlib_metadata/_itertools.py",
+        "path_type": "hardlink",
+        "sha256": "9ccbe9f527c7010fc96302b82f68bae25af71915c69589629064d5cd66f2b3f1",
+        "size_in_bytes": 5351,
+        "sha256_in_prefix": "9ccbe9f527c7010fc96302b82f68bae25af71915c69589629064d5cd66f2b3f1"
+      },
+      {
+        "_path": "site-packages/importlib_metadata/_meta.py",
+        "path_type": "hardlink",
+        "sha256": "8543950c2a8370bc32b39ebeb583775a76a9c5a69b160b04f1354d1528a40168",
+        "size_in_bytes": 3922,
+        "sha256_in_prefix": "8543950c2a8370bc32b39ebeb583775a76a9c5a69b160b04f1354d1528a40168"
+      },
+      {
+        "_path": "site-packages/importlib_metadata/_text.py",
+        "path_type": "hardlink",
+        "sha256": "adb61c01f392bc61a877480c46e36d6f9c07842966850e856fafa21cfbb0ce7a",
+        "size_in_bytes": 2175,
+        "sha256_in_prefix": "adb61c01f392bc61a877480c46e36d6f9c07842966850e856fafa21cfbb0ce7a"
+      },
+      {
+        "_path": "site-packages/importlib_metadata/compat/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/importlib_metadata/compat/py311.py",
+        "path_type": "hardlink",
+        "sha256": "43572e1aa0f7973979ff4881f356272eecfd9ae28a280fd0718493654b61d9e0",
+        "size_in_bytes": 891,
+        "sha256_in_prefix": "43572e1aa0f7973979ff4881f356272eecfd9ae28a280fd0718493654b61d9e0"
+      },
+      {
+        "_path": "site-packages/importlib_metadata/compat/py312.py",
+        "path_type": "hardlink",
+        "sha256": "196041faa542644fbc6f82251ce89bd5263799591c9dbeeef544b11bc0fc70b3",
+        "size_in_bytes": 932,
+        "sha256_in_prefix": "196041faa542644fbc6f82251ce89bd5263799591c9dbeeef544b11bc0fc70b3"
+      },
+      {
+        "_path": "site-packages/importlib_metadata/compat/py314.py",
+        "path_type": "hardlink",
+        "sha256": "5e224968425a31eb0a01173cbf3631d54f88c8b5b6cc8d38664bf6fc3f6d103c",
+        "size_in_bytes": 1393,
+        "sha256_in_prefix": "5e224968425a31eb0a01173cbf3631d54f88c8b5b6cc8d38664bf6fc3f6d103c"
+      },
+      {
+        "_path": "site-packages/importlib_metadata/diagnose.py",
+        "path_type": "hardlink",
+        "sha256": "a814e129558d4e40242823dd20d9c199b3f6f7f1e091488ceae5894c92875258",
+        "size_in_bytes": 836,
+        "sha256_in_prefix": "a814e129558d4e40242823dd20d9c199b3f6f7f1e091488ceae5894c92875258"
+      },
+      {
+        "_path": "site-packages/importlib_metadata/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/importlib_metadata-10.2.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc",
+        "size_in_bytes": 6,
+        "sha256_in_prefix": "bc33022edcb7639ff53355b4e91dade50a0bbf0299efeb6171d1ec0ba5029cfc"
+      },
+      {
+        "_path": "site-packages/importlib_metadata-10.2.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "525bca4c4de9f3566cc8f52b5c9d18b9705bc7c29e72c666339637dbcf8b8ba1",
+        "size_in_bytes": 4595,
+        "sha256_in_prefix": "525bca4c4de9f3566cc8f52b5c9d18b9705bc7c29e72c666339637dbcf8b8ba1"
+      },
+      {
+        "_path": "site-packages/importlib_metadata-10.2.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "37120431abd881e6f674b87959ce578a6f6c940cd45e28be6723aaa6ef8bc92c",
+        "size_in_bytes": 2484,
+        "sha256_in_prefix": "37120431abd881e6f674b87959ce578a6f6c940cd45e28be6723aaa6ef8bc92c"
+      },
+      {
+        "_path": "site-packages/importlib_metadata-10.2.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/importlib_metadata-10.2.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa"
+      },
+      {
+        "_path": "site-packages/importlib_metadata-10.2.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "fb77c6ced4b1a15cb3b28e6ad3bfe5aa1afe20463e17e2ecc841d477ac976a61",
+        "size_in_bytes": 135,
+        "sha256_in_prefix": "fb77c6ced4b1a15cb3b28e6ad3bfe5aa1afe20463e17e2ecc841d477ac976a61"
+      },
+      {
+        "_path": "site-packages/importlib_metadata-10.2.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "e2f7bb0557e7a381499f15baa7c1d776d83d6616599179d71d3109b8e39f7b25",
+        "size_in_bytes": 10278,
+        "sha256_in_prefix": "e2f7bb0557e7a381499f15baa7c1d776d83d6616599179d71d3109b8e39f7b25"
+      },
+      {
+        "_path": "site-packages/importlib_metadata-10.2.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "08eddf0fdcb29403625e4acca38a872d5fe6a972f6b02e4914a82dd725804fe0",
+        "size_in_bytes": 19,
+        "sha256_in_prefix": "08eddf0fdcb29403625e4acca38a872d5fe6a972f6b02e4914a82dd725804fe0"
+      },
+      {
+        "_path": "site-packages/importlib_metadata-10.2.0.dist-info/uv_build.json",
+        "path_type": "hardlink",
+        "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "size_in_bytes": 2,
+        "sha256_in_prefix": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      },
+      {
+        "_path": "site-packages/importlib_metadata-10.2.0.dist-info/uv_cache.json",
+        "path_type": "hardlink",
+        "sha256": "b8ce71c12681867a41422333cac2eecb32046f9b79282ec32238879bfc1d78ed",
+        "size_in_bytes": 137,
+        "sha256_in_prefix": "b8ce71c12681867a41422333cac2eecb32046f9b79282ec32238879bfc1d78ed"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/importlib_metadata/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 72701
+      },
+      {
+        "_path": "lib/python3.15/site-packages/importlib_metadata/__pycache__/_adapters.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6204
+      },
+      {
+        "_path": "lib/python3.15/site-packages/importlib_metadata/__pycache__/_collections.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2233
+      },
+      {
+        "_path": "lib/python3.15/site-packages/importlib_metadata/_compat/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2652
+      },
+      {
+        "_path": "lib/python3.15/site-packages/importlib_metadata/_compat/__pycache__/_functools.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 2430
+      },
+      {
+        "_path": "lib/python3.15/site-packages/importlib_metadata/_compat/__pycache__/localize.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 5490
+      },
+      {
+        "_path": "lib/python3.15/site-packages/importlib_metadata/__pycache__/_context.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4075
+      },
+      {
+        "_path": "lib/python3.15/site-packages/importlib_metadata/__pycache__/_functools.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4585
+      },
+      {
+        "_path": "lib/python3.15/site-packages/importlib_metadata/__pycache__/_itertools.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 6541
+      },
+      {
+        "_path": "lib/python3.15/site-packages/importlib_metadata/__pycache__/_meta.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12499
+      },
+      {
+        "_path": "lib/python3.15/site-packages/importlib_metadata/__pycache__/_text.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3837
+      },
+      {
+        "_path": "lib/python3.15/site-packages/importlib_metadata/compat/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 167
+      },
+      {
+        "_path": "lib/python3.15/site-packages/importlib_metadata/compat/__pycache__/py311.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1480
+      },
+      {
+        "_path": "lib/python3.15/site-packages/importlib_metadata/compat/__pycache__/py312.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1601
+      },
+      {
+        "_path": "lib/python3.15/site-packages/importlib_metadata/compat/__pycache__/py314.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1133
+      },
+      {
+        "_path": "lib/python3.15/site-packages/importlib_metadata/__pycache__/diagnose.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 1809
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/importlib-metadata-10.2.0-pyh5ded981_0",
+    "type": 1
+  }
+}

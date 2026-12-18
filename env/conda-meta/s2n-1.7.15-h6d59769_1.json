@@ -1,0 +1,184 @@
+{
+  "name": "s2n",
+  "version": "1.7.15",
+  "build": "h6d59769_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "s2n-1.7.15-h6d59769_1.conda",
+  "md5": "8e3c9998c547fb8b22c0b56e91f3f6ce",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/s2n-1.7.15-h6d59769_1.conda",
+  "sha256": "e0d92136dfb372b4c75a2620aac1981d7e05c89ebeb7db03b832af141499bcb1",
+  "depends": [
+    "__osx >=11.0",
+    "openssl >=3.5.10,<4.0a0"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1796637258000,
+  "size": 284324,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/s2n-1.7.15-h6d59769_1.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/s2n-1.7.15-h6d59769_1",
+  "files": [
+    "include/s2n.h",
+    "include/s2n/unstable/allow_ip_in_cn.h",
+    "include/s2n/unstable/async_offload.h",
+    "include/s2n/unstable/cert_authorities.h",
+    "include/s2n/unstable/cleanup.h",
+    "include/s2n/unstable/crl.h",
+    "include/s2n/unstable/custom_x509_extensions.h",
+    "include/s2n/unstable/events.h",
+    "include/s2n/unstable/fingerprint.h",
+    "include/s2n/unstable/ktls.h",
+    "include/s2n/unstable/npn.h",
+    "include/s2n/unstable/renegotiate.h",
+    "lib/libs2n.1.0.0.dylib",
+    "lib/libs2n.1.dylib",
+    "lib/libs2n.dylib",
+    "lib/s2n/cmake/modules/Findcrypto.cmake",
+    "lib/s2n/cmake/s2n-config.cmake",
+    "lib/s2n/cmake/shared/s2n-targets-release.cmake",
+    "lib/s2n/cmake/shared/s2n-targets.cmake"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/s2n.h",
+        "path_type": "hardlink",
+        "sha256": "5d9a999aee852c60a2eb78a8208465315b0b5d811aa0b86c1680b2167d7e8055",
+        "size_in_bytes": 193552,
+        "sha256_in_prefix": "5d9a999aee852c60a2eb78a8208465315b0b5d811aa0b86c1680b2167d7e8055"
+      },
+      {
+        "_path": "include/s2n/unstable/allow_ip_in_cn.h",
+        "path_type": "hardlink",
+        "sha256": "69c93cc190daac07d8e554b0da0bf9c7e8b10cf447be089c8f33996b3ee9e618",
+        "size_in_bytes": 1930,
+        "sha256_in_prefix": "69c93cc190daac07d8e554b0da0bf9c7e8b10cf447be089c8f33996b3ee9e618"
+      },
+      {
+        "_path": "include/s2n/unstable/async_offload.h",
+        "path_type": "hardlink",
+        "sha256": "081bd3b8574ff6f01509c7b2793b5e5a40f6ed1125a52d5f06bb38fb3e8c72ae",
+        "size_in_bytes": 4483,
+        "sha256_in_prefix": "081bd3b8574ff6f01509c7b2793b5e5a40f6ed1125a52d5f06bb38fb3e8c72ae"
+      },
+      {
+        "_path": "include/s2n/unstable/cert_authorities.h",
+        "path_type": "hardlink",
+        "sha256": "c4071035675c5dba09bc5c025a979fc0c7aac270d9e122779369e24a38798645",
+        "size_in_bytes": 4681,
+        "sha256_in_prefix": "c4071035675c5dba09bc5c025a979fc0c7aac270d9e122779369e24a38798645"
+      },
+      {
+        "_path": "include/s2n/unstable/cleanup.h",
+        "path_type": "hardlink",
+        "sha256": "aff584c81084a3d4e3e63aba5c288e9c433e7b352b5fc0da65cc23a7e3e96719",
+        "size_in_bytes": 913,
+        "sha256_in_prefix": "aff584c81084a3d4e3e63aba5c288e9c433e7b352b5fc0da65cc23a7e3e96719"
+      },
+      {
+        "_path": "include/s2n/unstable/crl.h",
+        "path_type": "hardlink",
+        "sha256": "7f0054982e8181ded019c3a3ae3c281acc58f45b379fc981ed1ab59037a94345",
+        "size_in_bytes": 10927,
+        "sha256_in_prefix": "7f0054982e8181ded019c3a3ae3c281acc58f45b379fc981ed1ab59037a94345"
+      },
+      {
+        "_path": "include/s2n/unstable/custom_x509_extensions.h",
+        "path_type": "hardlink",
+        "sha256": "278617f1041f314671172a5cee04cc4ed6fa3e64e9ee5f3fccbbc4d96f764d95",
+        "size_in_bytes": 2511,
+        "sha256_in_prefix": "278617f1041f314671172a5cee04cc4ed6fa3e64e9ee5f3fccbbc4d96f764d95"
+      },
+      {
+        "_path": "include/s2n/unstable/events.h",
+        "path_type": "hardlink",
+        "sha256": "13f418a8a08d92f3c6844c25a1daf955dbb1e195ff1f8eb67fbd4d8c8d85c404",
+        "size_in_bytes": 5033,
+        "sha256_in_prefix": "13f418a8a08d92f3c6844c25a1daf955dbb1e195ff1f8eb67fbd4d8c8d85c404"
+      },
+      {
+        "_path": "include/s2n/unstable/fingerprint.h",
+        "path_type": "hardlink",
+        "sha256": "925fb3d587e3f6c133818a0958bbb18abd199c497511ded7e0f5e07dbe5bdf4b",
+        "size_in_bytes": 9279,
+        "sha256_in_prefix": "925fb3d587e3f6c133818a0958bbb18abd199c497511ded7e0f5e07dbe5bdf4b"
+      },
+      {
+        "_path": "include/s2n/unstable/ktls.h",
+        "path_type": "hardlink",
+        "sha256": "52b6c8f2ceaac03e16878e60347911b11cfe155957651b430322782771769f85",
+        "size_in_bytes": 7764,
+        "sha256_in_prefix": "52b6c8f2ceaac03e16878e60347911b11cfe155957651b430322782771769f85"
+      },
+      {
+        "_path": "include/s2n/unstable/npn.h",
+        "path_type": "hardlink",
+        "sha256": "0b917b69243f47a3bc3995d45e1913319f466e1f047f6f5a4a8dab2a9e0dbf3c",
+        "size_in_bytes": 2141,
+        "sha256_in_prefix": "0b917b69243f47a3bc3995d45e1913319f466e1f047f6f5a4a8dab2a9e0dbf3c"
+      },
+      {
+        "_path": "include/s2n/unstable/renegotiate.h",
+        "path_type": "hardlink",
+        "sha256": "e99ba2d196076e722738494fd3cf6e61f95651a1d77f7db29286d0ad40a2e793",
+        "size_in_bytes": 8944,
+        "sha256_in_prefix": "e99ba2d196076e722738494fd3cf6e61f95651a1d77f7db29286d0ad40a2e793"
+      },
+      {
+        "_path": "lib/libs2n.1.0.0.dylib",
+        "path_type": "hardlink",
+        "sha256": "34b0b2aad1acf4d6d45933d6c0b46bf3fb086bf708b449ddbafddcc31cb0539d",
+        "size_in_bytes": 1249280,
+        "sha256_in_prefix": "34b0b2aad1acf4d6d45933d6c0b46bf3fb086bf708b449ddbafddcc31cb0539d"
+      },
+      {
+        "_path": "lib/libs2n.1.dylib",
+        "path_type": "softlink",
+        "sha256": "34b0b2aad1acf4d6d45933d6c0b46bf3fb086bf708b449ddbafddcc31cb0539d",
+        "size_in_bytes": 1249280
+      },
+      {
+        "_path": "lib/libs2n.dylib",
+        "path_type": "softlink",
+        "sha256": "34b0b2aad1acf4d6d45933d6c0b46bf3fb086bf708b449ddbafddcc31cb0539d",
+        "size_in_bytes": 1249280
+      },
+      {
+        "_path": "lib/s2n/cmake/modules/Findcrypto.cmake",
+        "path_type": "hardlink",
+        "sha256": "14248e67bc9ced1e32cd6293150e917ae5b36259ff91f4d4f168a4236c348bff",
+        "size_in_bytes": 5515,
+        "sha256_in_prefix": "14248e67bc9ced1e32cd6293150e917ae5b36259ff91f4d4f168a4236c348bff"
+      },
+      {
+        "_path": "lib/s2n/cmake/s2n-config.cmake",
+        "path_type": "hardlink",
+        "sha256": "a12dff5dd700667a7faa53845074dc011dcafc2597729c1349eb276210edd18e",
+        "size_in_bytes": 785,
+        "sha256_in_prefix": "a12dff5dd700667a7faa53845074dc011dcafc2597729c1349eb276210edd18e"
+      },
+      {
+        "_path": "lib/s2n/cmake/shared/s2n-targets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "593829c134c83aec3e9345ee1420e2437efc715fe19c1f67ec05de3c1ac73a78",
+        "size_in_bytes": 827,
+        "sha256_in_prefix": "593829c134c83aec3e9345ee1420e2437efc715fe19c1f67ec05de3c1ac73a78"
+      },
+      {
+        "_path": "lib/s2n/cmake/shared/s2n-targets.cmake",
+        "path_type": "hardlink",
+        "sha256": "bbb712a997946dd2f502246ea7ecbdd019afcf60dcf6b4a3547a74d7cfc7c3b7",
+        "size_in_bytes": 4219,
+        "sha256_in_prefix": "bbb712a997946dd2f502246ea7ecbdd019afcf60dcf6b4a3547a74d7cfc7c3b7"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/s2n-1.7.15-h6d59769_1",
+    "type": 1
+  }
+}

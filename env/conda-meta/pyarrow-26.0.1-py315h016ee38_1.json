@@ -1,0 +1,38 @@
+{
+  "name": "pyarrow",
+  "version": "26.0.1",
+  "build": "py315h016ee38_1",
+  "build_number": 1,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "pyarrow-26.0.1-py315h016ee38_1.conda",
+  "md5": "efc2bae627f9b96505fd171c369ac857",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/pyarrow-26.0.1-py315h016ee38_1.conda",
+  "sha256": "336d6f40f05b7bcc457f72c9ef32d2b59503901002cef0ad1cac1ca5c70ca54c",
+  "depends": [
+    "libarrow-acero 26.0.1.*",
+    "libarrow-dataset 26.0.1.*",
+    "libarrow-s3 26.0.1.*",
+    "libarrow-substrait 26.0.1.*",
+    "libparquet 26.0.1.*",
+    "pyarrow-core 26.0.1 *_1_*",
+    "python >=3.15,<3.16.0a0",
+    "python_abi 3.15.* *_cp315"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1797203076000,
+  "size": 26905,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/pyarrow-26.0.1-py315h016ee38_1.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/pyarrow-26.0.1-py315h016ee38_1",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/pyarrow-26.0.1-py315h016ee38_1",
+    "type": 1
+  }
+}

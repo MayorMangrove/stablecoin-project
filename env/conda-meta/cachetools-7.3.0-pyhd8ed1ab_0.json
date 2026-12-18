@@ -1,0 +1,215 @@
+{
+  "name": "cachetools",
+  "version": "7.3.0",
+  "build": "pyhd8ed1ab_0",
+  "build_number": 0,
+  "channel": "https://conda.anaconda.org/conda-forge/noarch",
+  "subdir": "noarch",
+  "fn": "cachetools-7.3.0-pyhd8ed1ab_0.conda",
+  "md5": "3bcfa89219c46a5b7c047eca5ece20bf",
+  "url": "https://conda.anaconda.org/conda-forge/noarch/cachetools-7.3.0-pyhd8ed1ab_0.conda",
+  "sha256": "bca3b83480983877e94e771141a77974721fa298f343bd79de04af96bdc98b82",
+  "depends": [
+    "python >=3.11"
+  ],
+  "constrains": [],
+  "noarch": "python",
+  "license": "MIT",
+  "package_type": "noarch_python",
+  "timestamp": 1793927648000,
+  "size": 23687,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/cachetools-7.3.0-pyhd8ed1ab_0.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/cachetools-7.3.0-pyhd8ed1ab_0",
+  "files": [
+    "lib/python3.15/site-packages/cachetools-7.3.0.dist-info/INSTALLER",
+    "lib/python3.15/site-packages/cachetools-7.3.0.dist-info/METADATA",
+    "lib/python3.15/site-packages/cachetools-7.3.0.dist-info/RECORD",
+    "lib/python3.15/site-packages/cachetools-7.3.0.dist-info/REQUESTED",
+    "lib/python3.15/site-packages/cachetools-7.3.0.dist-info/WHEEL",
+    "lib/python3.15/site-packages/cachetools-7.3.0.dist-info/direct_url.json",
+    "lib/python3.15/site-packages/cachetools-7.3.0.dist-info/licenses/LICENSE",
+    "lib/python3.15/site-packages/cachetools-7.3.0.dist-info/top_level.txt",
+    "lib/python3.15/site-packages/cachetools/__init__.py",
+    "lib/python3.15/site-packages/cachetools/__init__.pyi",
+    "lib/python3.15/site-packages/cachetools/_cached.py",
+    "lib/python3.15/site-packages/cachetools/_cachedmethod.py",
+    "lib/python3.15/site-packages/cachetools/_descriptor.py",
+    "lib/python3.15/site-packages/cachetools/func.py",
+    "lib/python3.15/site-packages/cachetools/func.pyi",
+    "lib/python3.15/site-packages/cachetools/keys.py",
+    "lib/python3.15/site-packages/cachetools/keys.pyi",
+    "lib/python3.15/site-packages/cachetools/py.typed",
+    "lib/python3.15/site-packages/cachetools/__pycache__/__init__.cpython-315.pyc",
+    "lib/python3.15/site-packages/cachetools/__pycache__/_cached.cpython-315.pyc",
+    "lib/python3.15/site-packages/cachetools/__pycache__/_cachedmethod.cpython-315.pyc",
+    "lib/python3.15/site-packages/cachetools/__pycache__/_descriptor.cpython-315.pyc",
+    "lib/python3.15/site-packages/cachetools/__pycache__/func.cpython-315.pyc",
+    "lib/python3.15/site-packages/cachetools/__pycache__/keys.cpython-315.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "site-packages/cachetools-7.3.0.dist-info/INSTALLER",
+        "path_type": "hardlink",
+        "sha256": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8",
+        "size_in_bytes": 5,
+        "sha256_in_prefix": "d0edee15f91b406f3f99726e44eb990be6e34fd0345b52b910c568e0eef6a2a8"
+      },
+      {
+        "_path": "site-packages/cachetools-7.3.0.dist-info/METADATA",
+        "path_type": "hardlink",
+        "sha256": "a1f50b49091ea1fced9aca569f4223d81f584d24edb2cc7f3b065bba029c2d52",
+        "size_in_bytes": 5506,
+        "sha256_in_prefix": "a1f50b49091ea1fced9aca569f4223d81f584d24edb2cc7f3b065bba029c2d52"
+      },
+      {
+        "_path": "site-packages/cachetools-7.3.0.dist-info/RECORD",
+        "path_type": "hardlink",
+        "sha256": "21c952fc2c1a3b30e9bb5665dc2e0e112d24cb70de89c5bebef9ec43cde9d1d5",
+        "size_in_bytes": 1790,
+        "sha256_in_prefix": "21c952fc2c1a3b30e9bb5665dc2e0e112d24cb70de89c5bebef9ec43cde9d1d5"
+      },
+      {
+        "_path": "site-packages/cachetools-7.3.0.dist-info/REQUESTED",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "site-packages/cachetools-7.3.0.dist-info/WHEEL",
+        "path_type": "hardlink",
+        "sha256": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa",
+        "size_in_bytes": 91,
+        "sha256_in_prefix": "98e75747d0b7c0c568bfb71263c3d8f970b3a374a6996087bc642be5cb09a1aa"
+      },
+      {
+        "_path": "site-packages/cachetools-7.3.0.dist-info/direct_url.json",
+        "path_type": "hardlink",
+        "sha256": "2103ccbcd1e12a6d3b04aead83fa7851c6d4e4eb92511993f465350b648ede0f",
+        "size_in_bytes": 106,
+        "sha256_in_prefix": "2103ccbcd1e12a6d3b04aead83fa7851c6d4e4eb92511993f465350b648ede0f"
+      },
+      {
+        "_path": "site-packages/cachetools-7.3.0.dist-info/licenses/LICENSE",
+        "path_type": "hardlink",
+        "sha256": "28c000b52b0ee27138a68ef778227e4057046e86b65f62f1cacb99b0cc49e0d2",
+        "size_in_bytes": 1085,
+        "sha256_in_prefix": "28c000b52b0ee27138a68ef778227e4057046e86b65f62f1cacb99b0cc49e0d2"
+      },
+      {
+        "_path": "site-packages/cachetools-7.3.0.dist-info/top_level.txt",
+        "path_type": "hardlink",
+        "sha256": "6a2d851fbf131b0a017028157e8a9bce4e48402b670ee91d4ace332ae54fbc3b",
+        "size_in_bytes": 11,
+        "sha256_in_prefix": "6a2d851fbf131b0a017028157e8a9bce4e48402b670ee91d4ace332ae54fbc3b"
+      },
+      {
+        "_path": "site-packages/cachetools/__init__.py",
+        "path_type": "hardlink",
+        "sha256": "22f5d9abab4b0672dbd5e3b47505135750d7f36231ba769874e2de80aa71365b",
+        "size_in_bytes": 24758,
+        "sha256_in_prefix": "22f5d9abab4b0672dbd5e3b47505135750d7f36231ba769874e2de80aa71365b"
+      },
+      {
+        "_path": "site-packages/cachetools/__init__.pyi",
+        "path_type": "hardlink",
+        "sha256": "fa2457cffc4b3ccb59478faf1c6586ae605888c2117a100a92f3b00d413f6518",
+        "size_in_bytes": 9954,
+        "sha256_in_prefix": "fa2457cffc4b3ccb59478faf1c6586ae605888c2117a100a92f3b00d413f6518"
+      },
+      {
+        "_path": "site-packages/cachetools/_cached.py",
+        "path_type": "hardlink",
+        "sha256": "90e2df70e55683f4d6f95fe04daa0e4f36d1e4ce50ea3a79b37e77c3dba1034b",
+        "size_in_bytes": 7727,
+        "sha256_in_prefix": "90e2df70e55683f4d6f95fe04daa0e4f36d1e4ce50ea3a79b37e77c3dba1034b"
+      },
+      {
+        "_path": "site-packages/cachetools/_cachedmethod.py",
+        "path_type": "hardlink",
+        "sha256": "c0623918a651fa7b4b58101471315ab91f460b77e53b8da9f1e636ec2a106140",
+        "size_in_bytes": 11881,
+        "sha256_in_prefix": "c0623918a651fa7b4b58101471315ab91f460b77e53b8da9f1e636ec2a106140"
+      },
+      {
+        "_path": "site-packages/cachetools/_descriptor.py",
+        "path_type": "hardlink",
+        "sha256": "b299ee1d678ea2498347315b5cbfd5e5d98c997d626e16fa9eeef62cd9aad2c4",
+        "size_in_bytes": 6954,
+        "sha256_in_prefix": "b299ee1d678ea2498347315b5cbfd5e5d98c997d626e16fa9eeef62cd9aad2c4"
+      },
+      {
+        "_path": "site-packages/cachetools/func.py",
+        "path_type": "hardlink",
+        "sha256": "87724e4fc82303fd5172cc9fd03c7aaf6a767c6c477f3cb74a245fc45ebf7816",
+        "size_in_bytes": 3275,
+        "sha256_in_prefix": "87724e4fc82303fd5172cc9fd03c7aaf6a767c6c477f3cb74a245fc45ebf7816"
+      },
+      {
+        "_path": "site-packages/cachetools/func.pyi",
+        "path_type": "hardlink",
+        "sha256": "52237fae3e6e3f4c7103087eca0a9f49ebdc1297c459e2267639a6b9f50e1258",
+        "size_in_bytes": 2954,
+        "sha256_in_prefix": "52237fae3e6e3f4c7103087eca0a9f49ebdc1297c459e2267639a6b9f50e1258"
+      },
+      {
+        "_path": "site-packages/cachetools/keys.py",
+        "path_type": "hardlink",
+        "sha256": "a4abf97ebc7523245d67c616d9f42886a40d09a52dd0582ae8435815a4f08224",
+        "size_in_bytes": 2578,
+        "sha256_in_prefix": "a4abf97ebc7523245d67c616d9f42886a40d09a52dd0582ae8435815a4f08224"
+      },
+      {
+        "_path": "site-packages/cachetools/keys.pyi",
+        "path_type": "hardlink",
+        "sha256": "594a1166a9c399a375b6095ee1b38408f44b7d7c8b7b57685caab85b4598a24c",
+        "size_in_bytes": 534,
+        "sha256_in_prefix": "594a1166a9c399a375b6095ee1b38408f44b7d7c8b7b57685caab85b4598a24c"
+      },
+      {
+        "_path": "site-packages/cachetools/py.typed",
+        "path_type": "hardlink",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_in_bytes": 0,
+        "sha256_in_prefix": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "_path": "lib/python3.15/site-packages/cachetools/__pycache__/__init__.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 40576
+      },
+      {
+        "_path": "lib/python3.15/site-packages/cachetools/__pycache__/_cached.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 12498
+      },
+      {
+        "_path": "lib/python3.15/site-packages/cachetools/__pycache__/_cachedmethod.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 21681
+      },
+      {
+        "_path": "lib/python3.15/site-packages/cachetools/__pycache__/_descriptor.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 9208
+      },
+      {
+        "_path": "lib/python3.15/site-packages/cachetools/__pycache__/func.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 4655
+      },
+      {
+        "_path": "lib/python3.15/site-packages/cachetools/__pycache__/keys.cpython-315.pyc",
+        "path_type": "pyc_file",
+        "size_in_bytes": 3326
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/cachetools-7.3.0-pyhd8ed1ab_0",
+    "type": 1
+  }
+}

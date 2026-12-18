@@ -1,0 +1,228 @@
+{
+  "name": "libnanoarrow",
+  "version": "0.9.0",
+  "build": "hf314aa5_6",
+  "build_number": 6,
+  "channel": "https://conda.anaconda.org/conda-forge/osx-arm64",
+  "subdir": "osx-arm64",
+  "fn": "libnanoarrow-0.9.0-hf314aa5_6.conda",
+  "md5": "4ed831ef538da0aa04eafab39ca7a817",
+  "url": "https://conda.anaconda.org/conda-forge/osx-arm64/libnanoarrow-0.9.0-hf314aa5_6.conda",
+  "sha256": "90ebf385b8e634a8d91a6b270d2316e7c3c2769026bf4cb81faadad29a7b8813",
+  "depends": [
+    "__osx >=11.0",
+    "libcxx >=21",
+    "lz4-c >=1.11.1,<1.12.0a0",
+    "zstd >=1.5.7,<1.6.0a0"
+  ],
+  "constrains": [],
+  "license": "Apache-2.0",
+  "timestamp": 1795448495000,
+  "size": 220208,
+  "requested_spec": "None",
+  "package_tarball_full_path": "/opt/anaconda3/pkgs/libnanoarrow-0.9.0-hf314aa5_6.conda",
+  "extracted_package_dir": "/opt/anaconda3/pkgs/libnanoarrow-0.9.0-hf314aa5_6",
+  "files": [
+    "include/nanoarrow/common/inline_array.h",
+    "include/nanoarrow/common/inline_buffer.h",
+    "include/nanoarrow/common/inline_types.h",
+    "include/nanoarrow/flatcc_generated.h",
+    "include/nanoarrow/hpp/array_stream.hpp",
+    "include/nanoarrow/hpp/buffer.hpp",
+    "include/nanoarrow/hpp/exception.hpp",
+    "include/nanoarrow/hpp/operators.hpp",
+    "include/nanoarrow/hpp/unique.hpp",
+    "include/nanoarrow/hpp/view.hpp",
+    "include/nanoarrow/nanoarrow.h",
+    "include/nanoarrow/nanoarrow.hpp",
+    "include/nanoarrow/nanoarrow_config.h",
+    "include/nanoarrow/nanoarrow_ipc.h",
+    "include/nanoarrow/nanoarrow_ipc.hpp",
+    "lib/cmake/nanoarrow/nanoarrow-config-version.cmake",
+    "lib/cmake/nanoarrow/nanoarrow-config.cmake",
+    "lib/cmake/nanoarrow/nanoarrow-targets-release.cmake",
+    "lib/cmake/nanoarrow/nanoarrow-targets.cmake",
+    "lib/libflatccrt.a",
+    "lib/libnanoarrow_ipc_shared.dylib",
+    "lib/libnanoarrow_ipc_static.a",
+    "lib/libnanoarrow_shared.dylib",
+    "lib/libnanoarrow_static.a"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "include/nanoarrow/common/inline_array.h",
+        "path_type": "hardlink",
+        "sha256": "a686c69ebf3eab70b67be19042396a4c6df9b206666f2fda327c802e8dfacdf3",
+        "size_in_bytes": 49683,
+        "sha256_in_prefix": "a686c69ebf3eab70b67be19042396a4c6df9b206666f2fda327c802e8dfacdf3"
+      },
+      {
+        "_path": "include/nanoarrow/common/inline_buffer.h",
+        "path_type": "hardlink",
+        "sha256": "3761a55218f67dc3eaa6c3d8ab10b04e0369f1d63fa4f5991dfd180af0574417",
+        "size_in_bytes": 24276,
+        "sha256_in_prefix": "3761a55218f67dc3eaa6c3d8ab10b04e0369f1d63fa4f5991dfd180af0574417"
+      },
+      {
+        "_path": "include/nanoarrow/common/inline_types.h",
+        "path_type": "hardlink",
+        "sha256": "e8c90c188a825bf7edc17d1848632ae9d179f328a36ae9ef2039bf55aa2d399d",
+        "size_in_bytes": 35420,
+        "sha256_in_prefix": "e8c90c188a825bf7edc17d1848632ae9d179f328a36ae9ef2039bf55aa2d399d"
+      },
+      {
+        "_path": "include/nanoarrow/flatcc_generated.h",
+        "path_type": "hardlink",
+        "sha256": "b67da308f5737af3b9eca16d4947e84d48611610c9ec89f9132152830aa9e5a3",
+        "size_in_bytes": 1543460,
+        "sha256_in_prefix": "b67da308f5737af3b9eca16d4947e84d48611610c9ec89f9132152830aa9e5a3"
+      },
+      {
+        "_path": "include/nanoarrow/hpp/array_stream.hpp",
+        "path_type": "hardlink",
+        "sha256": "8448918225a6927f23603df0358c415851c54a99aaa41ac0cb0f13093b6e18cc",
+        "size_in_bytes": 7030,
+        "sha256_in_prefix": "8448918225a6927f23603df0358c415851c54a99aaa41ac0cb0f13093b6e18cc"
+      },
+      {
+        "_path": "include/nanoarrow/hpp/buffer.hpp",
+        "path_type": "hardlink",
+        "sha256": "a12fca7c418d66cf5d9c6faf30415a78ca81ce9abe462919c0bc4a859998d2cd",
+        "size_in_bytes": 3218,
+        "sha256_in_prefix": "a12fca7c418d66cf5d9c6faf30415a78ca81ce9abe462919c0bc4a859998d2cd"
+      },
+      {
+        "_path": "include/nanoarrow/hpp/exception.hpp",
+        "path_type": "hardlink",
+        "sha256": "97b93158b3ef5a38ec5d2694ec4fdf2468868466c9f3c3bcfe41db1bd409ac91",
+        "size_in_bytes": 3287,
+        "sha256_in_prefix": "97b93158b3ef5a38ec5d2694ec4fdf2468868466c9f3c3bcfe41db1bd409ac91"
+      },
+      {
+        "_path": "include/nanoarrow/hpp/operators.hpp",
+        "path_type": "hardlink",
+        "sha256": "a70fbf5e9b3a4cef1551f769e888e347d67f12489713ecb8d9fa0923df18f051",
+        "size_in_bytes": 2034,
+        "sha256_in_prefix": "a70fbf5e9b3a4cef1551f769e888e347d67f12489713ecb8d9fa0923df18f051"
+      },
+      {
+        "_path": "include/nanoarrow/hpp/unique.hpp",
+        "path_type": "hardlink",
+        "sha256": "7d7836ffad64eef8db90a8b5ad06342ec3b2861e1405fc3a2cc46516416685e3",
+        "size_in_bytes": 5855,
+        "sha256_in_prefix": "7d7836ffad64eef8db90a8b5ad06342ec3b2861e1405fc3a2cc46516416685e3"
+      },
+      {
+        "_path": "include/nanoarrow/hpp/view.hpp",
+        "path_type": "hardlink",
+        "sha256": "d1b3bf17d3b4a3d554be4a6c3f2759915b2f296e3d05eead34b01849dc490b80",
+        "size_in_bytes": 13958,
+        "sha256_in_prefix": "d1b3bf17d3b4a3d554be4a6c3f2759915b2f296e3d05eead34b01849dc490b80"
+      },
+      {
+        "_path": "include/nanoarrow/nanoarrow.h",
+        "path_type": "hardlink",
+        "sha256": "7d7e03f2dc5090c1eef78ef5a046d925af34a245b1a127bc6325bd56d3e8930f",
+        "size_in_bytes": 65846,
+        "sha256_in_prefix": "7d7e03f2dc5090c1eef78ef5a046d925af34a245b1a127bc6325bd56d3e8930f"
+      },
+      {
+        "_path": "include/nanoarrow/nanoarrow.hpp",
+        "path_type": "hardlink",
+        "sha256": "6e1d602af79aa76c7ac958bcb66f3f244f18a2979e4a947e3838e25b56e5883e",
+        "size_in_bytes": 1363,
+        "sha256_in_prefix": "6e1d602af79aa76c7ac958bcb66f3f244f18a2979e4a947e3838e25b56e5883e"
+      },
+      {
+        "_path": "include/nanoarrow/nanoarrow_config.h",
+        "path_type": "hardlink",
+        "sha256": "08409345fc1a7c49047018d4fdef396b1ce58e3d76b87287bd5b0bee76b33f95",
+        "size_in_bytes": 1441,
+        "sha256_in_prefix": "08409345fc1a7c49047018d4fdef396b1ce58e3d76b87287bd5b0bee76b33f95"
+      },
+      {
+        "_path": "include/nanoarrow/nanoarrow_ipc.h",
+        "path_type": "hardlink",
+        "sha256": "0d24e201fa38748475445421b7c12bc9e97d8d483a5d751401174b2f6d51be6a",
+        "size_in_bytes": 47854,
+        "sha256_in_prefix": "0d24e201fa38748475445421b7c12bc9e97d8d483a5d751401174b2f6d51be6a"
+      },
+      {
+        "_path": "include/nanoarrow/nanoarrow_ipc.hpp",
+        "path_type": "hardlink",
+        "sha256": "887adea270c9af1046613bd27bedb080cd3f4a34292791c40b1259860a6a123d",
+        "size_in_bytes": 6576,
+        "sha256_in_prefix": "887adea270c9af1046613bd27bedb080cd3f4a34292791c40b1259860a6a123d"
+      },
+      {
+        "_path": "lib/cmake/nanoarrow/nanoarrow-config-version.cmake",
+        "path_type": "hardlink",
+        "sha256": "124d3e75190a33b342d3949f71b16bbc1786715645533950699b1caffb0402ce",
+        "size_in_bytes": 3277,
+        "sha256_in_prefix": "124d3e75190a33b342d3949f71b16bbc1786715645533950699b1caffb0402ce"
+      },
+      {
+        "_path": "lib/cmake/nanoarrow/nanoarrow-config.cmake",
+        "path_type": "hardlink",
+        "sha256": "1eac592c1abd5cc9eab00b4f7d64477d09e47aa9be9dd376371f9b0a7d55e9c5",
+        "size_in_bytes": 2348,
+        "sha256_in_prefix": "1eac592c1abd5cc9eab00b4f7d64477d09e47aa9be9dd376371f9b0a7d55e9c5"
+      },
+      {
+        "_path": "lib/cmake/nanoarrow/nanoarrow-targets-release.cmake",
+        "path_type": "hardlink",
+        "sha256": "38b874d97a691c24cbb8a0ef9922bba84d9a2129d78458b7a40982ff4227cc00",
+        "size_in_bytes": 3164,
+        "sha256_in_prefix": "38b874d97a691c24cbb8a0ef9922bba84d9a2129d78458b7a40982ff4227cc00"
+      },
+      {
+        "_path": "lib/cmake/nanoarrow/nanoarrow-targets.cmake",
+        "path_type": "hardlink",
+        "sha256": "4c0490ac963e1830b3b7ce95418d4a8d37816800ec97ee415f001af5150dd87b",
+        "size_in_bytes": 5989,
+        "sha256_in_prefix": "4c0490ac963e1830b3b7ce95418d4a8d37816800ec97ee415f001af5150dd87b"
+      },
+      {
+        "_path": "lib/libflatccrt.a",
+        "path_type": "hardlink",
+        "sha256": "848edae62eff59bdfce1fae1ee52e5825497c477fad01ce9c04c7c35e32ec386",
+        "size_in_bytes": 61288,
+        "sha256_in_prefix": "848edae62eff59bdfce1fae1ee52e5825497c477fad01ce9c04c7c35e32ec386"
+      },
+      {
+        "_path": "lib/libnanoarrow_ipc_shared.dylib",
+        "path_type": "hardlink",
+        "sha256": "8273dbfa7692dbae3f4011e5e9153db42439d787fdb0d6c53cd934f8cc5aed61",
+        "size_in_bytes": 192288,
+        "sha256_in_prefix": "8273dbfa7692dbae3f4011e5e9153db42439d787fdb0d6c53cd934f8cc5aed61"
+      },
+      {
+        "_path": "lib/libnanoarrow_ipc_static.a",
+        "path_type": "hardlink",
+        "sha256": "97ab49f9df690bb356416eb6c390830205b28f52dc9c48df9533338740cb236d",
+        "size_in_bytes": 120448,
+        "sha256_in_prefix": "97ab49f9df690bb356416eb6c390830205b28f52dc9c48df9533338740cb236d"
+      },
+      {
+        "_path": "lib/libnanoarrow_shared.dylib",
+        "path_type": "hardlink",
+        "sha256": "6fe71f84c64430c73ba1b02f771157a8c212539c1981e7435077724884d162b0",
+        "size_in_bytes": 108032,
+        "sha256_in_prefix": "6fe71f84c64430c73ba1b02f771157a8c212539c1981e7435077724884d162b0"
+      },
+      {
+        "_path": "lib/libnanoarrow_static.a",
+        "path_type": "hardlink",
+        "sha256": "2067f2bf28ff68e9fde9a707d4db13d93fab95fbf9548d6484c3e54c7a28e8bd",
+        "size_in_bytes": 81440,
+        "sha256_in_prefix": "2067f2bf28ff68e9fde9a707d4db13d93fab95fbf9548d6484c3e54c7a28e8bd"
+      }
+    ]
+  },
+  "link": {
+    "source": "/opt/anaconda3/pkgs/libnanoarrow-0.9.0-hf314aa5_6",
+    "type": 1
+  }
+}
